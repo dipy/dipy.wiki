@@ -1,0 +1,1 @@
+Wherein we start brain-storming for projects we might mentor in the GSoC 2015
