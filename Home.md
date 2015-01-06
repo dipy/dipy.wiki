@@ -1,1 +1,1 @@
-Welcome to the dipy wiki!
+This wiki is only used for internal development purposes. For the documentation, please see http://nipy.org/dipy/
