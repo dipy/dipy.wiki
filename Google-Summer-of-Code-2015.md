@@ -22,3 +22,4 @@ The following are ideas for projects that could be undertaken as part of the Goo
 
 - Offline quality assurance (QA) using a publicly available dataset: For example using the Human Connectome dataset create tools for testing the quality of tracking with real data.
 
+- Add multithreading (OpenMP) capabilities to SyN: look at SLR for inspiration.
