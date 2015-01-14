@@ -26,3 +26,5 @@ The following are ideas for projects that could be undertaken as part of the Goo
 
 - Create accurate tissue classifiers to guide tracking: those can be using T1 or DWI data. If with
 DWI is even more accurate than T1 it's a bonus ;)
+
+- Optimal BET: brain extraction both for T1 and B0 images which works for severely deformed brains (e.g. from accidents) using a template and SyN.
