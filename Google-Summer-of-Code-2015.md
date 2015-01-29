@@ -7,7 +7,7 @@ Here are the projects we offer to mentor this summer:
 1. **Efficient model fitting for microstructure modelling**. 
 
     Description: Implement Fast nonlinear least-squares and convex optimizers to fit models of microstructure with   
-    many parameters e.g. ActiveAx, CHARMED etc. 
+    many parameters e.g. ActiveAx, CHARMED.  
 
     Difficulty: high. 
 
@@ -15,15 +15,57 @@ Here are the projects we offer to mentor this summer:
 
     Mentor: [Ariel Rokem](mailto:arokem@gmail.com).  
 
-1. Nipype integration: improve the integration of dipy with nipype. Difficulty: easy. Skills required: Acquaintance with nipype is helpful, but not necessary. Mentor: ?? 
+1. **Nipype integration** 
+ 
+    Improve the integration of dipy with nipype. 
 
-1. Improve the dipy.viz.fvtk module: create a more generic API that allows visualization of peaks, ODFs volumes and streamlines in the correct space. Also implement VTK's network visualization in fvtk. Many other things can be added here for example enabling recording of 3D animations of the brain, create glass effects etc. Difficulty: intermediate. Skills required: acquaintance with VTK. Mentor: ?? 
+    Difficulty: easy. 
 
-1. Creating user interfaces: create easier-to-grok user interfaces to common tasks: reconstruction, tracking, and visualization, including a set of command-line tools to complement the existing API. Difficulty: easy. Skills required: acquaintance with dipy and diffusion MRI is helpful, but not required; Mentor: ??
+    Skills required: Acquaintance with nipype is helpful, but not necessary. 
+    
+    Mentor: ?? 
 
-1. Diffusion Kurtosis Imaging: complete the work on the DKI reconstruction method (see: https://github.com/nipy/dipy/pull/233). Difficulty: high. Skills required: acquaintance with diffusion MRI. Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
+1. **3D visualizations**
 
-1. Visualizations in the Jupyter/IPython notebook. Use xtk, vispy, or other things to make it possible to create interactive visualizations in the notebook. Difficulty: intermediate. Skills required: acquaintance with Jupyter notebook machinery would be helpful; javascript. Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
+    Description: Improve the dipy.viz.fvtk module; Create a more generic API that allows visualization of peaks,     
+    ODFs, volumes and streamlines in the correct space. Also implement VTK's network visualization in fvtk. 
+    Get creative! Many other things can be done here! For example enabling recording of 3D animations of the 
+    brain, create glass effects etc. Difficulty: intermediate. 
+
+    Skills required: acquaintance with VTK is helpful, but not necessary. 
+
+    Mentor: ?? 
+
+1. **User scripting APIs**
+    
+    Description: create easier-to-grok user interfaces to common tasks: reconstruction, tracking, and 
+    visualization, including a set of command-line tools to complement the existing API. 
+
+    Difficulty: easy. 
+   
+    Skills required: acquaintance with dipy and diffusion MRI is helpful, but not required; 
+
+    Mentor: ??
+
+1. **Diffusion Kurtosis Imaging**
+
+    Description: complete the work on the DKI reconstruction method (see: https://github.com/nipy/dipy/pull/233). 
+
+    Difficulty: high. 
+    
+    Skills required: acquaintance with diffusion MRI. 
+    Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
+
+1. **Visualizations in the Jupyter/IPython notebook**
+
+    Description: Use xtk, vispy, or other things to make it possible to create interactive visualizations in the 
+    notebook. 
+
+    Difficulty: intermediate.
+
+    Skills required: acquaintance with Jupyter notebook machinery would be helpful; javascript. 
+
+    Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
 
 1. Local PCA denoising: implement LPCA or other advanced denoising techniques. Difficulty: ??. Skills required: ??. Mentor: ?? 
 
