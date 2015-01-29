@@ -5,10 +5,14 @@ GSoC is a project the enables students to learn by contributing to an open-sourc
 Here are the projects we offer to mentor this summer:
 
 1. **Efficient model fitting for microstructure modelling**. 
+
     Description: Implement Fast nonlinear least-squares and convex optimizers to fit models of microstructure with   
     many parameters e.g. ActiveAx, CHARMED etc. 
+
     Difficulty: high. 
+
     Skills required: acquaintance with optimization; acquaintance with diffusion modeling. 
+
     Mentor: [Ariel Rokem](mailto:arokem@gmail.com).  
 
 1. Nipype integration: improve the integration of dipy with nipype. Difficulty: easy. Skills required: Acquaintance with nipype is helpful, but not necessary. Mentor: ?? 
