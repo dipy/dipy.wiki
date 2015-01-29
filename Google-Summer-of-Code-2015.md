@@ -67,17 +67,68 @@ Here are the projects we offer to mentor this summer:
 
     Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
 
-1. Local PCA denoising: implement LPCA or other advanced denoising techniques. Difficulty: ??. Skills required: ??. Mentor: ?? 
+1. **Local PCA denoising**
+   Description: implement LPCA or other advanced denoising techniques. 
 
-1. Dipy website: increase responsiveness and look-and-feel of the dipy website and add galleries etc. Maybe integrate also WebGL and IPython interactivity in the website. Difficulty: easy. Skills required: Web-development. Mentor: ?? 
+   Difficulty: ??. 
+   
+   Skills required: ??. 
 
-1. EPI and other types of correction and preprocessing. Difficulty: ??. Skills required: ??. Mentor: ?? 
+   Mentor: ?? 
 
-1. Offline quality assurance (QA) using a publicly available dataset: For example using the Human Connectome dataset create tools for testing the quality of tracking with real data. Difficulty: intermediate. Skills required: acquaintance with diffusion MRI, and with dipy. Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
+1. **Dipy website**
 
-1. Add multithreading (OpenMP) capabilities to SyN: look at SLR for inspiration. Difficulty: intermediate. Skills required: acquaintance with OpenMP. Mentor: ??
+    Description: increase responsiveness and look-and-feel of the dipy website and add galleries etc. Maybe     
+    integrate also WebGL and IPython interactivity in the website. 
 
-1. Create accurate tissue classifiers to guide tracking: those can be using T1 or DWI data. If with
-DWI is even more accurate than T1 it's a bonus. Difficulty: intermediate. Skills required: acquaintance with diffusion MRI. Mentor: ??
+    Difficulty: easy. 
 
-1. Optimal BET: brain extraction both for T1 and B0 images which works for severely deformed brains (e.g. from accidents) using a template and SyN. Difficulty: hard. Skills required: acquaintance with registration methods. Mentor: ??
+    Skills required: Web-development. 
+
+    Mentor: ?? 
+
+1. **EPI and other types of correction and preprocessing**.
+
+    Difficulty: intermediate. 
+
+    Skills required: acquaintance with MRI preprocessing methods. 
+
+    Mentor: [Ariel Rokem](mailton:arokem@gmail.com)
+
+1. **Offline quality assurance (QA) using a publicly available dataset**
+
+    Description: Use publicly available data-sets (e.g. from the Human Connectome Project) to perform a benchmark and QA of the tools available through dipy. 
+
+    Difficulty: intermediate. 
+
+    Skills required: acquaintance with diffusion MRI, and with dipy. 
+
+    Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
+
+1. **Add multithreading (OpenMP) capabilities to SyN**
+    Description: look at SLR for inspiration. 
+
+    Difficulty: intermediate. 
+
+    Skills required: acquaintance with OpenMP. 
+
+    Mentor: ??
+
+1. **Tissue classifiers for tracking**
+
+    Description: Create accurate tissue classifiers to guide tracking: those can be using T1 or DWI data. If with
+DWI is even more accurate than T1 it's a bonus. 
+
+    Difficulty: intermediate. 
+
+    Skills required: acquaintance with diffusion MRI. 
+
+    Mentor: ??
+
+1. **Optimal BET**
+
+    Description: brain extraction both for T1 and B0 images which works for severely deformed brains (e.g. from accidents) using a template and SyN. 
+
+    Difficulty: hard. Skills required: acquaintance with registration methods. 
+    
+    Mentor: ??
