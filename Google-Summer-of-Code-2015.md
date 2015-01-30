@@ -19,7 +19,7 @@ Here are the projects we offer to mentor this summer:
  
     Improve the integration of dipy with nipype. 
 
-    Difficulty: easy. 
+    Difficulty: intermediate. 
 
     Skills required: Acquaintance with nipype is helpful, but not necessary. 
     
@@ -27,14 +27,13 @@ Here are the projects we offer to mentor this summer:
 
 1. **3D visualizations**
 
-    Description: Improve the dipy.viz.fvtk module; Create a more generic API that allows visualization of peaks,     
-    ODFs, volumes and streamlines in the correct space. Also implement VTK's network visualization in fvtk. 
-    Get creative! Many other things can be done here! For example enabling recording of 3D animations of the 
-    brain, create glass effects etc. Difficulty: intermediate. 
+    Description: Improve the dipy.viz.fvtk module; Create a more generic API that allows visualization of peaks, ODFs, volumes and streamlines in the correct space. Also implement VTK's network visualization in fvtk. Get creative! Many other things can be done here! For example enabling recording of 3D animations of the brain, create glass effects etc. 
+
+    Difficulty: intermediate. 
 
     Skills required: acquaintance with VTK is helpful, but not necessary. 
 
-    Mentor: ?? 
+    Mentor: [Eleftherios](mailto:garyfallidis@gmail.com) 
 
 1. **User scripting APIs**
     
