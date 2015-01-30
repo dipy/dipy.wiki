@@ -23,7 +23,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: Acquaintance with nipype is helpful, but not necessary. 
     
-    Mentor: ?? 
+    Mentor: [Eleftherios](mailto:garyfallidis@gmail.com). 
 
 1. **3D visualizations**
 
