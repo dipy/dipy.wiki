@@ -57,9 +57,9 @@ Here are the projects we offer to mentor this summer:
     Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
 
 1. **Local PCA denoising**
-   Description: implement LPCA or other advanced denoising techniques. 
+   Description: implement LPCA or other advanced denoising techniques as efficiently as possible. 
 
-   Difficulty: high. 
+   Difficulty: super high. 
    
    Skills required: familiarity with denoising is a plus. 
 
@@ -68,7 +68,7 @@ Here are the projects we offer to mentor this summer:
 
 1. **EPI and other types of correction and preprocessing**.
 
-    Difficulty: intermediate. 
+    Difficulty: super high. 
 
     Skills required: acquaintance with MRI preprocessing methods. 
 
@@ -109,6 +109,6 @@ Here are the projects we offer to mentor this summer:
 
     Difficulty: high. 
 
-    Skills required: acquaintance with registration methods. 
+    Skills required: familiarity with registration methods. 
     
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
