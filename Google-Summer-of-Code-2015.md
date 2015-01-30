@@ -35,7 +35,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with VTK is helpful, but not necessary. 
 
-    Mentor: [Eleftherios](mailto:garyfallidis@gmail.com) 
+    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 1. **Diffusion Kurtosis Imaging**
 
@@ -59,7 +59,7 @@ Here are the projects we offer to mentor this summer:
 1. **Local PCA denoising**
    Description: implement LPCA or other advanced denoising techniques. 
 
-   Difficulty: intermediate. 
+   Difficulty: high. 
    
    Skills required: familiarity with denoising is a plus. 
 
@@ -91,23 +91,24 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with OpenMP. 
 
-    Mentor: ??
+    Mentor: [Eleftherios Garyfallidis, Maxime Descoteaux](mailto:garyfallidis@gmail.com)
 
 1. **Tissue classifiers for tracking**
 
-    Description: Create accurate tissue classifiers to guide tracking: those can be using T1 or DWI data. If with
-DWI is even more accurate than T1 it's a bonus. 
+    Description: Create accurate tissue classifiers to guide tracking: those can be using T1 or DWI data.       If with DWI is even more accurate than T1 it's a bonus. 
 
-    Difficulty: intermediate. 
+    Difficulty: high. 
 
     Skills required: acquaintance with diffusion MRI. 
 
-    Mentor: ??
+    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 1. **Optimal BET**
 
     Description: brain extraction both for T1 and B0 images which works for severely deformed brains (e.g. from accidents) using a template and SyN. 
 
-    Difficulty: hard. Skills required: acquaintance with registration methods. 
+    Difficulty: high. 
+
+    Skills required: acquaintance with registration methods. 
     
-    Mentor: ??
+    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
