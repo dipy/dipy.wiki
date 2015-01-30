@@ -65,7 +65,7 @@ Here are the projects we offer to mentor this summer:
    Mentor: [Eleftherios Garyfallidis, Maxime Descoteaux](mailto:garyfallidis@gmail.com)  
 
 
-1. **EPI and other types of correction and preprocessing**.
+1. **EPI and other types of motion correction and preprocessing**.
 
     Difficulty: super high. 
 
@@ -106,8 +106,41 @@ Here are the projects we offer to mentor this summer:
 
     Description: brain extraction both for T1 and B0 images which works for severely deformed brains (e.g. from accidents) using a template and SyN. 
 
-    Difficulty: high. 
+    Difficulty: super high. 
 
     Skills required: familiarity with registration methods. 
     
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
+
+1. **MAP MRI**
+
+    Description: Create, extend and compare MAP MRI maps using dipy's registration tools.
+
+    Difficulty: super high. 
+    
+    Skills required: acquaintance with diffusion MRI. 
+    Mentor: [Eleftherios Garyfallidis](mailto:arokem@gmail.com)
+
+1. **Use direction information to improve registration**
+
+    Description: Create a new metric which can use our SyN algorithm to register tensors
+    or spherical harmonic coefficients.
+
+    Difficulty: super high. 
+    
+    Skills required: acquaintance with diffusion MRI and registration. 
+    Mentor: [Eleftherios Garyfallidis](mailto:arokem@gmail.com)
+
+1. **Advanced statistical analysis on bundles**
+
+    Description: Apply statistical techniques in crossections of homologous bundles
+    across populations.
+
+    Difficulty: super high. 
+    
+    Skills required: good knowledge of statistics. 
+    Mentor: [Eleftherios Garyfallidis](mailto:arokem@gmail.com)
+
+All participants should have a basic knowledge of scientific programming in Python.
+Recommended book [Python for Data Analysis by Wes McKinney](http://shop.oreilly.com/product/0636920023784.do) 
+
