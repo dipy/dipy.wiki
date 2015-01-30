@@ -15,36 +15,27 @@ Here are the projects we offer to mentor this summer:
 
     Mentor: [Ariel Rokem](mailto:arokem@gmail.com).  
 
-1. **Nipype integration** 
+1. **User scripting APIs and Nipype integration** 
  
-    Improve the integration of dipy with nipype. 
+    Description: create easier-to-grok user interfaces to common tasks: reconstruction, tracking, and 
+    visualization, including a set of command-line tools to complement the existing API. 
+    Improve the integration of dipy with nipype and add offline testing.
 
     Difficulty: intermediate. 
 
     Skills required: Acquaintance with nipype is helpful, but not necessary. 
     
-    Mentor: [Eleftherios](mailto:garyfallidis@gmail.com). 
+    Mentors: [Eleftherios, Matthew, Chris](mailto:garyfallidis@gmail.com). 
 
 1. **3D visualizations**
 
     Description: Improve the dipy.viz.fvtk module; Create a more generic API that allows visualization of peaks, ODFs, volumes and streamlines in the correct space. Also implement VTK's network visualization in fvtk. Get creative! Many other things can be done here! For example enabling recording of 3D animations of the brain, create glass effects etc. 
 
-    Difficulty: intermediate. 
+    Difficulty: high. 
 
     Skills required: acquaintance with VTK is helpful, but not necessary. 
 
     Mentor: [Eleftherios](mailto:garyfallidis@gmail.com) 
-
-1. **User scripting APIs**
-    
-    Description: create easier-to-grok user interfaces to common tasks: reconstruction, tracking, and 
-    visualization, including a set of command-line tools to complement the existing API. 
-
-    Difficulty: easy. 
-   
-    Skills required: acquaintance with dipy and diffusion MRI is helpful, but not required; 
-
-    Mentor: ??
 
 1. **Diffusion Kurtosis Imaging**
 
@@ -57,8 +48,7 @@ Here are the projects we offer to mentor this summer:
 
 1. **Visualizations in the Jupyter/IPython notebook**
 
-    Description: Use xtk, vispy, or other things to make it possible to create interactive visualizations in the 
-    notebook. 
+    Description: Use xtk, vispy, or other things to make it possible to create interactive visualizations in the notebook. 
 
     Difficulty: intermediate.
 
@@ -69,22 +59,12 @@ Here are the projects we offer to mentor this summer:
 1. **Local PCA denoising**
    Description: implement LPCA or other advanced denoising techniques. 
 
-   Difficulty: ??. 
+   Difficulty: intermediate. 
    
-   Skills required: ??. 
+   Skills required: familiarity with denoising is a plus. 
 
-   Mentor: ?? 
+   Mentor: [Eleftherios Garyfallidis, Maxime Descoteaux](mailto:garyfallidis@gmail.com)  
 
-1. **Dipy website**
-
-    Description: increase responsiveness and look-and-feel of the dipy website and add galleries etc. Maybe     
-    integrate also WebGL and IPython interactivity in the website. 
-
-    Difficulty: easy. 
-
-    Skills required: Web-development. 
-
-    Mentor: ?? 
 
 1. **EPI and other types of correction and preprocessing**.
 
