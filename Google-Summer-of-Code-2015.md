@@ -6,8 +6,7 @@ Here are the projects we offer to mentor this summer:
 
 1. **Efficient model fitting for microstructure modelling**. 
 
-    Description: Implement Fast nonlinear least-squares and convex optimizers to fit models of microstructure with   
-    many parameters e.g. ActiveAx, CHARMED.  
+    Description: Implement Fast nonlinear least-squares and convex optimizers to fit models of microstructure with many parameters e.g. ActiveAx, CHARMED.  
 
     Difficulty: high. 
 
@@ -25,7 +24,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: Acquaintance with nipype is helpful, but not necessary. 
     
-    Mentors: [Eleftherios, Matthew, Chris](mailto:garyfallidis@gmail.com). 
+    Mentors: [Eleftherios Garyfallidis, Matthew Brett, Chris Filo Gorgolewski] (mailto:garyfallidis@gmail.com). 
 
 1. **3D visualizations**
 
@@ -91,7 +90,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with OpenMP. 
 
-    Mentor: [Eleftherios Garyfallidis, Maxime Descoteaux](mailto:garyfallidis@gmail.com)
+    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 1. **Tissue classifiers for tracking**
 
