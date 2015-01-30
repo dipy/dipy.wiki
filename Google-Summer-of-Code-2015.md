@@ -1,3 +1,5 @@
+Hi, anyone can change this right?
+
 We are happy to announce our application for the Google Summer of Code 2015. 
 
 GSoC is a project the enables students to learn by contributing to an open-source project, while receiving a stipend from Google, and mentorship from open-source software developers. For details about this year's GSoC, please refer to [this page](http://www.google-melange.com/gsoc/homepage/google/gsoc2015).
