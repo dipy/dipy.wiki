@@ -1,24 +1,14 @@
 We are happy to announce our application for the Google Summer of Code 2015. 
 
+If you are interested in participating as a student, please read [this](https://wiki.python.org/moin/SummerOfCode/Expectations) first.
+
 GSoC is a project the enables students to learn by contributing to an open-source project, while receiving a stipend from Google, and mentorship from open-source software developers. For details about this year's GSoC, please refer to [this page](http://www.google-melange.com/gsoc/homepage/google/gsoc2015).
 
-All participants* should have a basic knowledge of scientific programming in Python.
+All participants should have a basic knowledge of scientific programming in Python.
 Recommended book [Python for Data Analysis by Wes McKinney](http://shop.oreilly.com/product/0636920023784.do). 
-
-*with the exception of participants interested in project #
 
 
 Here are the projects we offer to mentor this summer:
-
-1. **Efficient model fitting for microstructure modelling**. 
-
-    Description: Models of the brain microstructure that take into account information from multiple tissue compartments (such as [ActiveAx](http://www.ncbi.nlm.nih.gov/pubmed/20580932) and [CHARMED](http://www.ncbi.nlm.nih.gov/pubmed/15979342)) estimate many parameters. As previously [demonstrated](http://www.ncbi.nlm.nih.gov/pubmed/25462697), one way to overcome this challenge is by posing this fitting problem as a convex optimization problem. The goal of this project will be to implement fast nonlinear least-squares and convex optimizers to fit this type of models.
-
-    Difficulty: high. 
-
-    Skills required: acquaintance with optimization; acquaintance with diffusion modeling. 
-
-    Mentor: [Ariel Rokem](mailto:arokem@gmail.com).  
 
 1. **User scripting APIs and Nipype integration** 
  
@@ -51,6 +41,16 @@ Here are the projects we offer to mentor this summer:
     Skills required: acquaintance with VTK is helpful, but not necessary. 
 
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+
+1. **Efficient model fitting for microstructure modelling**. 
+
+    Description: Models of the brain microstructure that take into account information from multiple tissue compartments (such as [ActiveAx](http://www.ncbi.nlm.nih.gov/pubmed/20580932) and [CHARMED](http://www.ncbi.nlm.nih.gov/pubmed/15979342)) estimate many parameters. As previously [demonstrated](http://www.ncbi.nlm.nih.gov/pubmed/25462697), one way to overcome this challenge is by posing this fitting problem as a convex optimization problem. The goal of this project will be to implement fast nonlinear least-squares and convex optimizers to fit this type of models.
+
+    Difficulty: high. 
+
+    Skills required: acquaintance with optimization; acquaintance with diffusion modeling. 
+
+    Mentor: [Ariel Rokem](mailto:arokem@gmail.com).  
 
 1. **Diffusion Kurtosis Imaging**
 
