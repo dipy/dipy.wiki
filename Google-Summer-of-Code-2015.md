@@ -66,24 +66,6 @@ Here are the projects we offer to mentor this summer:
     Skills required: acquaintance with diffusion MRI. 
     Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
 
-1. **Visualizations in the Jupyter/IPython notebook**
-
-    Description: The [IPython/Jupyter notebook](http://ipython.org/notebook.html) has revolutionized the way that 
-    science is being done 
-    (see this [article](http://www.nature.com/news/interactive-notebooks-sharing-the-code-1.16261) for 
-    some nice examples!). In this project, we will work on integrating the use of the notebook machinery in the 
-    day-to-day of users of dipy. We will use [xtk](https://github.com/xtk/X#readme), [vispy](http://vispy.org/), 
-    and/or other technologies to make it possible to create interactive visualizations in the notebook, and really 
-    reproducible research workflows. 
-
-    Difficulty: intermediate.
-
-    Skills required: acquaintance with Jupyter notebook machinery would be helpful; javascript. 
-
-    Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
-
-
-
 1. **EPI and other types of motion correction and preprocessing**.
 
     Description: The first few steps in the analysis of DWI data are often crucial. Currently, we do not have  
