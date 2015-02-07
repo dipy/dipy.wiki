@@ -18,7 +18,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with VTK is an advantage. 
 
-    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com).
+    Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com).
 
 1. **Efficient model fitting for microstructure modelling**. 
 
@@ -28,7 +28,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with optimization; acquaintance with diffusion modeling. 
 
-    Mentor: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com).  
+    Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com).  
 
 1. **Diffusion Kurtosis Imaging**
 
@@ -37,7 +37,7 @@ Here are the projects we offer to mentor this summer:
     Difficulty: high. 
     
     Skills required: acquaintance with diffusion MRI. 
-    Mentor: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
+    Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 1. **Offline quality assurance (QA) using a publicly available dataset**
 
@@ -47,7 +47,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with diffusion MRI, and with dipy. 
 
-    Mentor: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com)
+    Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com)
 
 1. **Tissue classifiers for tracking**
 
@@ -57,6 +57,6 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with diffusion MRI. 
 
-    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com)
+    Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com)
 
 
