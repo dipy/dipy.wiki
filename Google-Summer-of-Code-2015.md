@@ -94,6 +94,16 @@ Here are the projects we offer to mentor this summer:
 
     Mentor: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com)
 
+1. **Tissue classifiers for tracking**
+
+    Description: Create accurate tissue classifiers to guide tracking: those can be using T1 or DWI data.       If    
+    with DWI is even more accurate than T1 it's a bonus. 
+
+    Difficulty: high. 
+
+    Skills required: acquaintance with diffusion MRI. 
+
+    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 
 
