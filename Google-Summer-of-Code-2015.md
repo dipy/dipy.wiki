@@ -96,8 +96,7 @@ Here are the projects we offer to mentor this summer:
 
 1. **Tissue classifiers for tracking**
 
-    Description: Create accurate tissue classifiers to guide tracking: those can be using T1 or DWI data.       If    
-    with DWI is even more accurate than T1 it's a bonus. 
+    Description: Research in the last couple of years has shown that using a tissue classifier in tracking can be of great benefit for creating more accurate tracks, more efficiently. The goal of this project will be to create accurate tissue classifiers to guide tracking. To do that, we will assess classifiers using T1-weighted or DWI data. There will be a great benefit to discovering that we can do this more accurately with DWI than with T1-weighted images!
 
     Difficulty: high. 
 
