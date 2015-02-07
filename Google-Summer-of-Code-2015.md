@@ -51,11 +51,11 @@ Here are the projects we offer to mentor this summer:
 
 1. **Tissue classifiers for tracking**
 
-    Description: Research in the last couple of years has shown that using a tissue classifier in tracking can be of great benefit for creating more accurate tracks, more efficiently. The goal of this project will be to create accurate tissue classifiers to guide tracking. To do that, we will assess classifiers using T1-weighted or DWI data. There will be a great benefit to discovering that we can do this more accurately with DWI than with T1-weighted images!
+    Description: Research in the last couple of years has shown that using a tissue classifier in tracking can be of great benefit for creating more accurate representations of the underlying white matter anatomy. The goal of this project will be to create accurate tissue classifiers to guide tracking. So this is basically an image segmentation task. To do that, we will have to implement a couple of popular algorithms using T1-weighted and/or invent a new one using DWI data. Sounds fun?
 
-    Difficulty: high. 
+    Difficulty: intermediate. 
 
-    Skills required: acquaintance with diffusion MRI. 
+    Skills required: acquaintance with diffusion MRI and image segmentation. 
 
     Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com)
 
