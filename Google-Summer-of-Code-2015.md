@@ -16,7 +16,7 @@ Here are the projects we offer to mentor this summer:
 
     Difficulty: high. 
 
-    Skills required: acquaintance with VTK is an advantage. 
+    Skills required: acquaintance with VTK is an advantage, knowledge of 3D graphics is required. 
 
     Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com).
 
