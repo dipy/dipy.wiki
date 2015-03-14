@@ -20,9 +20,9 @@ Here are the projects we offer to mentor this summer:
 
     Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com).
 
-2. **Use directional information to improve dMRI registration**. 
+1. **Use directional information to improve dMRI registration**. 
 
-    Description: Currently in DIPY we have a framework for nonlinear registration based on the idea of Symmetric Normalization [SyN](http://www.ncbi.nlm.nih.gov/pubmed/17659998). This framework allows to create new similarity metrics (e.g. cross correlation, or mutual information) and let the optimization of SyN to warp the images. Now, in diffusion MRI we can have in each voxel orientation distributions. The goal of the project would be to use additionally this orientation information to drive the registration. So now we do not only warp but also re-orient the orientation distributions while warping. [This paper](http://www.ncbi.nlm.nih.gov/pubmed/21316463) is a must read.
+    Description: Currently in DIPY we have a framework for nonlinear registration based on the idea of Symmetric Normalization [SyN](http://www.ncbi.nlm.nih.gov/pubmed/17659998). This framework allows to create new similarity metrics (e.g. cross correlation, or mutual information) and let the optimization of SyN to warp the images. Now, in diffusion MRI we can have in each voxel orientation distributions. The goal of the project is to use additionally this orientation information to drive the registration. So now we do not only warp but also re-orient the orientation distributions while warping. In other words,  you will have to create a new orientation distribution based metric which will work inside our existing SyN framework. [This paper](http://www.ncbi.nlm.nih.gov/pubmed/21316463) is a must read.
 
     Difficulty: high 
 
@@ -58,5 +58,4 @@ Here are the projects we offer to mentor this summer:
     Skills required: acquaintance with diffusion MRI and image segmentation. 
 
     Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com)
-
 
