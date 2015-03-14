@@ -20,15 +20,15 @@ Here are the projects we offer to mentor this summer:
 
     Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com).
 
-1. **Efficient model fitting for microstructure modelling**. 
+2. **Use directional information to improve dMRI registration**. 
 
-    Description: Models of the brain microstructure that take into account information from multiple tissue compartments (such as [ActiveAx](http://www.ncbi.nlm.nih.gov/pubmed/20580932) and [CHARMED](http://www.ncbi.nlm.nih.gov/pubmed/15979342)) estimate many parameters. As previously [demonstrated](http://www.ncbi.nlm.nih.gov/pubmed/25462697), one way to overcome this challenge is by posing this fitting problem as a convex optimization problem. The goal of this project will be to implement fast nonlinear least-squares and convex optimizers to fit this type of models.
+    Description: Currently in DIPY we have a framework for nonlinear registration based on the idea of Symmetric Normalization [SyN](http://www.ncbi.nlm.nih.gov/pubmed/17659998). This framework allows to create new similarity metrics (e.g. cross correlation, or mutual information) and let the optimization of SyN to warp the images. Now, in diffusion MRI we can have in each voxel orientation distributions. The goal of the project would be to use additionally this orientation information to drive the registration. So now we do not only warp but also re-orient the orientation distributions while warping. [This paper](http://www.ncbi.nlm.nih.gov/pubmed/21316463) is a must read.
 
-    Difficulty: high. 
+    Difficulty: high 
 
-    Skills required: acquaintance with optimization; acquaintance with diffusion modeling. 
+    Skills required: expertise in registration; acquaintance with diffusion modelling. 
 
-    Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com).  
+    Mentors: [Matthew Brett](mailto:matthew.brett@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com).  
 
 1. **Diffusion Kurtosis Imaging**
 
