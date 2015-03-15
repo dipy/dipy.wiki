@@ -8,7 +8,7 @@
    Mentor: [Eleftherios Garyfallidis, Maxime Descoteaux](mailto:garyfallidis@gmail.com)  
 
 
-   1. **Add multithreading (OpenMP) capabilities to SyN**
+1. **Add multithreading (OpenMP) capabilities to SyN**
     
     Description: look at SLR for inspiration. 
 
@@ -17,8 +17,6 @@
     Skills required: acquaintance with OpenMP. 
 
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
-
-
 
     
 1. **Optimal BET**
@@ -32,21 +30,3 @@
     
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
-1. **MAP MRI**
-
-    Description: Create, extend and compare MAP MRI maps using dipy's registration tools.
-
-    Difficulty: super high. 
-    
-    Skills required: acquaintance with diffusion MRI. 
-    Mentor: [Eleftherios Garyfallidis](garyfallidis@gmail.com)
-
-1. **Advanced statistical analysis on bundles**
-
-    Description: Apply statistical techniques in cross-sections of homologous bundles
-    across populations.
-
-    Difficulty: super high. 
-    
-    Skills required: good knowledge of statistics. 
-    Mentor: [Eleftherios Garyfallidis](garyfallidis@gmail.com)
