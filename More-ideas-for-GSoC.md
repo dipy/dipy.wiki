@@ -41,16 +41,6 @@
     Skills required: acquaintance with diffusion MRI. 
     Mentor: [Eleftherios Garyfallidis](garyfallidis@gmail.com)
 
-1. **Use direction information to improve registration**
-
-    Description: Create a new metric which can use our SyN algorithm to register tensors
-    or spherical harmonic coefficients.
-
-    Difficulty: super high. 
-    
-    Skills required: acquaintance with diffusion MRI and registration. 
-    Mentor: [Eleftherios Garyfallidis](garyfallidis@gmail.com)
-
 1. **Advanced statistical analysis on bundles**
 
     Description: Apply statistical techniques in cross-sections of homologous bundles
