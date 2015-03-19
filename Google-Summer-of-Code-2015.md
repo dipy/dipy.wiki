@@ -18,7 +18,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with VTK is an advantage, knowledge of 3D graphics is required. 
 
-    Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com).
+    Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com) and [Matthew Brett](mailto:matthew.brett@gmail.com).
 
 1. **Use directional information to improve dMRI registration**. 
 
@@ -28,7 +28,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: expertise in registration; acquaintance with diffusion modelling. 
 
-    Mentors: [Matthew Brett](mailto:matthew.brett@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com).  
+    Mentors: [Matthew Brett](mailto:matthew.brett@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Matthew Brett](mailto:matthew.brett@gmail.com).  
 
 1. **Diffusion Kurtosis Imaging**
 
@@ -37,7 +37,7 @@ Here are the projects we offer to mentor this summer:
     Difficulty: high. 
     
     Skills required: acquaintance with diffusion MRI. 
-    Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
+    Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Matthew Brett](mailto:matthew.brett@gmail.com).
 
 1. **Offline quality assurance (QA) using a publicly available dataset**
 
@@ -47,7 +47,7 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with diffusion MRI, and with dipy. 
 
-    Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com)
+    Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com) and [Matthew Brett](mailto:matthew.brett@gmail.com).
 
 1. **Tissue classifiers for tracking**
 
@@ -57,5 +57,5 @@ Here are the projects we offer to mentor this summer:
 
     Skills required: acquaintance with diffusion MRI and image segmentation. 
 
-    Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com)
+    Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com) and [Matthew Brett](mailto:matthew.brett@gmail.com)
 
