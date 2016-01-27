@@ -18,3 +18,9 @@ All participants should have basic knowledge of scientific computing and develop
     Skills required: acquaintance with diffusion MRI, and with dipy. Acquaintance with cloud computing is a plus.
 
     Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com).
+
+2. ** CHARMED: biophysical modeling of multi b-value data ** 
+    
+    Description: The [CHARMED model](http://www.ncbi.nlm.nih.gov/pubmed/15979342) describes the diffusion signal as a combination of hindered and restricted components. This advanced model, when applied to data with multiple b-values, can be used to make inferences about tissue structure and biophysics. The GSoC project will focus on an efficient and well-tested implementation of the CHARMED model in the Dipy reconstruction module. 
+
+    Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
