@@ -9,7 +9,7 @@ All participants should have basic knowledge of scientific computing and develop
 
 ## Projects
 
-1. **Continuous quality assurance (QA) in cloud computing environment **
+1. *Continuous quality assurance (QA) in cloud computing environment*
 
     Description: The ultimate demonstration of a tool is in its use in realistic and important cases. The analysis of high-quality publicly available data-sets (e.g. from the [Human Connectome Project](http://www.humanconnectome.org/)) is one compelling case. The goal of this project, is to create a pipeline for analysis of such a data-set, and to reproducibly execute this analysis on a cloud computing resource, as a way to benchmark the tools available through dipy, and perform QA, to detect regressions in the performance of these tools. This will also be a public show-case of the project, as a way to interest new users. 
 
@@ -19,7 +19,7 @@ All participants should have basic knowledge of scientific computing and develop
 
     Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com).
 
-2. ** CHARMED: biophysical modeling of multi b-value data ** 
+2. *CHARMED: biophysical modeling of multi b-value data* 
     
     Description: The [CHARMED model](http://www.ncbi.nlm.nih.gov/pubmed/15979342) describes the diffusion signal as a combination of hindered and restricted components. This advanced model, when applied to data with multiple b-values, can be used to make inferences about tissue structure and biophysics. The GSoC project will focus on an efficient and well-tested implementation of the CHARMED model in the Dipy reconstruction module. 
 
