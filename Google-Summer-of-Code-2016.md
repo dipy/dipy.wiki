@@ -1,4 +1,4 @@
-## How to become a part of Dipy Google Summer of Code 2016
+## How to become a part of DIPY's Google Summer of Code 2016
 
 GSoC is a program the allows students to learn by contributing to an open-source project, while receiving a fellowship from Google, and mentorship from open-source software developers. For details about this year's GSoC, please refer to [this page](https://developers.google.com/open-source/gsoc/).
 
