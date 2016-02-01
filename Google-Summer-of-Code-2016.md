@@ -29,7 +29,7 @@ All participants should have basic knowledge of scientific computing and develop
 
 3. *Develop a new DIPY website with more interactive features*
 
-    Description: The current [DIPY] website is based on Sphinx and allows for only one documentation to be online (the development version). One of the tasks of this project will be to create a new github repository which will be only for Dipy's website.Right now the website is under the doc folder of the dipy repository. In this new repository a new responsive website will be created which upon other things will allow for hosting documentations for multiple versions. Additionally, the new website will allow for direct insertion of news and connections and updates to social media. 
+    Description: The current [DIPY](http://dipy.org) website is based on Sphinx and allows for only one documentation to be online (the development version). One of the tasks of this project will be to create a new github repository which will be only for Dipy's website.Right now the website is under the doc folder of the dipy repository. In this new repository a new responsive website will be created which upon other things will allow for hosting documentations for multiple versions. Additionally, the new website will allow for direct insertion of news and connections and updates to social media. 
  
     Difficulty: intermediate
 
