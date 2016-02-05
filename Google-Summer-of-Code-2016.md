@@ -38,3 +38,8 @@ All participants should have basic knowledge of scientific computing and develop
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 
+4. DKI enhancements
+
+    Description: diffusion kurtosis imaging (DKI) is an extension of the classic DTI model. In the previous GSoC, Rafael Henriques implemented the DKI model fitting and estimation. This project proposes to extend our current implementation of diffusion kurtosis with a few different improvements. The first extension will allow us to estimate additional parameters of white matter "integrity" based on the diffusion kurtosis model (see [paper](http://www.sciencedirect.com/science/article/pii/S1053811911006148) by Fieremans and colleagues). The second extension will allow us to use the DKI model for tractography (see [paper](http://www.ncbi.nlm.nih.gov/pubmed/26275886)). Finally, we will also implement the REKINDLE algorithm, which allows robust fitting of DKI parameters (see [paper](http://onlinelibrary.wiley.com/doi/10.1002/mrm.25165/abstract)).
+
+    Mentors: [Ariel Rokem](mailto: arokem@gmail.com) and Rafael Henriques
