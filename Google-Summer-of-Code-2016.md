@@ -35,7 +35,7 @@ All participants should have basic knowledge of scientific computing and develop
 
     Skills required: Django, bootstrap, javascript, sphinx and expertise in web development
 
-    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
+    Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Jean-Christophe Houde](jean.christophe.houde@gmail.com )
 
 
 4. DKI enhancements
