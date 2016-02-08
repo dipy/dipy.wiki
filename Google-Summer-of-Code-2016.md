@@ -49,7 +49,7 @@ All participants should have basic knowledge of scientific computing and develop
 
 5. *IVIM: Simultaneous modeling of perfusion and diffusion*
 
-    Description: The IVIM model uniquely describes the diffusion and perfusion from data with multiple b-values (see [this paper](http://pubs.rsna.org/doi/abs/10.1148/radiology.161.2.3763909) or [this paper](http://onlinelibrary.wiley.com/doi/10.1002/jmri.24195/full)). It has been used to investigate brain disease, stroke, aging, and liver fibrosis among other medical and neuroscience applications. This project proposes porting a [previous implementation of IVIM processing by Eric Peterson](https://github.com/etpeterson/IVIM_fitting) into Dipy. Further extensions would be to implement the Jacobian for speed improvements in the nonlinear fitting and improvements in the fitting algorithm to improve robustness.
+    Description: The IVIM model uniquely describes the diffusion and perfusion from data with multiple b-values ((see [this paper](http://pubs.rsna.org/doi/abs/10.1148/radiology.161.2.3763909) or [this paper](http://onlinelibrary.wiley.com/doi/10.1002/jmri.24195/full))). It has been used to investigate brain disease, stroke, aging, and liver fibrosis among other medical and neuroscience applications. This project proposes porting a [previous implementation of IVIM processing by Eric Peterson](https://github.com/etpeterson/IVIM_fitting) into Dipy. Further extensions would be to implement the Jacobian for speed improvements in the nonlinear fitting and improvements in the fitting algorithm to improve robustness.
 
     Difficulty: intermediate
 
