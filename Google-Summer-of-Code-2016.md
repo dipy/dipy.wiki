@@ -38,16 +38,16 @@ All participants should have basic knowledge of scientific computing and develop
     Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Jean-Christophe Houde](jean.christophe.houde@gmail.com )
 
 
-4. DKI enhancements
+4. *DKI enhancements*
 
-    Description: diffusion kurtosis imaging (DKI) is an extension of the classic DTI model. In the previous GSoC, Rafael Henriques implemented the DKI model fitting and estimation. This project proposes to extend our current implementation of diffusion kurtosis with a few different improvements. The first extension will allow us to estimate additional parameters of white matter "integrity" based on the diffusion kurtosis model (see [paper](http://www.sciencedirect.com/science/article/pii/S1053811911006148) by Fieremans and colleagues). The second extension will allow us to use the DKI model for tractography (see [paper](http://www.ncbi.nlm.nih.gov/pubmed/26275886)). Finally, we will also implement the REKINDLE algorithm, which allows robust fitting of DKI parameters (see [paper](http://onlinelibrary.wiley.com/doi/10.1002/mrm.25165/abstract)).
+    Description: diffusion kurtosis imaging (DKI) is an extension of the classic DTI model. In the previous GSoC, [Rafael Henriques implemented the DKI model fitting and estimation](http://gsoc2015dipydki.blogspot.com/). This project proposes to extend our current implementation of diffusion kurtosis with a few different improvements. The first extension will allow us to estimate additional parameters of white matter "integrity" based on the diffusion kurtosis model (see [paper](http://www.sciencedirect.com/science/article/pii/S1053811911006148) by Fieremans and colleagues). The second extension will allow us to use the DKI model for tractography (see [paper](http://www.ncbi.nlm.nih.gov/pubmed/26275886)). Finally, we will also implement the REKINDLE algorithm, which allows robust fitting of DKI parameters (see [paper](http://onlinelibrary.wiley.com/doi/10.1002/mrm.25165/abstract)).
 
-    Difficulty: skilled, knowledge in diffusion MRI preferred
+    Difficulty: high -- knowledge in diffusion MRI preferred
 
     Mentors: [Ariel Rokem](mailto: arokem@gmail.com) and Rafael Henriques
 
 
-5. IVIM: Simultaneous modeling of perfusion and diffusion
+5. *IVIM: Simultaneous modeling of perfusion and diffusion*
 
     Description: The IVIM model uniquely describes the diffusion and perfusion from data with multiple b-values (see [this paper](http://pubs.rsna.org/doi/abs/10.1148/radiology.161.2.3763909) or [this paper](http://onlinelibrary.wiley.com/doi/10.1002/jmri.24195/full)). It has been used to investigate brain disease, stroke, aging, and liver fibrosis among other medical and neuroscience applications. This project proposes porting a [previous implementation of IVIM processing by Eric Peterson](https://github.com/etpeterson/IVIM_fitting) into Dipy. Further extensions would be to implement the Jacobian for speed improvements in the nonlinear fitting and improvements in the fitting algorithm to improve robustness.
 
