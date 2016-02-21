@@ -40,15 +40,3 @@ And provide that to yarik/michael
 Long releasing (full description)
 
 http://nipy.org/dipy/devel/make_release.html
-
-Promotion
-
-1. Mail the lists
-2. Create FB page
-3. Update G+ page
-4. Tell friends
-5. Tell in Neurostars
-
-Todo
-1. Add citation in website
-2. Create gif
