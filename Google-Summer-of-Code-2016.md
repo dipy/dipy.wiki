@@ -54,3 +54,16 @@ All participants should have basic knowledge of scientific computing and develop
     Difficulty: intermediate
 
     Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and Eric Peterson
+
+6. *Scifi UI using Python-VTK in DIPY.VIZ*
+
+    Description: The main idea will be to develop new futuristic widgets directly using VTK (Visualization Toolkit) without calling any external libraries. So, no Qt! Only VTK which is written already in OpenGL. Here are some recent tutorials to have a look http://dipy.org/examples_index.html#id15 and start playing with.
+
+Those new widgets are useful because we want to use them to navigate in tractographies and allow neurosurgeons and other neuroscientists to have a unique impression and user experience when using our tools. We also want to be lightweight and as multiplaform as possible.
+
+Have you watched Guardians of the Galaxy? We want to create with this project the very basic tools so that in some years, we can do something like that https://vimeo.com/103533906 but of course applied for tractography exploration not for space travelling. For example, some of the tasks will be to develop a filedialogue, a sliding panel with buttons and add dynamic actor menus (3D menus on objects - like in games). 
+
+    Difficulty: hard (ninja level)
+    Skills required: Python, OpenGL and VTK
+    Mentors: [Marc-Alexandre Côté](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com)
+    
