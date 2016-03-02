@@ -65,5 +65,5 @@ Have you watched Guardians of the Galaxy? We want to create with this project th
 
     Skills required: Python, OpenGL and VTK
 
-    Mentors: [Marc-Alexandre Côté](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com)
+    Mentors: [Marc-Alexandre Côté](mailto:marc.cote.19@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com)
     
