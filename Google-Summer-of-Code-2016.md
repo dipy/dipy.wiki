@@ -35,7 +35,7 @@ All participants should have basic knowledge of scientific computing and develop
 
     Skills required: Django, bootstrap, javascript, sphinx and expertise in web development
 
-    Project is full: We had already more than 40 excellent people applying for this project and it will be impossible to interview more of them. So, this project is now closed for newer applicants. Please look at the other exciting projects. 
+    Project is full: We had already more than 40 excellent people applying for this project and it will be impossible to interview more of them. **So, this project is now closed for new applicants**. Please look and apply to the other exciting projects. 
 
     Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Jean-Christophe Houde](jean.christophe.houde@gmail.com )
 
