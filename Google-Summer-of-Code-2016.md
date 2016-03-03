@@ -63,7 +63,7 @@ All participants should have basic knowledge of scientific computing and develop
 Those new widgets are useful because we want to use them to navigate in tractographies and allow neurosurgeons and other neuroscientists to have a unique impression and user experience when using our tools. We also want to be lightweight and as multiplaform as possible.
 Have you watched Guardians of the Galaxy? We want to create with this project the very basic tools so that in some years, we can do something like that https://vimeo.com/103533906 but of course applied for tractography exploration not for space travelling. For example, some of the tasks will be to develop a filedialogue, a sliding panel with buttons and add dynamic actor menus (3D menus on objects - like in games). 
 
-    Difficulty: hard
+    Difficulty: high
 
     Skills required: Python, OpenGL and VTK
 
@@ -73,7 +73,7 @@ Have you watched Guardians of the Galaxy? We want to create with this project th
 
     Description: Create a method for automatic denoising of diffusion MRI and structural MR datasets. Currently we need to estimate the noise of the signal which is often a bit troublesome. Local PCA will be the main method to try to implement in this project but the harder task will be to do so efficiently in Python/Cython without extra dependencies. After implementing this method, the next task will be to create a more robust brain extraction method from what is currently implemented in DIPY. For this task the student will have to think of his own strategies and take decisions on which methods to combine or implement to do so. 
 
-    Difficulty: hard
+    Difficulty: high
 
     Skills required: Python, Numpy, diffusion MRI, signal processing, DIPY
 
