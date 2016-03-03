@@ -27,13 +27,15 @@ All participants should have basic knowledge of scientific computing and develop
 
     Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
 
-3. *Develop a new DIPY website with more interactive features*
+3. *Develop a new DIPY website with more interactive features (project is full)*
 
     Description: The current [DIPY](http://dipy.org) website is based on Sphinx and allows for only one documentation to be online (the development version). One of the tasks of this project will be to create a new github repository which will be only for Dipy's website. Right now the website is under the doc folder of the dipy repository. In this new repository a new responsive website will be created which upon other things will allow for hosting documentations for multiple versions. Additionally, the new website will allow for direct insertion of news and connections and updates to social media. Most importantly, new algorithms are expected to be developed that will increase UX. More details soon.
  
     Difficulty: intermediate
 
     Skills required: Django, bootstrap, javascript, sphinx and expertise in web development
+
+    Project is full: We had already more than 40 excellent people applying for this project and it will be impossible to interview more of them. So, this project is now closed for newer applicants. Please look at the other exciting projects. 
 
     Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Jean-Christophe Houde](jean.christophe.houde@gmail.com )
 
