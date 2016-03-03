@@ -69,3 +69,12 @@ Have you watched Guardians of the Galaxy? We want to create with this project th
 
     Mentors: [Marc-Alexandre Côté](mailto:marc.cote.19@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com)
     
+7. *Automatic denoising and robust brain extraction*
+
+    Description: Create a method for automatic denoising of diffusion MRI and structural MR datasets. Currently we need to estimate the noise of the signal which is often a bit troublesome. Local PCA will be the main method to try to implement in this project but the harder task will be to do so efficiently in Python/Cython without extra dependencies. After implementing this method, the next task will be to create a more robust brain extraction method from what is currently implemented in DIPY. For this task the student will have to think of his own strategies and take decisions on which methods to combine or implement to do so. 
+
+    Difficulty: hard
+
+    Skills required: Python, Numpy, diffusion MRI, signal processing, DIPY
+
+    Mentors: [Eleftherios Garyfallidis](garyfallidis@gmail.com) and Omar Ocegueda.
