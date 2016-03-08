@@ -25,7 +25,7 @@ All participants should have basic knowledge of scientific computing and develop
 
     Difficulty: intermediate
 
-    Mentor: [Ariel Rokem](mailto:arokem@gmail.com)
+    Mentor: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](garyfallidis@gmail.com).
 
 3. *Develop a new DIPY website with more interactive features (project is full)*
 
