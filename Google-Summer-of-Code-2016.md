@@ -88,4 +88,4 @@ Have you watched Guardians of the Galaxy? We want to create with this project th
 
     Skills required: Familiarity with diffusion MRI, numpy, scipy.
 
-    Mentors: [Ariel Rokem](arokem@gmail.com).
+    Mentors: [Ariel Rokem](arokem@gmail.com) and Bob Dougherty.
