@@ -78,3 +78,14 @@ Have you watched Guardians of the Galaxy? We want to create with this project th
     Skills required: Python, Numpy, diffusion MRI, signal processing, DIPY
 
     Mentors: [Eleftherios Garyfallidis](garyfallidis@gmail.com) and Omar Ocegueda.
+
+
+8. *Eddy current correction*
+
+    Description: Eddy currents are artifacts that affect diffusion MRI measurements. A common preprocessing step is to correct for these artifacts. In this project, we will implement a [popular algorithm for eddy current correction](http://www.ncbi.nlm.nih.gov/pubmed/14705050).
+
+    Difficulty: moderate
+
+    Skills required: Familiarity with diffusion MRI, numpy, scipy.
+
+    Mentors: [Ariel Rokem](arokem@gmail.com).
