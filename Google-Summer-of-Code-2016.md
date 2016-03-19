@@ -77,7 +77,7 @@ Have you watched Guardians of the Galaxy? We want to create with this project th
 
     Skills required: Python, Numpy, diffusion MRI, signal processing, DIPY
 
-    Mentors: [Eleftherios Garyfallidis](garyfallidis@gmail.com) and Omar Ocegueda.
+    Mentors: [Eleftherios Garyfallidis](garyfallidis@gmail.com), Omar Ocegueda and [Julio Villalon](jevillalonr@gmail.com).
 
 
 8. *Eddy current correction*
