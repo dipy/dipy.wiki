@@ -55,7 +55,7 @@ All participants should have basic knowledge of scientific computing and develop
 
     Difficulty: intermediate
 
-    Mentors: [Ariel Rokem](mailto:arokem@gmail.com) and Eric Peterson
+    Mentors: [Ariel Rokem](mailto:arokem@gmail.com), Eric Peterson and [Rafael Henriques](rafaelnh21@gmail.com).
 
 6. *Scifi UI using Python-VTK in DIPY.VIZ*
 
@@ -77,7 +77,7 @@ Have you watched Guardians of the Galaxy? We want to create with this project th
 
     Skills required: Python, Numpy, diffusion MRI, signal processing, DIPY
 
-    Mentors: [Eleftherios Garyfallidis](garyfallidis@gmail.com), Omar Ocegueda and [Julio Villalon](jevillalonr@gmail.com).
+    Mentors: [Eleftherios Garyfallidis](garyfallidis@gmail.com), Omar Ocegueda, [Julio Villalon](jevillalonr@gmail.com) and [Rafael Henriques](rafaelnh21@gmail.com).
 
 
 8. *Eddy current correction*
