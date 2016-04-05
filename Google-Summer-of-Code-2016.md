@@ -37,7 +37,7 @@ All participants should have basic knowledge of scientific computing and develop
 
     Project is full: We had already more than 40 excellent people applying for this project and it will be impossible to interview more of them. **So, this specific project is now closed for new applicants, contacting us after 2nd of March**. Please look and apply to the other exciting projects. 
 
-    Mentors: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Jean-Christophe Houde](jean.christophe.houde@gmail.com )
+    Mentors: [Jean-Christophe Houde](jean.christophe.houde@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 
 4. *DKI enhancements*
