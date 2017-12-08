@@ -1,22 +1,26 @@
 This is work in progress.
 
-1. ** Extend Visualization **
- What needs to be done and why is it important.
+1. **Extend Visualization**
+ 
+    What needs to be done and why is it important.
+
     UI, 3D UIs
 
     Difficulty: medium
 
     Skills required: Python, OpenGL and VTK
+
     Mentors: Mentor: [David Reagan, Serge, Ranveer, Marc-Alex](mailto:) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
-2. ** Shaders in VTK **
+2. **Shaders in VTK**
      
-     Skills required: GLSL, Python, OpenGL and VTK
-Mentors: [David Reagan, Serge, Ranveer, Marc-Alex](mailto:) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+    Skills required: GLSL, Python, OpenGL and VTK
 
-3. ** Microstructure **
+    Mentors: [David Reagan, Serge, Ranveer, Marc-Alex](mailto:) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
-Mentors: [Maryam](mailto:) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+3. **Microstructure**
+
+    Mentors: [Maryam](mailto:) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 
 4. **Local PCA denoising - multithreaded**
