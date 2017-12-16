@@ -60,5 +60,5 @@ This is work in progress.
     Description: QuickBundles is an extremely fast algorithm that can be used in a series of fields and datasets.
 
     Difficulty: high
-    Skills required: Python, machine learning. Especially, unsupervised learning.
+    Skills required: Python/Cython, machine learning. Especially, unsupervised learning. Knowledge of scikit-learn advantage.
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
