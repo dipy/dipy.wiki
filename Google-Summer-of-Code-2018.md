@@ -43,19 +43,10 @@ This is work in progress.
 
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
-    
-6. **Optimal BET**
+  
 
-    Description: brain extraction both for T1 and B0 images which works for severely deformed brains (e.g. from 
-    accidents) using a template and SyN. 
 
-    Difficulty: high. 
-
-    Skills required: familiarity with registration methods. 
-    
-    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
-
-7. **Extend Clustering Framework**
+6. **Extend Clustering Framework**
 
     Description: QuickBundles is an extremely fast algorithm that can be used in a series of fields and datasets.
 
