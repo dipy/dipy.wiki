@@ -7,7 +7,19 @@ Before considering becoming part of the DIPY GSoC, please read about our [expect
 All participants should have basic knowledge of scientific computing and development in Python. For a comprehensive introduction to these topics, please refer to the book [Effective Computation in Physics](http://shop.oreilly.com/product/0636920033424.do) by Katy Huff and Anthony Scopatz. 
 However, you should be already familiar with data analysis using Python and Numpy before applying.
 
+Also, do ask questions in our Gitter channel https://gitter.im/nipy/dipy
+
 ## Projects
+
+1. **DIPY workflows**
+    Description: Create new dipy.workflows and make those executable in different platforms. 
+
+    Difficulty: low
+
+    Skills required: Numpy, Python, py2exe or pyinstaller. 
+
+    Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
+
 
 1. **Extend Visualization**
  
@@ -19,59 +31,56 @@ However, you should be already familiar with data analysis using Python and Nump
 
     Skills required: Python, OpenGL and VTK
 
-    Mentors: Mentor: [David Reagan, Serge, Ranveer, Marc-Alex, Eleftherios](mailto:) and [Eleftherios Garyfallidis](mailto:dmreagan@iu.edu) 
+    Mentors: Mentor: [David Reagan, Ranveer, Marc-Alex, Eleftherios](mailto:dmreagan@iu.edu) and [Eleftherios Garyfallidis](mailto:dmreagan@iu.edu) 
 
 2. **Shaders in VTK**
      
     Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning visualizations of the brain.
 
+    Difficulty: high
+
     Skills required: GLSL, Python, OpenGL and VTK
 
-    Mentors: [David Reagan, Serge, Ranveer, Marc-Alex](mailto:) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+    Mentors: [David Reagan, Ranveer, Marc-Alex](mailto:dmreagan@iu.edu) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 3. **Microstructure**
 
     Description: This is a model fitting project. You will be required to extend our microstructure model.
-    
-    Skills required: graduate level, mathematical optimization, Python
-    Mentors: [Maryam](mailto:) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
+    Difficulty: high
 
-4. **Local PCA denoising - multithreaded**
-
-   Description: implement LPCA in parallel. 
-
-   Difficulty: high. 
+    Skills required: MSc or PhD level, mathematical optimization, Python
    
-   Skills required: familiarity with denoising is a plus.  
-
-   Mentor: [Ariel Rokem](mailto:arokem@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)  
+   Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 
-5. **Add multithreading (OpenMP) capabilities to SyN**
+4. **Add multithreading (OpenMP) capabilities to Nonrigid image registration**
     
-    Description: look at SLR for inspiration. 
+    Description: We have some really nice code for nonrigid registration that needs to be parallelized. 
 
     Difficulty: intermediate. 
 
-    Skills required: acquaintance with OpenMP. 
+    Skills required: acquaintance with OpenMP, Cython, Python, Numpy. 
 
-    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
+    Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
  
 
 6. **Extend Clustering Framework**
 
     Description: QuickBundles is an extremely fast algorithm that can be used in a series of fields and datasets.
+Your job will be to extend our existing framework to new datasets from NLP and other fields.
 
-    Difficulty: high
+    Difficulty: intermediate
     Skills required: Python/Cython, machine learning. Especially, unsupervised learning. Knowledge of scikit-learn is an advantage.
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
-7. **Extend Tracking Framework**
+7. **Tracking Framework**
 
     Description: Extend dipy.tracking with the following features.
 
     Difficulty: high
     Skills required: Python/Cython, knowledge of tracking. Available only for MSc or PhD students.
-    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
+    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Serge Koudoro](mailto:skab12@gmail.com) 
 
+
+    
