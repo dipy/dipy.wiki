@@ -31,7 +31,8 @@ Also, do ask questions in our Gitter channel https://gitter.im/nipy/dipy
 
     Skills required: Python, OpenGL and VTK
 
-    Mentors: Mentor: [David Reagan, Ranveer, Marc-Alex, Eleftherios](mailto:dmreagan@iu.edu) and [Eleftherios Garyfallidis](mailto:dmreagan@iu.edu) 
+    Mentors: Mentor: [David Reagan](mailto:dmreagan@iu.edu) and Ranveer Aggarwal(mailto:ranveeraggarwal@gmail.com)
+
 
 2. **Shaders in VTK**
      
@@ -41,7 +42,7 @@ Also, do ask questions in our Gitter channel https://gitter.im/nipy/dipy
 
     Skills required: GLSL, Python, OpenGL and VTK
 
-    Mentors: [David Reagan, Ranveer, Marc-Alex](mailto:dmreagan@iu.edu) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+    Mentors: [David Reagan, Ranveer](mailto:dmreagan@iu.edu) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 3. **Microstructure**
 
@@ -63,7 +64,7 @@ Also, do ask questions in our Gitter channel https://gitter.im/nipy/dipy
     Skills required: acquaintance with OpenMP, Cython, Python, Numpy. 
 
     Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
- 
+
 
 6. **Extend Clustering Framework**
 
@@ -71,15 +72,19 @@ Also, do ask questions in our Gitter channel https://gitter.im/nipy/dipy
 Your job will be to extend our existing framework to new datasets from NLP and other fields.
 
     Difficulty: intermediate
+
     Skills required: Python/Cython, machine learning. Especially, unsupervised learning. Knowledge of scikit-learn is an advantage.
-    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
+
+    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Serge Koudoro](mailto:skab12@gmail.com)
 
 7. **Tracking Framework**
 
     Description: Extend dipy.tracking with the following features.
 
     Difficulty: high
+
     Skills required: Python/Cython, knowledge of tracking. Available only for MSc or PhD students.
+
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Serge Koudoro](mailto:skab12@gmail.com) 
 
 
