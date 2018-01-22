@@ -12,11 +12,12 @@ Also, do ask questions in our Gitter channel https://gitter.im/nipy/dipy
 ## Projects
 
 1. **DIPY workflows**
+
     Description: Create new dipy.workflows and make those executable in different platforms. 
 
     Difficulty: low
 
-    Skills required: Numpy, Python, py2exe or pyinstaller. 
+    Skills required: Numpy, Python, pyinstaller. 
 
     Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
