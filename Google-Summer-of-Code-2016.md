@@ -4,8 +4,7 @@ GSoC is a program the allows students to learn by contributing to an open-source
 
 Before considering becoming part of the Dipy GSoC, please read about our [expectations](https://wiki.python.org/moin/SummerOfCode/Expectations). 
 
-All participants should have basic knowledge of scientific computing and development in Python. For a comprehensive introduction to these topics, please refer to the book [Effective Computation in Physics](http://shop.oreilly.com/product/0636920033424.do) by Katy Huff and Anthony Scopatz. However, you should
-be already familiar with data analysis using Python and Numpy before applying.
+All participants should have basic knowledge of scientific computing and development in Python. For a comprehensive introduction to these topics, please refer to the book [Effective Computation in Physics](http://shop.oreilly.com/product/0636920033424.do) by Katy Huff and Anthony Scopatz. 
 
 
 ## Projects
