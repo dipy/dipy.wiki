@@ -22,41 +22,20 @@ Also, do ask questions in our Gitter channel https://gitter.im/nipy/dipy
     Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 
-1. **Extend Visualization**
+2. **Extend Visualization**
  
     Description: Dipy.viz provides many visualization capabilities. However, interaction is still primitive.
     For this reason in our previous GSoC participation we built our own UI engine.
     In this project you will build scifi-like 3D user interfaces.  
 
-    Difficulty: medium
+    Difficulty: intermediate
 
     Skills required: Python, OpenGL and VTK
 
     Mentors: Mentor: [David Reagan](mailto:dmreagan@iu.edu) and Ranveer Aggarwal(mailto:ranveeraggarwal@gmail.com)
 
 
-2. **Shaders in VTK**
-     
-    Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning visualizations of the brain.
-
-    Difficulty: high
-
-    Skills required: GLSL, Python, OpenGL and VTK
-
-    Mentors: [David Reagan, Ranveer](mailto:dmreagan@iu.edu) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
-
-3. **Microstructure**
-
-    Description: This is a model fitting project. You will be required to extend our microstructure model.
-
-    Difficulty: high
-
-    Skills required: MSc or PhD level, mathematical optimization, Python
-   
-   Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
-
-
-4. **Add multithreading (OpenMP) capabilities to Nonrigid image registration**
+3. **Add multithreading (OpenMP) capabilities to Nonrigid image registration**
     
     Description: We have some really nice code for nonrigid registration that needs to be parallelized. 
 
@@ -67,7 +46,7 @@ Also, do ask questions in our Gitter channel https://gitter.im/nipy/dipy
     Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 
-6. **Extend Clustering Framework**
+4. **Extend Clustering Framework**
 
     Description: QuickBundles is an extremely fast algorithm that can be used in a series of fields and datasets.
 Your job will be to extend our existing framework to new datasets from NLP and other fields.
@@ -77,6 +56,26 @@ Your job will be to extend our existing framework to new datasets from NLP and o
     Skills required: Python/Cython, machine learning. Especially, unsupervised learning. Knowledge of scikit-learn is an advantage.
 
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Serge Koudoro](mailto:skab12@gmail.com)
+
+5. **Shaders in VTK**
+     
+    Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning visualizations of the brain.
+
+    Difficulty: high
+
+    Skills required: GLSL, Python, OpenGL and VTK
+
+    Mentors: [David Reagan, Ranveer](mailto:dmreagan@iu.edu) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+
+6. **Microstructure**
+
+    Description: This is a model fitting project. You will be required to extend our microstructure model.
+
+    Difficulty: high
+
+    Skills required: MSc or PhD level, mathematical optimization, Python
+   
+   Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 7. **Tracking Framework**
 
