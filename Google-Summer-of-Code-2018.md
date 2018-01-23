@@ -17,7 +17,7 @@ Be happy to ask questions directly in our Gitter channel https://gitter.im/nipy/
 
 Potential candidates should take a look at the guidelines on [how to contribute to DIPY](https://github.com/nipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc to DIPY already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC. The fix does not need to be related to your proposal. We have and will continue adding some beginner friendly issues in github.
 
-## Suggested Projects
+## Projects
 
 1. **DIPY workflows and Quality Assurance**
 
