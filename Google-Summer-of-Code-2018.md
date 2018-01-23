@@ -75,7 +75,7 @@ Your job will be to extend our existing framework to new datasets from NLP and o
      
     Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning visualizations of brain images and other scientific datasets. See example below
 
-![vizadv](http://gph.is/2n8G9R0)
+![vizadv](https://media.giphy.com/media/l49JEQvtIForHhvlC/giphy.gif)
 
 You will have to program vertex and fragment shaders to generate different effects on VTK polydata. For examples, see code [https://github.com/dmreagan/vtk-shaders](here).
 
