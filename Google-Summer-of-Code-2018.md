@@ -121,7 +121,7 @@ Potential candidates should take a look at the guidelines on [how to contribute 
     Description: This is a model fitting project. You will be required to extend our new microstructure 
     framework. You will be able to implement models such as Multi Tensor, NODDI, Axcaliber, CHARMED, Ball & 
     Sticks, Ball & Rackets all with three crossings and also all the combinations of Zeppelin, Cylinder, Dot and 
-    Ball compartments. 
+    Ball compartments. See MRI example below. How would you model these tiny structures?
 
     <p align="center">
         <img width="460" height="460" src="https://media3.giphy.com/media/4F2eiACLhUaZy/giphy.gif">
