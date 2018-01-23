@@ -96,14 +96,18 @@ Potential candidates should take a look at the guidelines on [how to contribute 
 5. **Extend Visualization - Focus in GLSL**
      
     Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning 
-    visualizations of brain images and other scientific datasets. See example below
+    visualizations of brain images and other scientific datasets. You will have to program vertex and fragment 
+    shaders to generate different effects on VTK polydata. For examples, see code [here]
+    (https://github.com/dmreagan/vtk-shaders). Here is an example without shaders 
 
     <p align="center">
         <img width="600" height="400" src="https://media.giphy.com/media/l49JEQvtIForHhvlC/giphy.gif">
     </p>
+   
+    You will have to update the code to enable shading when needed and if supported by the current computing 
+    system. Please also check tutorials starting with viz here 
 
-    You will have to program vertex and fragment shaders to generate different effects on VTK polydata. For 
-    examples, see code [here](https://github.com/dmreagan/vtk-shaders).
+    https://github.com/nipy/dipy/tree/master/doc/examples
 
     Difficulty: high
 
