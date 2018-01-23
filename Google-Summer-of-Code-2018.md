@@ -54,9 +54,13 @@ Skills required: Python, OpenGL and VTK
 Mentors: Mentor: [David Reagan](mailto:dmreagan@iu.edu) and [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com)
 
 
-3. **Add multithreading (OpenMP) capabilities to Nonrigid image registration**
+3. **Improve performance of nonrigid image registration**
     
-    Description: We have some really nice code for nonrigid registration that needs to be parallelized. 
+    Description: We have some really nice code for nonrigid registration that needs to be parallelized. The code is written in Python and Cython. You will need to work primarily on adding multithreading (OpenMP) capabilities in our Symmetric Normalization framework. Start by playing with the following tutorials
+
+https://github.com/nipy/dipy/blob/master/doc/examples/affine_registration_3d.py
+https://github.com/nipy/dipy/blob/master/doc/examples/syn_registration_2d.py
+https://github.com/nipy/dipy/blob/master/doc/examples/syn_registration_3d.py
 
     Difficulty: intermediate. 
 
