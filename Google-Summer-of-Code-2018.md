@@ -1,6 +1,6 @@
 ## Introduction to DIPY
 
-DIPY is a free and open source software project for computational neuroanatomy and medical data science. It focuses on diffusion magnetic resonance imaging (dMRI) analysis and tractography but also contains implementations of other computational imaging methods such as denoising and registration that are applicable to the greater medical imaging and image processing communities. Additionally, DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC for the 3rd time under the umbrella of the Python Software Foundation (PSF).
+DIPY is a free and open source software project for computational neuroanatomy and medical data science. DIPY contains algorithms for diffusion magnetic resonance imaging (dMRI) analysis and tractography but also contains implementations of other computational imaging methods such as denoising and registration that are applicable to the greater medical imaging and image processing communities. Additionally, DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC for the 3rd time under the umbrella of the Python Software Foundation (PSF).
 
 ## How to become a part of DIPY's Google Summer of Code 2018
 
@@ -84,15 +84,15 @@ You will have to program shaders for different effects on VTK polydata. For an e
 
     Mentors: [David Reagan](mailto:dmreagan@iu.edu), [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
-6. **Microstructure**
+6. **Implement new models for microstructure imaging**
 
-    Description: This is a model fitting project. You will be required to extend our microstructure model.
+    Description: This is a model fitting project. You will be required to extend our new microstructure framework. You will be able to implement models such as Multi Tensor, NODDI, Axcaliber, CHARMED, Ball & Sticks, Ball & Rackets all with three crossings and also all the combinations of Zeppelin, Cylinder, Dot and Ball compartments. 
 
     Difficulty: high
 
-    Skills required: MSc or PhD level, mathematical optimization, Python
+    Skills required: MSc or PhD level, mathematical optimization, Python, Numpy, Cython (bonus)
    
-   Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+   Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com), [Mauro Zucchelli](mailto:mauro.zucchelli88@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 7. **Tracking Framework**
 
