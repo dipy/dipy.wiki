@@ -40,7 +40,10 @@ DIPY uses existing technology such as the default argument parser of Python but 
     Description: Dipy.viz provides many visualization capabilities. However, interaction is still primitive.
     For this reason in our previous GSoC participation we built our own UI engine. See example below 
 
-![orbital](http://i.giphy.com/b0pJ7djNSIWFa.gif)
+<p align="center">
+  <img src="http://i.giphy.com/b0pJ7djNSIWFa.gif">
+</p>
+
 
 In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy ![video](https://www.youtube.com/watch?v=b0ve2nHEVWw).
 
