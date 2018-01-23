@@ -126,13 +126,13 @@ Potential candidates should take a look at the guidelines on [how to contribute 
    
     Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com), [Mauro Zucchelli](mailto:mauro.zucchelli88@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
-7. **Tracking Framework**
+7. **Extend and QA tracking framework**
 
-    Description: Extend dipy.tracking with the following features.
+    Description: Tractography is one of the great challenges in medical imaging. In DIPY we have implemented different tracking algorithms including deterministic, probabilistic and particle filtering algorithms. You will have to extend dipy.tracking with machine learning based algorithms. Also you will need to test your algorithm with different datasets of different resolutions.
 
     Difficulty: high
 
-    Skills required: Python/Cython, knowledge of tracking. Available only for MSc or PhD students.
+    Skills required: Python/Cython, knowledge of tractography. Available only for MSc or PhD students.
 
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Serge Koudoro](mailto:skab12@gmail.com) 
 
