@@ -17,16 +17,16 @@ Be happy to ask questions directly in our Gitter channel https://gitter.im/nipy/
 
 Potential candidates should take a look at the guidelines on [how to contribute to DIPY](https://github.com/nipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc (does not need to be related to your proposal) to DIPY already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC.
 
-
 ## Projects
 
-1. **DIPY workflows**
+1. **DIPY workflows and Quality Assurance**
 
-    Description: Create new dipy.workflows and make those executable in different platforms. 
+    Description: Create new dipy.workflows and make those executable in different platforms. DIPY has a unique system that allows to create command line interfaces in a systematic and precise way to run across platforms.
+DIPY uses existing technology such as the default argument parser of Python but enhances the parser using a software engineering process called introspection. Our IntrospectiveParser allows to generate workflows that can be executed both by the command line and using Python scripts. In this work, you will have to: a) take existing tutorials and generate new workflows from them. Test the workflows with new data and generate reports. b) Help with simplifying installation in the different operating systems.  
 
     Difficulty: low
 
-    Skills required: Numpy, Python, pyinstaller. 
+    Skills required: Numpy, Python, pyinstaller, image processing. 
 
     Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
