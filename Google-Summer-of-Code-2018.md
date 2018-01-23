@@ -38,15 +38,17 @@ DIPY uses existing technology such as the default argument parser of Python but 
 2. **Extend Visualization - Focus in UI**
  
     Description: Dipy.viz provides many visualization capabilities. However, interaction is still primitive.
-    For this reason in our previous GSoC participation we built our own UI engine. See example below ![orbital](http://i.giphy.com/b0pJ7djNSIWFa.gif)
+    For this reason in our previous GSoC participation we built our own UI engine. See example below 
 
-    In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy ![video](https://www.youtube.com/watch?v=b0ve2nHEVWw).
+![orbital](http://i.giphy.com/b0pJ7djNSIWFa.gif)
 
-    Difficulty: intermediate
+In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy ![video](https://www.youtube.com/watch?v=b0ve2nHEVWw).
 
-    Skills required: Python, OpenGL and VTK
+Difficulty: intermediate
 
-    Mentors: Mentor: [David Reagan](mailto:dmreagan@iu.edu) and [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com)
+Skills required: Python, OpenGL and VTK
+
+Mentors: Mentor: [David Reagan](mailto:dmreagan@iu.edu) and [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com)
 
 
 3. **Add multithreading (OpenMP) capabilities to Nonrigid image registration**
@@ -75,25 +77,31 @@ Your job will be to extend our existing framework to new datasets from NLP and o
      
     Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning visualizations of brain images and other scientific datasets. See example below
 
-![vizadv](https://media.giphy.com/media/l49JEQvtIForHhvlC/giphy.gif)
+<p align="center">
+  <img width="600" height="400" src="https://media.giphy.com/media/l49JEQvtIForHhvlC/giphy.gif">
+</p>
 
 You will have to program vertex and fragment shaders to generate different effects on VTK polydata. For examples, see code [https://github.com/dmreagan/vtk-shaders](here).
 
-    Difficulty: high
+Difficulty: high
 
-    Skills required: GLSL, Python, OpenGL and VTK
+Skills required: GLSL, Python, OpenGL and VTK
 
-    Mentors: [David Reagan](mailto:dmreagan@iu.edu), [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+Mentors: [David Reagan](mailto:dmreagan@iu.edu), [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 6. **Implement new models for microstructure imaging**
 
     Description: This is a model fitting project. You will be required to extend our new microstructure framework. You will be able to implement models such as Multi Tensor, NODDI, Axcaliber, CHARMED, Ball & Sticks, Ball & Rackets all with three crossings and also all the combinations of Zeppelin, Cylinder, Dot and Ball compartments. 
 
-    Difficulty: high
+<p align="center">
+  <img width="460" height="460" src="https://media3.giphy.com/media/4F2eiACLhUaZy/giphy.gif">
+</p>
 
-    Skills required: MSc or PhD level, mathematical optimization, Python, Numpy, Cython (bonus)
+Difficulty: high
+
+Skills required: MSc or PhD level, mathematical optimization, Python, Numpy, Cython (bonus)
    
-   Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com), [Mauro Zucchelli](mailto:mauro.zucchelli88@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com), [Mauro Zucchelli](mailto:mauro.zucchelli88@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 7. **Tracking Framework**
 
