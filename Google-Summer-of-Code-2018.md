@@ -21,18 +21,22 @@ Potential candidates should take a look at the guidelines on [how to contribute 
 
 1. **DIPY workflows and Quality Assurance**
 
-    Description: Create new dipy.workflows and make those executable in different platforms. DIPY has a unique system that allows to create command line interfaces in a systematic and precise way to run across platforms.
-DIPY uses existing technology such as the default argument parser of Python but enhances the parser using a software engineering process called introspection. Our IntrospectiveParser allows to generate workflows that can be executed both by the command line and using Python scripts. In this work, you will have to: 
+    Description: Create new dipy.workflows and make those executable in different platforms. DIPY has a unique 
+    system that allows to create command line interfaces in a systematic and precise way to run across platforms.
+    DIPY uses existing technology such as the default argument parser of Python but enhances the parser using a 
+    software engineering process called introspection. Our IntrospectiveParser allows to generate workflows that 
+    can be executed both by the command line and using Python scripts. In this work, you will have to: 
 
-* Take existing tutorials and generate new workflows from them. Test the workflows with new data and generate reports. 
+    * Take existing tutorials and generate new workflows from them. Test the workflows with new data and generate 
+    reports. 
 
-* Help with simplifying installation in the different operating systems.  
+    * Help with simplifying installation in the different operating systems.  
 
     Difficulty: low
 
     Skills required: Numpy, Python, pyinstaller (or similar), medical imaging. 
 
-    Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
+    Mentors: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis(mailto:garyfallidis@gmail.com)
 
 
 2. **Extend Visualization - Focus in UI**
@@ -44,23 +48,25 @@ DIPY uses existing technology such as the default argument parser of Python but 
   <img src="http://i.giphy.com/b0pJ7djNSIWFa.gif">
 </p>
 
+    In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy 
+    [video](https://www.youtube.com/watch?v=b0ve2nHEVWw).
 
-In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy [video](https://www.youtube.com/watch?v=b0ve2nHEVWw).
+    Difficulty: intermediate
 
-Difficulty: intermediate
+    Skills required: Python, OpenGL and VTK
 
-Skills required: Python, OpenGL and VTK
-
-Mentors: Mentor: [David Reagan](mailto:dmreagan@iu.edu) and [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com)
+    Mentors: [David Reagan](mailto:dmreagan@iu.edu) and [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com)
 
 
 3. **Improve performance of nonrigid image registration**
     
-    Description: We have some really nice code for nonrigid registration that needs to be parallelized. The code is written in Python and Cython. You will need to work primarily on adding multithreading (OpenMP) capabilities in our Symmetric Normalization framework. Start by playing with the following tutorials
+    Description: We have some really nice code for nonrigid registration that needs to be parallelized. The code 
+    is written in Python and Cython. You will need to work primarily on adding multithreading (OpenMP) 
+    capabilities in our Symmetric Normalization framework. Start by playing with the following tutorials
 
-https://github.com/nipy/dipy/blob/master/doc/examples/affine_registration_3d.py
-https://github.com/nipy/dipy/blob/master/doc/examples/syn_registration_2d.py
-https://github.com/nipy/dipy/blob/master/doc/examples/syn_registration_3d.py
+    https://github.com/nipy/dipy/blob/master/doc/examples/affine_registration_3d.py
+    https://github.com/nipy/dipy/blob/master/doc/examples/syn_registration_2d.py
+    https://github.com/nipy/dipy/blob/master/doc/examples/syn_registration_3d.py
 
     Difficulty: intermediate. 
 
@@ -71,44 +77,54 @@ https://github.com/nipy/dipy/blob/master/doc/examples/syn_registration_3d.py
 
 4. **Extend Clustering Framework**
 
-    Description: QuickBundles is an extremely fast algorithm that can be used in a series of fields and datasets.
-Your job will be to extend our existing framework to new datasets from NLP and other fields.
+    Description: QuickBundles and QuickBundlesX are extremely fast algorithms that can be used in a series of 
+    fields and datasets. We initially used this algorithm to cluster streamlines. Your job will be to extend our 
+    existing framework to new datasets. For, example implement new metrics that allow to cluster surfaces, 
+    images, text or other. Also, you will have to work on a research component of the algorithm that is related 
+    to reducing the number of clusters in dense datasets.   
 
     Difficulty: intermediate
 
-    Skills required: Python/Cython, machine learning. Especially, unsupervised learning. Knowledge of scikit-learn is an advantage.
+    Skills required: Python/Cython, machine learning. Especially, unsupervised learning. Knowledge of scikit-
+    learn is an advantage. 
 
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Serge Koudoro](mailto:skab12@gmail.com)
 
 5. **Extend Visualization - Focus in GLSL**
      
-    Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning visualizations of brain images and other scientific datasets. See example below
+    Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning 
+    visualizations of brain images and other scientific datasets. See example below
 
 <p align="center">
   <img width="600" height="400" src="https://media.giphy.com/media/l49JEQvtIForHhvlC/giphy.gif">
 </p>
 
-You will have to program vertex and fragment shaders to generate different effects on VTK polydata. For examples, see code [https://github.com/dmreagan/vtk-shaders](here).
+    You will have to program vertex and fragment shaders to generate different effects on VTK polydata. For 
+    examples, see code [https://github.com/dmreagan/vtk-shaders](here).
 
-Difficulty: high
+    Difficulty: high
 
-Skills required: GLSL, Python, OpenGL and VTK
+    Skills required: GLSL, Python, OpenGL and VTK
 
-Mentors: [David Reagan](mailto:dmreagan@iu.edu), [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+    Mentors: [David Reagan](mailto:dmreagan@iu.edu), [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com) and 
+    [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 6. **Implement new models for microstructure imaging**
 
-    Description: This is a model fitting project. You will be required to extend our new microstructure framework. You will be able to implement models such as Multi Tensor, NODDI, Axcaliber, CHARMED, Ball & Sticks, Ball & Rackets all with three crossings and also all the combinations of Zeppelin, Cylinder, Dot and Ball compartments. 
+    Description: This is a model fitting project. You will be required to extend our new microstructure 
+    framework. You will be able to implement models such as Multi Tensor, NODDI, Axcaliber, CHARMED, Ball & 
+    Sticks, Ball & Rackets all with three crossings and also all the combinations of Zeppelin, Cylinder, Dot and 
+    Ball compartments. 
 
 <p align="center">
   <img width="460" height="460" src="https://media3.giphy.com/media/4F2eiACLhUaZy/giphy.gif">
 </p>
 
-Difficulty: high
+    Difficulty: high
 
-Skills required: MSc or PhD level, mathematical optimization, Python, Numpy, Cython (bonus)
+    Skills required: MSc or PhD level, mathematical optimization, Python, Numpy, Cython (bonus)
    
-Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com), [Mauro Zucchelli](mailto:mauro.zucchelli88@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+    Mentors: [Maryam Afzali](mailto:maryam.afzali.m@gmail.com), [Mauro Zucchelli](mailto:mauro.zucchelli88@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 7. **Tracking Framework**
 
