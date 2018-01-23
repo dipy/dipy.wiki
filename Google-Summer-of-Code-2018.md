@@ -35,7 +35,7 @@ DIPY uses existing technology such as the default argument parser of Python but 
     Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 
-2. **Extend Visualization**
+2. **Extend Visualization - Focus in UI**
  
     Description: Dipy.viz provides many visualization capabilities. However, interaction is still primitive.
     For this reason in our previous GSoC participation we built our own UI engine. See example below ![orbital](http://i.giphy.com/b0pJ7djNSIWFa.gif)
@@ -71,9 +71,10 @@ Your job will be to extend our existing framework to new datasets from NLP and o
 
     Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Serge Koudoro](mailto:skab12@gmail.com)
 
-5. **Shaders in VTK**
+5. **Extend Visualization - Focus in GLSL**
      
-    Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning visualizations of the brain.
+    Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning visualizations of the brain images and other scientific datasets.
+![orbital](https://drive.google.com/open?id=1F0Be-oomb8Hhl9Kcn6cemAt5c6soL0vw)
 
     Difficulty: high
 
