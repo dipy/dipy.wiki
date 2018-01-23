@@ -1,6 +1,6 @@
 ## Introduction to DIPY
 
-DIPY is a free and open source software project for computational neuroanatomy and medical data science. DIPY contains algorithms for diffusion magnetic resonance imaging (dMRI) analysis and tractography but also contains implementations of other computational imaging methods such as denoising and registration that are applicable to the greater medical imaging and image processing communities. Additionally, DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC for the 3rd time under the umbrella of the Python Software Foundation (PSF).
+DIPY is a free and open source software library for computational neuroanatomy and medical data science. DIPY contains algorithms for diffusion magnetic resonance imaging (dMRI) analysis and tractography but also contains implementations of other computational imaging methods such as denoising and registration that are applicable to the greater medical imaging and image processing communities. Additionally, DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC this year for the 3rd time under the umbrella of the Python Software Foundation (PSF).
 
 ## How to become a part of DIPY's Google Summer of Code 2018
 
@@ -15,9 +15,9 @@ Be happy to ask questions directly in our Gitter channel https://gitter.im/nipy/
 
 ### Advice
 
-Potential candidates should take a look at the guidelines on [how to contribute to DIPY](https://github.com/nipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc (does not need to be related to your proposal) to DIPY already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC.
+Potential candidates should take a look at the guidelines on [how to contribute to DIPY](https://github.com/nipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc to DIPY already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC. The fix does not need to be related to your proposal. We have and will continue adding some beginner friendly issues in github.
 
-## Projects
+## Suggested Projects
 
 1. **DIPY workflows and Quality Assurance**
 
@@ -28,7 +28,7 @@ Potential candidates should take a look at the guidelines on [how to contribute 
     can be executed both by the command line and using Python scripts. In this work, you will have to: 
 
     * Take existing tutorials and generate new workflows from them. Test the workflows with new data and generate 
-    reports. 
+     automated reports. 
 
     * Help with simplifying installation in the different operating systems.  
 
@@ -36,20 +36,23 @@ Potential candidates should take a look at the guidelines on [how to contribute 
 
     Skills required: Numpy, Python, pyinstaller (or similar), medical imaging. 
 
-    Mentors: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis(mailto:garyfallidis@gmail.com)
+    Mentors: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 
 2. **Extend Visualization - Focus in UI**
  
-    Description: Dipy.viz provides many visualization capabilities. However, interaction is still primitive.
-    For this reason in our previous GSoC participation we built our own UI engine. See example below 
+    Description: In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of 
+    the Galaxy [video](https://www.youtube.com/watch?v=b0ve2nHEVWw). Dipy.viz provides many visualization 
+    capabilities. However we were not happy with interactive capabilities found in existing GUIs. For this reason 
+    we built our own UI engine. No Qt! Everything is integrated in the VTK scene. See example below that was 
+    generated during our 2016 GSoC participation. This is an example of an orbital orbital menu.
 
     <p align="center">
         <img src="http://i.giphy.com/b0pJ7djNSIWFa.gif">
     </p>
-
-    In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy 
-    [video](https://www.youtube.com/watch?v=b0ve2nHEVWw).
+    
+    In this project you will extend this work and add more futuristic widgets. The motto of this project is make 
+    everything interactive without performance issues. See also figure of Project 5.
 
     Difficulty: intermediate
 
@@ -70,7 +73,7 @@ Potential candidates should take a look at the guidelines on [how to contribute 
 
     Difficulty: intermediate. 
 
-    Skills required: acquaintance with OpenMP, Cython, Python, Numpy. 
+    Skills required: Familiarity with OpenMP, Cython, Python, Numpy. 
 
     Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
@@ -100,7 +103,7 @@ Potential candidates should take a look at the guidelines on [how to contribute 
     </p>
 
     You will have to program vertex and fragment shaders to generate different effects on VTK polydata. For 
-    examples, see code [https://github.com/dmreagan/vtk-shaders](here).
+    examples, see code [here](https://github.com/dmreagan/vtk-shaders).
 
     Difficulty: high
 
@@ -128,13 +131,16 @@ Potential candidates should take a look at the guidelines on [how to contribute 
 
 7. **Extend and QA tracking framework**
 
-    Description: Tractography is one of the great challenges in medical imaging. In DIPY we have implemented different tracking algorithms including deterministic, probabilistic and particle filtering algorithms. You will have to extend dipy.tracking with machine learning based algorithms. Also you will need to test your algorithm with different datasets of different resolutions.
+    Description: Tractography is one of the great challenges in medical imaging. In DIPY we have implemented 
+    different tracking algorithms including deterministic, probabilistic and particle filtering algorithms. You 
+    will have to extend dipy.tracking with machine learning based algorithms. Also you will need to test your 
+    algorithm with different datasets of different resolutions.
 
     Difficulty: high
 
     Skills required: Python/Cython, knowledge of tractography. Available only for MSc or PhD students.
 
-    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) and [Serge Koudoro](mailto:skab12@gmail.com) 
+    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com), [Serge Koudoro](mailto:skab12@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com). 
 
 
     
