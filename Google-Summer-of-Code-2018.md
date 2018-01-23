@@ -32,7 +32,7 @@ Also, do ask questions in our Gitter channel https://gitter.im/nipy/dipy
 
     Skills required: Python, OpenGL and VTK
 
-    Mentors: Mentor: [David Reagan](mailto:dmreagan@iu.edu) and Ranveer Aggarwal(mailto:ranveeraggarwal@gmail.com)
+    Mentors: Mentor: [David Reagan](mailto:dmreagan@iu.edu) and [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com)
 
 
 3. **Add multithreading (OpenMP) capabilities to Nonrigid image registration**
@@ -65,7 +65,7 @@ Your job will be to extend our existing framework to new datasets from NLP and o
 
     Skills required: GLSL, Python, OpenGL and VTK
 
-    Mentors: [David Reagan, Ranveer](mailto:dmreagan@iu.edu) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
+    Mentors: [David Reagan](mailto:dmreagan@iu.edu), [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com) 
 
 6. **Microstructure**
 
