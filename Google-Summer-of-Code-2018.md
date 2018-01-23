@@ -22,7 +22,11 @@ Potential candidates should take a look at the guidelines on [how to contribute 
 1. **DIPY workflows and Quality Assurance**
 
     Description: Create new dipy.workflows and make those executable in different platforms. DIPY has a unique system that allows to create command line interfaces in a systematic and precise way to run across platforms.
-DIPY uses existing technology such as the default argument parser of Python but enhances the parser using a software engineering process called introspection. Our IntrospectiveParser allows to generate workflows that can be executed both by the command line and using Python scripts. In this work, you will have to: a) take existing tutorials and generate new workflows from them. Test the workflows with new data and generate reports. b) Help with simplifying installation in the different operating systems.  
+DIPY uses existing technology such as the default argument parser of Python but enhances the parser using a software engineering process called introspection. Our IntrospectiveParser allows to generate workflows that can be executed both by the command line and using Python scripts. In this work, you will have to: 
+
+a. Take existing tutorials and generate new workflows from them. Test the workflows with new data and generate reports. 
+
+b. Help with simplifying installation in the different operating systems.  
 
     Difficulty: low
 
