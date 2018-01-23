@@ -13,6 +13,11 @@ However, you should be already familiar with data analysis using Python and Nump
 
 Be happy to ask questions directly in our Gitter channel https://gitter.im/nipy/dipy
 
+### Advice
+
+Potential candidates should take a look at the guidelines on [how to contribute to DIPY](https://github.com/nipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc (does not need to be related to your proposal) to DIPY already before applying for the GSoC is a requirement from the PSF; it can help you get some idea how things would work during the GSoC.
+
+
 ## Projects
 
 1. **DIPY workflows**
