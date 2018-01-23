@@ -24,13 +24,13 @@ Potential candidates should take a look at the guidelines on [how to contribute 
     Description: Create new dipy.workflows and make those executable in different platforms. DIPY has a unique system that allows to create command line interfaces in a systematic and precise way to run across platforms.
 DIPY uses existing technology such as the default argument parser of Python but enhances the parser using a software engineering process called introspection. Our IntrospectiveParser allows to generate workflows that can be executed both by the command line and using Python scripts. In this work, you will have to: 
 
-a. Take existing tutorials and generate new workflows from them. Test the workflows with new data and generate reports. 
+* Take existing tutorials and generate new workflows from them. Test the workflows with new data and generate reports. 
 
-b. Help with simplifying installation in the different operating systems.  
+* Help with simplifying installation in the different operating systems.  
 
     Difficulty: low
 
-    Skills required: Numpy, Python, pyinstaller, image processing. 
+    Skills required: Numpy, Python, pyinstaller, image processing, medical imaging. 
 
     Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
@@ -39,6 +39,9 @@ b. Help with simplifying installation in the different operating systems.
  
     Description: Dipy.viz provides many visualization capabilities. However, interaction is still primitive.
     For this reason in our previous GSoC participation we built our own UI engine.
+
+http://i.giphy.com/b0pJ7djNSIWFa.gif
+
     In this project you will build scifi-like 3D user interfaces.  
 
     Difficulty: intermediate
