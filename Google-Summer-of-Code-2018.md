@@ -44,9 +44,9 @@ Potential candidates should take a look at the guidelines on [how to contribute 
     Description: Dipy.viz provides many visualization capabilities. However, interaction is still primitive.
     For this reason in our previous GSoC participation we built our own UI engine. See example below 
 
-<p align="center">
-  <img src="http://i.giphy.com/b0pJ7djNSIWFa.gif">
-</p>
+    <p align="center">
+        <img src="http://i.giphy.com/b0pJ7djNSIWFa.gif">
+    </p>
 
     In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy 
     [video](https://www.youtube.com/watch?v=b0ve2nHEVWw).
@@ -95,9 +95,9 @@ Potential candidates should take a look at the guidelines on [how to contribute 
     Description: Our new visualization engine supports GLSL shading language. Join our effort to built stunning 
     visualizations of brain images and other scientific datasets. See example below
 
-<p align="center">
-  <img width="600" height="400" src="https://media.giphy.com/media/l49JEQvtIForHhvlC/giphy.gif">
-</p>
+    <p align="center">
+        <img width="600" height="400" src="https://media.giphy.com/media/l49JEQvtIForHhvlC/giphy.gif">
+    </p>
 
     You will have to program vertex and fragment shaders to generate different effects on VTK polydata. For 
     examples, see code [https://github.com/dmreagan/vtk-shaders](here).
@@ -116,9 +116,9 @@ Potential candidates should take a look at the guidelines on [how to contribute 
     Sticks, Ball & Rackets all with three crossings and also all the combinations of Zeppelin, Cylinder, Dot and 
     Ball compartments. 
 
-<p align="center">
-  <img width="460" height="460" src="https://media3.giphy.com/media/4F2eiACLhUaZy/giphy.gif">
-</p>
+    <p align="center">
+        <img width="460" height="460" src="https://media3.giphy.com/media/4F2eiACLhUaZy/giphy.gif">
+    </p>
 
     Difficulty: high
 
