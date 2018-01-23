@@ -45,7 +45,7 @@ DIPY uses existing technology such as the default argument parser of Python but 
 </p>
 
 
-In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy [https://www.youtube.com/watch?v=b0ve2nHEVWw](video).
+In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy [video](https://www.youtube.com/watch?v=b0ve2nHEVWw).
 
 Difficulty: intermediate
 
