@@ -40,7 +40,7 @@ DIPY uses existing technology such as the default argument parser of Python but 
     Description: Dipy.viz provides many visualization capabilities. However, interaction is still primitive.
     For this reason in our previous GSoC participation we built our own UI engine.
 
-http://i.giphy.com/b0pJ7djNSIWFa.gif
+![Example](http://i.giphy.com/b0pJ7djNSIWFa.gif)
 
     In this project you will build scifi-like 3D user interfaces.  
 
