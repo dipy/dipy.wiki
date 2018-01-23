@@ -30,7 +30,7 @@ DIPY uses existing technology such as the default argument parser of Python but 
 
     Difficulty: low
 
-    Skills required: Numpy, Python, pyinstaller, image processing, medical imaging. 
+    Skills required: Numpy, Python, pyinstaller (or similar), medical imaging. 
 
     Mentor: [Serge Koudoro](mailto:skab12@gmail.com) and [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
@@ -40,7 +40,7 @@ DIPY uses existing technology such as the default argument parser of Python but 
     Description: Dipy.viz provides many visualization capabilities. However, interaction is still primitive.
     For this reason in our previous GSoC participation we built our own UI engine. See example below ![orbital](http://i.giphy.com/b0pJ7djNSIWFa.gif)
 
-    In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy. https://www.youtube.com/watch?v=b0ve2nHEVWw
+    In this project you will build scifi-like 3D and 2D user interfaces inspired from Guardians of the Galaxy ![video](https://www.youtube.com/watch?v=b0ve2nHEVWw).
 
     Difficulty: intermediate
 
