@@ -144,7 +144,7 @@ Potential candidates should take a look at the guidelines on [how to contribute 
 
     Skills required: Python/Cython, knowledge of tractography. Available only for MSc or PhD students.
 
-    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com), [Serge Koudoro](mailto:skab12@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com). 
+    Mentor: [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com), [Serge Koudoro](mailto:skab12@gmail.com), [Gabriel Girard](mailto:girard.gabriel@gmail.com) and [Ariel Rokem](mailto:arokem@gmail.com). 
 
 
     
