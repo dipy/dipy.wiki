@@ -22,7 +22,7 @@ Times and Agendas for DIPY developer meetings
 2. Find a good project management system e.g. Trello or Redmine.
 3. Study workflows to know how to write your own.
 4. PR #1184 may have to move to release 0.15.
-5. DIPY GSoC Ideas available at http://python-gsoc.org and https://github.com/nipy/dipy/wiki/Google-Summer-of-Code-2018
+5. DIPY GSoC ideas are available at http://python-gsoc.org and https://github.com/nipy/dipy/wiki/Google-Summer-of-Code-2018
 6. We were 13 contributors in this hangout. We suggest to switch from hangouts to zoom for the next meeting.
 7. Developer meeting will take place every two months or close to a release date.
 8. 0.14 release is re-scheduled for mid February. 0.15 release is scheduled for mid May.
