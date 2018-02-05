@@ -28,11 +28,11 @@ Potential candidates should take a look at the guidelines on [how to contribute 
     can be executed both by the command line and using Python scripts. In this work, you will have to: 
 
     * Take existing tutorials and generate new workflows from them. Test the workflows with new data and generate 
-     automated reports. 
+     automated reports.
 
     * Help with simplifying installation in the different operating systems.  
 
-    Difficulty: low
+    Difficulty: easy to intermediate
 
     Skills required: Numpy, Python, pyinstaller (or similar), medical imaging. 
 
