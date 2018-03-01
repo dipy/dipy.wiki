@@ -58,7 +58,8 @@ Potential candidates should take a look at the guidelines on [how to contribute 
 
     Skills required: Python, OpenGL and VTK
 
-    Mentors: [David Reagan](mailto:dmreagan@iu.edu) and [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com)
+    Mentors: [David Reagan](mailto:dmreagan@iu.edu) and [Ranveer Aggarwal](mailto:ranveeraggarwal@gmail.com) and 
+ [Eleftherios Garyfallidis](mailto:garyfallidis@gmail.com)
 
 
 3. **Improve performance of nonrigid image registration**
