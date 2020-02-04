@@ -50,10 +50,10 @@ Mentors: [Shreyas Fadnavis](shreyasfadnavis@gmail.com ) and [Serge Koudoro](skab
 
 ## Extend Dipy_horizon workflow
 
-Description: Extend dipy_horizon workflow by adding more options for the visualization of the diffusion data. Add support for visualization of odfs generated from diffusion data. Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusitivity (md), etc on the white matter tracts and visualize them. 
+Description: Extend dipy_horizon workflow by adding more options for the visualization of the diffusion data. Add support for visualization of odfs generated from diffusion data. Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusitivity (MD), etc on the white matter tracts and visualize them. 
 
 Difficulty: Intermediate
 
-Skills required: Python, Deep Learning. 
+Skills required: Python, VTK. 
 
-Mentors: [[Bramsh Chandio](bqchandi@iu.edu) and [Javier Guaje Guerra](jrguajeg@iu.edu )
+Mentors: [Bramsh Chandio](bqchandi@iu.edu) and [Javier Guaje Guerra](jrguajeg@iu.edu )
