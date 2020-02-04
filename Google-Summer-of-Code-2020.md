@@ -36,7 +36,7 @@ Difficulty: Intermediate
 
 Skills required: Python. 
 
-Mentors: [Bramsh Chandio](bqchandi@iu.edu) and [Javier Guaje Guerra](jrguajeg@iu.edu )
+Mentors: [Bramsh Chandio](bqchandi@iu.edu)
 
 ## Deep learning based MRI registration
 
@@ -46,7 +46,7 @@ Difficulty: High
 
 Skills required: Python, Deep Learning. 
 
-Mentors: [Shreyas Fadnavis](shreyasfadnavis@gmail.com ) and [Serge Koudoro](skab12@gmail.com )
+Mentors: [Shreyas Fadnavis](shreyasfadnavis@gmail.com )
 
 ## Extend Dipy_horizon workflow
 
