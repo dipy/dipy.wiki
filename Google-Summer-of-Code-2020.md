@@ -20,6 +20,12 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 ## DIPY support for DICOM files
 
+Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging and Communications in Medicine (DICOM) format. We want to provide DIPY users support for reading and writing to DICOM files. And also have an additional option to convert from DICOM to NIFTI file format. 
 
+Difficulty: intermediate
+
+Skills required: Python/Cython, medical imaging. 
+
+Mentors: 
 
 
