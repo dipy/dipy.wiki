@@ -1,6 +1,6 @@
 # Introduction to DIPY
 
-DIPY is a free and open source software library for computational neuroanatomy and medical data science. DIPY contains algorithms for diffusion magnetic resonance imaging (dMRI) analysis and tractography but also contains implementations of other computational imaging methods such as denoising and registration that are applicable to the greater medical imaging and image processing communities. Additionally, DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC this year for the 4th time under the umbrella of the Python Software Foundation (PSF).
+DIPY is a free and open source software library for computational neuroanatomy and medical data science. DIPY contains algorithms for diffusion magnetic resonance imaging (dMRI) analysis and tractography but also contains implementations of other computational imaging methods such as denoising and registration that are applicable to the greater medical imaging and image processing communities. Additionally, DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC this year for the 4th time.
 
 # How to become a part of DIPY's Google Summer of Code 2020
 
@@ -22,12 +22,38 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging and Communications in Medicine (DICOM) format. We want to provide DIPY users support for reading and writing to DICOM files. And also have an additional option to convert from DICOM to NIFTI file format. 
 
-Difficulty: intermediate
+Difficulty: Intermediate
 
 Skills required: Python/Cython, medical imaging. 
 
-Mentors: 
+Mentors: [Bramsh Chandio](bqchandi@iu.edu) and [Eleftherios Garyfallidis](elef@indiana.edu )
 
-## DIPY workflows for data summary
+## DIPY support for MRI templates
 
-Description: Create workflows for providing data information and summary of it. For example, if input data is tractogram/.trk file, workflow should return data specifications such as affine, total number of streamlines, max length of a streamline in the file, min length of streamline and average length of a streamline. 
+Description: Write fetchers for hosting and fetching the data for several publicly available MRI templates. Which will can be used for registration of MRI data. Additionally, provide support for those templates as option in the DIPY workflows for registration. 
+
+Difficulty: Intermediate
+
+Skills required: Python. 
+
+Mentors: [Bramsh Chandio](bqchandi@iu.edu) and [Javier Guaje Guerra](jrguajeg@iu.edu )
+
+## Deep learning based MRI registration
+
+Description: Implement a deep learning method for MRI registration and add trained model in DIPY for users.
+
+Difficulty: High
+
+Skills required: Python, Deep Learning. 
+
+Mentors: [Shreyas Fadnavis](shreyasfadnavis@gmail.com ) and [Serge Koudoro](skab12@gmail.com )
+
+## Extend Dipy_horizon workflow
+
+Description: Extend dipy_horizon workflow by adding more options for the visualization of the diffusion data. Add support for visualization of odfs generated from diffusion data. Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusitivity (md), etc on the white matter tracts and visualize them. 
+
+Difficulty: Intermediate
+
+Skills required: Python, Deep Learning. 
+
+Mentors: [[Bramsh Chandio](bqchandi@iu.edu) and [Javier Guaje Guerra](jrguajeg@iu.edu )
