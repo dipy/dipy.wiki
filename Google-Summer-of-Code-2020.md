@@ -28,4 +28,6 @@ Skills required: Python/Cython, medical imaging.
 
 Mentors: 
 
+## DIPY workflows for data summary
 
+Description: Create workflows for providing data information and summary of it. For example, if input data is tractogram/.trk file, workflow should return data specifications such as affine, total number of streamlines, max length of a streamline in the file, min length of streamline and average length of a streamline. 
