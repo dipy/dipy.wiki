@@ -31,15 +31,15 @@ Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging
 
 **Mentors:** [Bramsh Chandio](bqchandi@iu.edu) and [Eleftherios Garyfallidis](elef@indiana.edu )
 
-## Deep learning based MRI registration
+## Machine learning based MRI registration
 
-**Description:** Image registration is an important task in medical image processing. Image registration is widely used in different medical image processing pipeline steps such as aligning two subjects to be in same space, for motion correction. In this project, student will implement a deep learning method for MRI registration and add trained model in DIPY for users.
+**Description:** Develop a machine learning based registration framework that makes use of the Diffeomorphic Registration implemented in DIPY. The goal is to train a CNN model that can compute the deformation field in an unsupervised setting. This project will also involve leveraging the reconstruction module in DIPY to perform image fusion via inter-modality registration.
 
 **Difficulty:** High
 
 **Skills required:** Python, Deep Learning. 
 
-**Mentors:** [Shreyas Fadnavis](shreyasfadnavis@gmail.com), [Bramsh Chandio](bqchandi@iu.edu)
+**Mentors:** [Shreyas Fadnavis](shreyasfadnavis@gmail.com) and [Bramsh Chandio](bqchandi@iu.edu)
 
 ## Extend DIPY Horizon workflow
 
