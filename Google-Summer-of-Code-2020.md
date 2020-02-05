@@ -33,7 +33,7 @@ Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging
 
 ## Deep learning based MRI registration
 
-**Description:** Implement a deep learning method for MRI registration and add trained model in DIPY for users.
+**Description:** Image registration is an important task in medical image processing. Image registration is widely used in different medical image processing pipeline steps such as aligning two subjects to be in same space, for motion correction. In this project, student will implement a deep learning method for MRI registration and add trained model in DIPY for users.
 
 **Difficulty:** High
 
