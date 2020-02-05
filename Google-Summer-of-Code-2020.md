@@ -38,7 +38,7 @@ Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging
 
 **Mentors:** [Shreyas Fadnavis](shreyasfadnavis@gmail.com), [Bramsh Chandio](bqchandi@iu.edu)
 
-## Extend Dipy_horizon workflow
+## Extend DIPY Horizon workflow
 
 Description: Extend dipy_horizon workflow by adding more options for the visualization of the diffusion data. Add support for visualization of odfs generated from diffusion data. Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusitivity (MD), etc on the white matter tracts and visualize them. 
 
