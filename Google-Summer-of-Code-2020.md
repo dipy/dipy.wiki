@@ -20,10 +20,12 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 ## DIPY support for DICOM files
 
-Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging and Communications in Medicine (DICOM) format. We want to provide DIPY users support for reading and writing to DICOM files. And also have an additional option to convert from DICOM to NIFTI file format. 
-* Understand how DICOM file format works
-* Add support in DIPY to read and write DICOM files
-* Implement a DICOM to NIFTI conversion method
+Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging and Communications in Medicine (DICOM) format. We want to provide DIPY users support for reading and writing to DICOM files. And also have an additional option to convert from DICOM to NIFTI file format.
+* Understand how DICOM file format works. 
+* Add support in DIPY to read and write DICOM files.
+* Understand and create a new DIPY command-line interface (Workflow).
+* Implement a robust DICOM to NIFTI conversion method.
+* (Optional) Create a workflow to connect and get data from a PACS server.
 
 **Difficulty:** Intermediate
 
@@ -31,30 +33,30 @@ Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging
 
 **Mentors:** [Bramsh Chandio](bqchandi@iu.edu) and [Eleftherios Garyfallidis](elef@indiana.edu )
 
-## Machine learning based MRI registration
+## Machine learning-based MRI registration
 
-**Description:** Develop a machine learning based registration framework that makes use of the Diffeomorphic Registration implemented in DIPY. The goal is to train a CNN model that can compute the deformation field in an unsupervised setting. This project will also involve leveraging the reconstruction module in DIPY to perform image fusion via inter-modality registration.
+**Description:** Develop a machine learning-based registration framework that makes use of the Diffeomorphic Registration implemented in DIPY. The goal is to train a CNN model that can compute the deformation field in an unsupervised setting. This project will also involve leveraging the reconstruction module in DIPY to perform image fusion via inter-modality registration.
 
-* Understand Diffeomorphic Registration 
+* Understand Diffeomorphic Registration. Look at ``dipy.align`` module and DIPY tutorial.
 * Understand advanced Image Reconstruction Models such as Free-Water-DTI, DKI, etc. in DIPY
 * Implement a Deep Neural Net (e.g. a 2D/ 3D CNN) or a Multivariate Model for Co-learning 
 
 **Difficulty:** High
 
-**Skills required:** Python, Deep Learning. 
+**Skills required:** Python, Deep Learning, Tensorflow, Registration, heavy math skills.
 
 **Mentors:** [Shreyas Fadnavis](shreyasfadnavis@gmail.com) and [Bramsh Chandio](bqchandi@iu.edu)
 
 ## Extend DIPY Horizon workflow
 
-Description: Extend dipy_horizon workflow by adding more options for the visualization of the diffusion data. Dipy_horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This projects require student to add support for different types of visualizations in the horizon workflow. 
+**Description: ** Extend ``dipy_horizon`` workflow by adding more options for the visualization of the diffusion data. DIPY Horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This projects require student to add support for different types of visualizations in the horizon workflow. 
 
 * Add support to visualize orientation distribution functions (odfs) generated from diffusion data
-* Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusitivity (MD), etc on the white matter tracts and visualize them
+* Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusivity (MD), etc on the white matter tracts and visualize them
 * Add Qt functionality in dipy_horizon workflow
 
-**Difficulty:** Intermediate
+**Difficulty:** Easy / Intermediate
 
-**Skills required:** Python, VTK. 
+**Skills required:** Python, VTK, Qt. 
 
 **Mentors:** [Bramsh Chandio](bqchandi@iu.edu) and [Eleftherios Garyfallidis](elef@indiana.edu)
