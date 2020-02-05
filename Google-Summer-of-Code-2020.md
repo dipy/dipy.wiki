@@ -27,7 +27,7 @@ Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging
 
 **Difficulty:** Intermediate
 
-**Skills required:** Python/Cython, medical imaging. 
+**Skills required:** Python/Cython, Medical Imaging. 
 
 **Mentors:** [Bramsh Chandio](bqchandi@iu.edu) and [Eleftherios Garyfallidis](elef@indiana.edu )
 
@@ -49,7 +49,7 @@ Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging
 
 Description: Extend dipy_horizon workflow by adding more options for the visualization of the diffusion data. Dipy_horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This projects require student to add support for different types of visualizations in the horizon workflow. 
 
-* Add support to visualize orientation density fibers (odfs) generated from diffusion data
+* Add support to visualize orientation distribution functions (odfs) generated from diffusion data
 * Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusitivity (MD), etc on the white matter tracts and visualize them
 * Add Qt functionality in dipy_horizon workflow
 
