@@ -20,7 +20,7 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 ## DIPY support for DICOM files
 
-Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging and Communications in Medicine (DICOM) format. We want to provide DIPY users support for reading and writing to DICOM files. And also have an additional option to convert from DICOM to NIFTI file format.
+**Description:** Magnetic resonance imaging (MRI) is often stored in Digital Imaging and Communications in Medicine (DICOM) format. We want to provide DIPY users support for reading and writing to DICOM files. And also have an additional option to convert from DICOM to NIFTI file format.
 * Understand how DICOM file format works. 
 * Add support in DIPY to read and write DICOM files.
 * Understand and create a new DIPY command-line interface (Workflow).
@@ -49,7 +49,7 @@ Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging
 
 ## Extend DIPY Horizon workflow
 
-**Description: ** Extend ``dipy_horizon`` workflow by adding more options for the visualization of the diffusion data. DIPY Horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This projects require student to add support for different types of visualizations in the horizon workflow. 
+**Description:** Extend ``dipy_horizon`` workflow by adding more options for the visualization of the diffusion data. DIPY Horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This projects require student to add support for different types of visualizations in the horizon workflow. 
 
 * Add support to visualize orientation distribution functions (odfs) generated from diffusion data
 * Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusivity (MD), etc on the white matter tracts and visualize them
