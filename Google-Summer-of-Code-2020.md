@@ -22,38 +22,28 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging and Communications in Medicine (DICOM) format. We want to provide DIPY users support for reading and writing to DICOM files. And also have an additional option to convert from DICOM to NIFTI file format. 
 
-Difficulty: Intermediate
+**Difficulty:** Intermediate
 
-Skills required: Python/Cython, medical imaging. 
+**Skills required:** Python/Cython, medical imaging. 
 
-Mentors: [Bramsh Chandio](bqchandi@iu.edu) and [Eleftherios Garyfallidis](elef@indiana.edu )
-
-## DIPY support for MRI templates
-
-Description: Write fetchers for hosting and fetching the data for several publicly available MRI templates. Which will can be used for registration of MRI data. Additionally, provide support for those templates as option in the DIPY workflows for registration. 
-
-Difficulty: Intermediate
-
-Skills required: Python. 
-
-Mentors: [Bramsh Chandio](bqchandi@iu.edu)
+**Mentors:** [Bramsh Chandio](bqchandi@iu.edu) and [Eleftherios Garyfallidis](elef@indiana.edu )
 
 ## Deep learning based MRI registration
 
-Description: Implement a deep learning method for MRI registration and add trained model in DIPY for users.
+**Description:** Implement a deep learning method for MRI registration and add trained model in DIPY for users.
 
-Difficulty: High
+**Difficulty:** High
 
-Skills required: Python, Deep Learning. 
+**Skills required:** Python, Deep Learning. 
 
-Mentors: [Shreyas Fadnavis](shreyasfadnavis@gmail.com )
+**Mentors:** [Shreyas Fadnavis](shreyasfadnavis@gmail.com), [Bramsh Chandio](bqchandi@iu.edu)
 
 ## Extend Dipy_horizon workflow
 
 Description: Extend dipy_horizon workflow by adding more options for the visualization of the diffusion data. Add support for visualization of odfs generated from diffusion data. Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusitivity (MD), etc on the white matter tracts and visualize them. 
 
-Difficulty: Intermediate
+**Difficulty:** Intermediate
 
-Skills required: Python, VTK. 
+**Skills required:** Python, VTK. 
 
-Mentors: [Bramsh Chandio](bqchandi@iu.edu) and [Javier Guaje Guerra](jrguajeg@iu.edu )
+**Mentors:** [Bramsh Chandio](bqchandi@iu.edu) and [Eleftherios Garyfallidis](elef@indiana.edu)
