@@ -1,6 +1,6 @@
 # Introduction to DIPY
 
-DIPY is a free and open-source software library for the analysis of 3D/4D+ imaging in Python. It contains generic methods for spatial normalization, signal processing, machine learning, statistical analysis and visualization of medical images. Additionally, it contains specialized methods for computational anatomy including diffusion, perfusion, and structural imaging. DIPY has many users from computational neuroanatomy and medical data science field. DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC this year for the 4th time. This year, DIPY is participating in GSoC under the umbrella of International Neuroinformatics Coordinating Facility ([INCF](https://www.incf.org/)).
+DIPY is a free and open-source software library for the analysis of 3D/4D+ imaging in Python. It contains generic methods for spatial normalization, signal processing, machine learning, statistical analysis and visualization of medical images. Additionally, it contains specialized methods for computational anatomy including diffusion, perfusion, and structural imaging. DIPY has many users from computational neuroanatomy and medical data science field. DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC this year for the 4th time. This year, DIPY is participating in GSoC under the umbrella of International Neuroinformatics Coordinating Facility ([INCF](https://www.incf.org/)). More information can be found at INCF's [GSoC 2020 page](https://www.incf.org/training/gsoc).
 
 # How to become a part of DIPY's Google Summer of Code 2020
 
@@ -43,13 +43,13 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 **Difficulty:** High
 
-**Skills required:** Python, Deep Learning, Tensorflow, Registration, heavy math skills.
+**Skills required:** Python, Deep Learning, Tensorflow, Registration, Strong Math Skills.
 
 **Mentors:** [Shreyas Fadnavis](shreyasfadnavis@gmail.com) and [Bramsh Chandio](bqchandi@iu.edu)
 
 ## Extend DIPY Horizon workflow
 
-**Description:** Extend ``dipy_horizon`` workflow by adding more options for the visualization of the diffusion data. DIPY Horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This projects require student to add support for different types of visualizations in the horizon workflow. 
+**Description:** Extend ``dipy_horizon`` workflow by adding more options for the visualization of the diffusion data. DIPY Horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This project requires student to add support for different types of visualizations in the horizon workflow. 
 
 * Add support to visualize orientation distribution functions (odfs) generated from diffusion data
 * Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusivity (MD), etc on the white matter tracts and visualize them
