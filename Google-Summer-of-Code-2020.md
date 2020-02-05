@@ -35,6 +35,10 @@ Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging
 
 **Description:** Develop a machine learning based registration framework that makes use of the Diffeomorphic Registration implemented in DIPY. The goal is to train a CNN model that can compute the deformation field in an unsupervised setting. This project will also involve leveraging the reconstruction module in DIPY to perform image fusion via inter-modality registration.
 
+* Understand Diffeomorphic Registration 
+* Understand advanced Image Reconstruction Models such as Free-Water-DTI, DKI, etc. in DIPY
+* Implement a Deep Neural Net (e.g. a 2D/ 3D CNN) or a Multivariate Model for Co-learning 
+
 **Difficulty:** High
 
 **Skills required:** Python, Deep Learning. 
