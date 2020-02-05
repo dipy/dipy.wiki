@@ -1,6 +1,8 @@
 # Introduction to DIPY
 
-DIPY is a free and open source software library for computational neuroanatomy and medical data science. DIPY contains algorithms for diffusion magnetic resonance imaging (dMRI) analysis and tractography but also contains implementations of other computational imaging methods such as denoising and registration that are applicable to the greater medical imaging and image processing communities. Additionally, DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC this year for the 4th time.
+DIPY is the paragon 3D/4D+ imaging library in Python. Contains generic methods for spatial normalization, signal processing, machine learning, statistical analysis and visualization of medical images. Additionally, it contains specialized methods for computational anatomy including diffusion, perfusion and structural imaging.
+
+DIPY is a free and open source software library for analysis of 3D/4D+ imaging in Python. Contains generic methods for spatial normalization, signal processing, machine learning, statistical analysis and visualization of medical images. Additionally, it contains specialized methods for computational anatomy including diffusion, perfusion and structural imaging. DIPY has many users from computational neuroanatomy and medical data science field. Additionally, DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging. DIPY is participating in GSoC this year for the 4th time.
 
 # How to become a part of DIPY's Google Summer of Code 2020
 
@@ -43,7 +45,11 @@ Description: Magnetic resonance imaging (MRI) is often stored in Digital Imaging
 
 ## Extend DIPY Horizon workflow
 
-Description: Extend dipy_horizon workflow by adding more options for the visualization of the diffusion data. Dipy_horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This projects require student to add support for visualization of odfs generated from diffusion data. Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusitivity (MD), etc on the white matter tracts and visualize them. Add Qt functionality in dipy_horizon workflow.
+Description: Extend dipy_horizon workflow by adding more options for the visualization of the diffusion data. Dipy_horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This projects require student to add support for different types of visualizations in the horizon workflow. 
+
+* Add support to visualize orientation density fibers (odfs) generated from diffusion data
+* Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusitivity (MD), etc on the white matter tracts and visualize them
+* Add Qt functionality in dipy_horizon workflow
 
 **Difficulty:** Intermediate
 
