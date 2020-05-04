@@ -4,6 +4,14 @@ Welcome, and thank you for taking an interest in [DIPY](https://dipy.org) and [F
 
 _**Please note that Season of Docs is a program for writers with previous experience to show for the application. If you are a student, please consider [Google Summer of Code](https://summerofcode.withgoogle.com) instead.**_
 
+Technical Writers
+-----------------
+
+Welcome Technical Writer! Do not hesitate to contact us the earliest as possible! You can use both chat channels for your first contact (see link on documentation section). Also, you can find more information on the following link:
+- [Guidelines](https://developers.google.com/season-of-docs/docs/tech-writer-guide) 
+- [Application Timeline](https://developers.google.com/season-of-docs/docs/timeline)
+- [How to write a good proposal](https://developers.google.com/season-of-docs/docs/tech-writer-application-hints)
+
 What are DIPY and FURY?
 ----------------------
 
