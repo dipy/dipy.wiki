@@ -1,15 +1,15 @@
 # DIPY + FURY project ideas for GSoD'20
 
-Welcome, and thank you for taking an interest in [DIPY](https://dipy.org) and [FURY](https://github.com/fury-gl/fury) projects! On this page, we will first provide more information about DIPY and FURY, then the current state of both documentation, and we will finish by describing two project ideas in detail. We want to point out that you are more than welcome to bring your own idea; we'd love to talk about any ideas that improve our online presence or documentation with you.
+Welcome, and thank you for taking an interest in [DIPY](https://dipy.org) and [FURY](https://github.com/fury-gl/fury) projects! On this page, we will first provide more information about DIPY and FURY, then the current state of both documentation, and we will finish by describing two project ideas in detail. We want to point out that you are more than welcome to bring your ideas; we'd love to talk about any ideas that improve our online presence or documentation with you.
 
 _**Please note that Season of Docs is a program for writers with previous experience to show for the application. If you are a student, please consider [Google Summer of Code](https://summerofcode.withgoogle.com) instead.**_
 
-What is DIPY and FURY?
+What are DIPY and FURY?
 ----------------------
 
-**About DIPY**: DIPY is a free and open-source software library for the analysis of 3D/4D+ imaging in Python. It contains generic methods for spatial normalization, signal processing, machine learning, statistical analysis and visualization of medical images. Additionally, it contains specialized methods for computational anatomy including diffusion, perfusion, and structural imaging. DIPY has many users from computational neuroanatomy and medical data science field. DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging
+**About DIPY**: DIPY is a free and open-source software library for the analysis of 3D/4D+ imaging in Python. It contains generic methods for spatial normalization, signal processing, machine learning, statistical analysis, and visualization of medical images. Additionally, it contains specialized methods for computational anatomy including diffusion, perfusion, and structural imaging. DIPY has many users from the computational neuroanatomy and medical data science field. DIPY is an international project which brings together scientists across labs and countries to share their state-of-the-art code and expertise in the same codebase, accelerating scientific research in medical imaging
 
-**About FURY**: FURY is a free and open source software library for scientific visualization and 3D animations. FURY contains many tools for visualizing a series of scientific data including graph and imaging data. FURY is a DIPY spin-off.
+**About FURY**: FURY is a free and open-source software library for scientific visualization and 3D animations. FURY contains many tools for visualizing a series of scientific data including graph and imaging data. FURY is a DIPY spin-off.
 
 About our Documentation
 -----------------------
@@ -22,14 +22,14 @@ About our Documentation
 | developer docs | https://dipy.org/documentation/latest/devel/ | http://fury.gl/latest/symlink/contributing.html |
 | GitHub repository | https://github.com/dipy/dipy | https://github.com/fury-gl/fury |
 
-**The state of DIPY documentation**: We have complete reference documentation for most of the functions and class exposed to users, although most of functions are missing a usage example. Our User and Developer Guide needs to be updated and more consistent. Also, we need to create the documentation of our new CLI feature. Overall, offering a better experience will be really valuable for our user!
+**The state of DIPY documentation**: We have complete reference documentation for most of the functions and class exposed to users, although most of the functions are missing a usage example. Our User and Developer Guide needs to be updated and more consistent. Also, we need to create the documentation of our new CLI feature. Overall, offering a better experience will be valuable for our users!
 
-**The state of FURY documentation**: FURY is a young project which offers flexibility. We have a complete reference documentation for most functions, an increasing numbers of tutorials has been created but FURY suffers from a lack of Developer and User Guides.
+**The state of FURY documentation**: FURY is a young project that offers flexibility. We have complete reference documentation for most functions, an increasing number of tutorials have been created but FURY suffers from a lack of Developers and User Guides.
 
 **DIPY + FURY documentation generation**: All our documentation and websites are built with [Sphinx](http://www.sphinx-doc.org). Sphinx generates static websites (making them easy to deploy) and provides extensive functionality to
-transform plain-text *reStructuredText* documents to html, as well as extract and cross-link documentation automatically from docstrings in Python source code.  Reference documentation follows the [NumPy docstring standard](https://numpydoc.readthedocs.io/en/latest/format.html). A detailed guide on how to document functions, classes and other objects can be found [here](https://www.numpy.org/devdocs/docs/howto_document.html).
+transform plain-text *reStructuredText* documents to HTML, as well as extract and cross-link documentation automatically from docstrings in Python source code.  Reference documentation follows the [NumPy docstring standard](https://numpydoc.readthedocs.io/en/latest/format.html). A detailed guide on how to document functions, classes, and other objects can be found [here](https://www.numpy.org/devdocs/docs/howto_document.html).
 
-Note for DIPY: a Django instance manages dynamic content and loads the static page generated by sphinx.
+Note for DIPY: A Django instance manages dynamic content and loads the static page generated by Sphinx.
 
 **DIPY + FURY approach to documentation work**: Documentation tasks and issues are maintained on our GitHub issue tracker for [DIPY](https://github.com/dipy/dipy/issues) and [FURY](https://github.com/fury-gl/fury/issues). Changes to the documentation are made via pull requests on GitHub, and reviewed with our standard review process which is the same for documentation and code (see [DIPY contributing guide](https://github.com/dipy/dipy/blob/master/CONTRIBUTING.md) or [FURY contributing guide](http://fury.gl/latest/symlink/contributing.html)). Any new feature should be documented and followed by a tutorial. There is no dedicated "documentation manager" so every developer can review, improve, or comment on the improvement.
 
@@ -43,17 +43,17 @@ As a community-driven project we try to have all conversations about DIPY and FU
 Projects
 --------
 
-- **Project Idea 1**: *[DIPY] High level restructuring and end user focus.*
+- **Project Idea 1**: *[DIPY] High-level restructuring and end-user focus.*
 - **Project Idea 2**: *[FURY] Create User and Developer Guides. Update missing docstrings/doctests*
 
 <h1 align="center"><u>Projects in Details:</u></h1> 
 
-Project idea 1: High level restructuring and end user focus
+Project idea 1: High-level restructuring and end-user focus
 -----------------------------------------------------------
 
 **Potential Mentors**: Ariel Rokem, Eleftherios Garyfallidis, Jon Legaretta
 
-**Description**: DIPY serves many kinds of users: students new in neuroimaging, educators, researchers, doctors, library developers. 10 years of documentation that needs to be reshaped and improved. We want to provide ways to guide those users to the parts of the documentation most relevant to them. We would love to work with a technical writer that is able to help us address this challenge.
+**Description**: DIPY serves many kinds of users: students new in neuroimaging, educators, researchers, doctors, library developers. 10 years of documentation that needs to be reshaped and improved. We want to provide ways to guide those users to the parts of the documentation most relevant to them. We would love to work with a technical writer that can help us address this challenge.
 
 **Possible topics** include:
 - Improving the structure and content of https://dipy.org/
@@ -61,7 +61,7 @@ Project idea 1: High level restructuring and end user focus
 - Producing a roadmap or list of work items for engaging the community in further documentation work 
 - Rewriting the User and Developer Guides.
 - Adding non-textual images or graphics to enhance the textual explanations
-- Improving consistency accross the documentation.
+- Improving consistency across the documentation.
 - Create documentation for the new command-line interface.
 
 
