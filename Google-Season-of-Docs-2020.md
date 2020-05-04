@@ -24,7 +24,7 @@ About our Documentation
 
 **The state of DIPY documentation**: We have complete reference documentation for most of the functions and class exposed to users, although most of the functions are missing a usage example. Our User and Developer Guide needs to be updated and more consistent. Also, we need to create the documentation of our new CLI feature. Overall, offering a better experience will be valuable for our users!
 
-**The state of FURY documentation**: FURY is a young project that offers flexibility. We have complete reference documentation for most functions, an increasing number of tutorials have been created but FURY suffers from a lack of Developers and User Guides.
+**The state of FURY documentation**: FURY is a recent project that offers flexibility. We have complete reference documentation for most functions, an increasing number of tutorials have been created but FURY suffers from a lack of Developers and User Guides.
 
 **DIPY + FURY documentation generation**: All our documentation and websites are built with [Sphinx](http://www.sphinx-doc.org). Sphinx generates static websites (making them easy to deploy) and provides extensive functionality to
 transform plain-text *reStructuredText* documents to HTML, as well as extract and cross-link documentation automatically from docstrings in Python source code.  Reference documentation follows the [NumPy docstring standard](https://numpydoc.readthedocs.io/en/latest/format.html). A detailed guide on how to document functions, classes, and other objects can be found [here](https://www.numpy.org/devdocs/docs/howto_document.html).
@@ -51,7 +51,7 @@ Projects
 Project idea 1: High-level restructuring and end-user focus
 -----------------------------------------------------------
 
-**Potential Mentors**: Ariel Rokem, Eleftherios Garyfallidis, Jon Legaretta
+**Potential Mentors**: Ariel Rokem, Eleftherios Garyfallidis, Jon Haitz Legarreta Gorroño
 
 **Description**: DIPY serves many kinds of users: students new in neuroimaging, educators, researchers, doctors, library developers. 10 years of documentation that needs to be reshaped and improved. We want to provide ways to guide those users to the parts of the documentation most relevant to them. We would love to work with a technical writer that can help us address this challenge.
 
