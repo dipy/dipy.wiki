@@ -18,10 +18,15 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 # Projects
 
-## MRI Template Creation
+## Population-based MRI Template Creation
 
-**Description:** Implement a method to create population-based MRI template.
+**Description:** Implement a method to create a population-based MRI template. 
 
+Steps:
+* Understand MRI data
+* Implement template creation method
+* Write DIPY workflow of the method
+* Test it on different data sets
 
 **Difficulty:** High
 
