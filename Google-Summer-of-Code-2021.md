@@ -20,7 +20,7 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 ## Population-based MRI Template Creation
 
-**Description:** Implement a method to create a population-based MRI template. 
+**Description:** Implement a method to create a population-based MRI template. Given an input of several subjects' MRI, create one standard template MRI for the population. The method will utilize the MRI registration framework available in DIPY.
 
 Steps:
 * Understand MRI data
@@ -28,9 +28,9 @@ Steps:
 * Write DIPY workflow of the method
 * Test it on different data sets
 
-**Difficulty:** High
+**Difficulty:** Intermediate
 
-**Skills required:** Python, Registration, Strong Math Skills.
+**Skills required:** Python, Registration.
 
 **Mentors:** [Bramsh Chandio](bqchandi@iu.edu)
 
