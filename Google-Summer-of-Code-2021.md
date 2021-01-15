@@ -4,7 +4,7 @@ DIPY is a free and open-source software library for the analysis of 3D/4D+ imagi
 
 # How to become a part of DIPY's Google Summer of Code 2021
 
-GSoC is a program that allows students to learn by contributing to an open-source project while receiving a fellowship from Google, and mentorship from open-source software developers. For details about this year's GSoC, please refer to [this page](https://summerofcode.withgoogle.com/). This year, DIPY is participating in GSoC under the umbrella of International Neuroinformatics Coordinating Facility ([INCF](https://www.incf.org/)). More information can be found at INCF's [GSoC 2021 page](https://www.incf.org/training/gsoc).
+GSoC is a program that allows students to learn by contributing to an open-source project while receiving a fellowship from Google, and mentorship from open-source software developers. For details about this year's GSoC, please refer to [this page](https://summerofcode.withgoogle.com/). This year, DIPY is participating in GSoC under the umbrella of the International Neuroinformatics Coordinating Facility ([INCF](https://www.incf.org/)). More information can be found at INCF's [GSoC 2021 page](https://www.incf.org/training/gsoc).
 
 Before considering becoming part of the DIPY GSoC, please read about our expectations.
 
@@ -34,15 +34,32 @@ Steps:
 
 **Mentors:** [Bramsh Chandio](bqchandi@iu.edu)
 
-## Extend DIPY Horizon workflow
+## Population-specific Tractography Bundle Atlas Creation
 
-**Description:** Extend ``dipy_horizon`` workflow by adding more options for the visualization of the diffusion data. DIPY Horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles and more from command line. This project requires student to add support for different types of visualizations in the horizon workflow. 
+**Description:** Implement a method to create a population-specific Tractography Bundle Atlas. Given an input of several subjects' segmented white matter tracts, create one standard atlas for bundles for the population. The method will utilize the streamline-based registration framework available in DIPY.
+
+Steps:
+* Understand Diffusion Tensor Imaging and Tractography data
+* Implement Atlas creation method
+* Write DIPY workflow of the method
+* Test it on different data sets
+
+**Difficulty:** Hard
+
+**Skills required:** Python, Registration.
+
+**Mentors:** [Bramsh Chandio](bqchandi@iu.edu)
+
+## Extend DIPY Horizon workflow for Visualization
+
+**Description:** Extend ``dipy_horizon`` workflow by adding more options for the visualization of the diffusion data. DIPY Horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles, and more from the command line. This project requires student to add support for different types of file formats and visualizations in the horizon workflow. 
 
 * Add support to visualize orientation distribution functions (odfs) generated from diffusion data
 * Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusivity (MD), etc on the white matter tracts and visualize them
+* Add region-of-interest (ROI) capacity for streamline filtering in Horizon.
 * Add Qt functionality in dipy_horizon workflow
 
-**Difficulty:** Easy / Intermediate
+**Difficulty:** Intermediate
 
 **Skills required:** Python, VTK, Qt. 
 
