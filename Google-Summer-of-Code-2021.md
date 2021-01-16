@@ -32,7 +32,7 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 **Skills required:** Python, Image Registration, Image Processing.
 
-**Mentors:** [Bramsh Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
+**Mentors:** [Bramsh Qamar Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
 
 ## Population-specific Tractography Bundle Atlas Creation
 
@@ -50,7 +50,7 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 **Skills preferred:** Experience with Diffusion Tensor Imaging
 
-**Mentors:** [Bramsh Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
+**Mentors:** [Bramsh Qamar Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
 
 ## Extend DIPY Horizon workflow for Visualization
 
