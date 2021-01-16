@@ -30,23 +30,25 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 **Difficulty:** Intermediate
 
-**Skills required:** Python, Registration.
+**Skills required:** Python, Image Registration, Image Processing.
 
 **Mentors:** [Bramsh Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
 
 ## Population-specific Tractography Bundle Atlas Creation
 
-**Description:** Implement a method to create a population-specific Tractography Bundle Atlas. Given an input of several subjects' segmented white matter tracts, create one standard atlas for bundles for the population. The method will utilize the streamline-based registration framework available in DIPY.
+**Description:** Implement a method to create a population-specific Tractography Bundle Atlas. Given an input of several subjects' segmented white matter tracts, create one standard atlas of bundles for the population. The method will utilize the streamline-based registration framework available in DIPY.
 
 **Steps:** 
 * Understand Diffusion Tensor Imaging and Tractography data
-* Implement Atlas creation method
+* Implement Bundle Atlas creation method
 * Write DIPY workflow of the method
 * Test it on different data sets
 
 **Difficulty:** Hard
 
 **Skills required:** Python, Registration.
+
+**Skills preferred:** Experience with Diffusion Tensor Imaging
 
 **Mentors:** [Bramsh Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
 
@@ -66,13 +68,13 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 **Mentors:** [Bramsh Qamar Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
 
-## Dipy Tracking and Stuff
+## DIPY-Tract-or-Treat: DIPY DTI Post-Processing Pipeline 
 
-**Description:** Dipy has several methods for reconstruction, tractography, bundle extraction, and tratometry. The idea of this project is to combine them all into one command-line interface that does reconstruction, tractography, bundle extraction, and bundle analytics. Users will have the option to select among different methods and design their pipeline from the list of available options.
+**Description:** DIPY has several methods for reconstruction, tractography, bundle extraction, and tratometry. The idea of this project is to combine them all into one command-line interface that does reconstruction, tractography, bundle extraction, and bundle analytics. Users will have the option to select among different methods and design their pipeline from the list of available options.
 
 **Steps:** 
-* Understand Dipy and its workflows thoroughly
-* Create command line interface (workflow) to create a pipeline of different existing methods.
+* Understand DIPY and its workflows thoroughly
+* Create a command-line interface (workflow) to create a pipeline of different existing methods.
 * Test in on data
 
 **Difficulty:** Intermediate
