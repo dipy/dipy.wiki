@@ -22,7 +22,7 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 
 **Description:** Implement a method to create a population-based MRI template. Given an input of several subjects' MRI, create one standard template MRI for the population. The method will utilize the MRI registration framework available in DIPY.
 
-Steps:
+**Steps:** 
 * Understand MRI data
 * Implement template creation method
 * Write DIPY workflow of the method
@@ -32,13 +32,13 @@ Steps:
 
 **Skills required:** Python, Registration.
 
-**Mentors:** [Bramsh Chandio](bqchandi@iu.edu)
+**Mentors:** [Bramsh Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
 
 ## Population-specific Tractography Bundle Atlas Creation
 
 **Description:** Implement a method to create a population-specific Tractography Bundle Atlas. Given an input of several subjects' segmented white matter tracts, create one standard atlas for bundles for the population. The method will utilize the streamline-based registration framework available in DIPY.
 
-Steps:
+**Steps:** 
 * Understand Diffusion Tensor Imaging and Tractography data
 * Implement Atlas creation method
 * Write DIPY workflow of the method
@@ -48,12 +48,13 @@ Steps:
 
 **Skills required:** Python, Registration.
 
-**Mentors:** [Bramsh Chandio](bqchandi@iu.edu)
+**Mentors:** [Bramsh Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
 
 ## Extend DIPY Horizon workflow for Visualization
 
 **Description:** Extend ``dipy_horizon`` workflow by adding more options for the visualization of the diffusion data. DIPY Horizon is a workflow that enables to visualize diffusion data such as dMRI, tractograms, white matter bundles, and more from the command line. This project requires student to add support for different types of file formats and visualizations in the horizon workflow. 
 
+**Steps:** 
 * Add support to visualize orientation distribution functions (odfs) generated from diffusion data
 * Create an option in the horizon workflow to project anatomical measures such as functional anisotropy (FA), mean diffusivity (MD), etc on the white matter tracts and visualize them
 * Add region-of-interest (ROI) capacity for streamline filtering in Horizon.
@@ -63,4 +64,21 @@ Steps:
 
 **Skills required:** Python, VTK, Qt. 
 
-**Mentors:** [Bramsh Chandio](bqchandi@iu.edu) 
+**Mentors:** [Bramsh Qamar Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
+
+## Dipy Tracking and Stuff
+
+**Description:** Dipy has several methods for reconstruction, tractography, bundle extraction, and tratometry. The idea of this project is to combine them all into one command-line interface that does reconstruction, tractography, bundle extraction, and bundle analytics. Users will have the option to select among different methods and design their pipeline from the list of available options.
+
+**Steps:** 
+* Understand Dipy and its workflows thoroughly
+* Create command line interface (workflow) to create a pipeline of different existing methods.
+* Test in on data
+
+**Difficulty:** Intermediate
+
+**Skills required:** Python
+
+**Skills preferred:** Experience with Diffusion Tensor Imaging
+
+**Mentors:** [Bramsh Qamar Chandio](bqchandi@iu.edu), [Shreyas Fadnavis](shfadn@iu.edu), and [Jong Sung Park](jp109@iu.edu)
