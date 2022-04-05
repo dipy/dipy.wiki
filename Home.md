@@ -17,4 +17,4 @@ This wiki is only used for internal development purposes. For the documentation,
 
 # Google Season of Docs
 
-- DIPY is participating in GSoD2015. [More information on this page](https://github.com/dipy/dipy/wiki/Google-Season-of-Docs-2020)
+- DIPY is participating in GSoD2020. [More information on this page](https://github.com/dipy/dipy/wiki/Google-Season-of-Docs-2020)
