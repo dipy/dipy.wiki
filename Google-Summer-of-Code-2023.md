@@ -35,6 +35,34 @@ Potential candidates should take a look at the guidelines on how to [contribute 
 **Mentors:** Serge Koudoro, Jong Sung Park (contact via github discussion)
 
 
+## Generalized along tract analysis of fiber orientation dispersion
+
+**Description:** 
+
+Modeling the fiber orientation dispersion (OD) in the brain’s white matter (WM) has been one of the long-standing goals of diffusion MRI (dMRI). The must common way to estimate OD is to apply biophysical models to diffusion MRI data acquired with multiple b-values (multi-shell acquisitions). Nevertheless, a vast amount of clinical dMRI data currently available worldwide is acquired using a single b-value (single-shell acquisitions). In this project, the student will need to implement OD estimation algorithms compatible to both single-shell and multi-shell acquisitions. These implementations should be integrated with the current reconstruction procedures in the Diffusion in Python (DIPY) library and they should be compatible with DIPY's unique along tract analysis.
+ 
+**Difficulty:** Intermediate
+
+**Time:** Full time
+
+**Skills required:** Familiarity with Python, experience with diffusion MRI with be a plus.
+
+**Mentors:** Rafael Neto Henriques, Julio Villalón  (contact via github discussion)
+
+## Correlation Tensor Magnetic Resonance Imaging
+
+**Description:** 
+
+Typical diffusion MRI techniques uses different phenomenological and mechanistic models to infer microscopic tissue properties from conventional diffusion MRI acquisitions. Recent studies show, however, that advanced diffusion encoding sequences can provide unique information not accessible from more conventional acquisition approaches. In this project, the student will implement a recently proposed diffusion MRI technique for advanced diffusion MRI acquisitions, termed the Correlation Tensor Magnetic Resonance Imaging. This technique allows the estimation of specific sources of tissue non-Gaussian diffusion free from tissue model assumptions. 
+ 
+**Difficulty:** Intermediate
+
+**Time:** Full time
+
+**Skills required:** Familiarity with Python, experience with diffusion MRI with be a plus.
+
+**Mentors:** Rafael Neto Henriques  (contact via github discussion)
+
 ## GPU parallelization of DIPY algorithms
 
 **Description:** We have multiple versions of GPU parallelized algorithms. The project will be bringing those together in a common framework and adding new methods as well. For example, we currently have cudipy and GPU streamlines. A unified framework is required. In addition, we will need to parallelize some algorithms such as those used for probabilistic tractography and nonrigid registration.
