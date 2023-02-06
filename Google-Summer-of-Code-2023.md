@@ -17,60 +17,122 @@ Be happy to ask questions directly in our:
 
 # Advice
 
-Potential candidates should take a look at the guidelines on how to [contribute to DIPY](https://github.com/dipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc to DIPY already before applying for the GSoC can help you get some idea how things would work during the GSoC. The fix does not need to be related to your proposal. We have and will continue adding some beginner-friendly issues in Github. You can see some of them [here](https://github.com/dipy/dipy/issues).
+Potential candidates should take a look at the guidelines on how to [contribute to DIPY](https://github.com/dipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc to DIPY already before applying for the GSoC can help you get some idea how things would work during the GSoC. The fix does not need to be related to your proposal. We have and will continue adding some beginner-friendly issues in Github. You can see some of them [here](https://github.com/dipy/dipy/issues?q=is%3Aissue+is%3Aopen+label%3ABeginner-friendly)  or all the issues [here](https://github.com/dipy/dipy/issues).
 
-# Projects
+<h1 align="center"><u>Project Ideas (7) </u></h1> 
+
+**Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
+
+**Notice 2:** We want to provide the best mentoring to our students, **only 2 or 3 of these projects will be selected.** Not more! 
+
+If you have any questions or if you want to contact a mentor:
+
+- [open a new discussion](https://github.com/dipy/dipy/discussions/new) with GSOC as a category.
+
+## Project 1. Add mutual information for non-rigid registration 
+
+**_Description:_**
+
+Currently mutual information (MI) similarity metric is available only for affine registration and not nonrigid registration. The student will need to implement, compare and test MI for nonrigid registration. The existing implementation provides examples for SSD and Expectation Maximization metrics. The MI method is expected to work slightly better than our existing EM method for multimodal images. This project will focus on multimodal images. If time is permitted the student can also investigate a tensor based metric for registration.
+
+**_Difficulty:_** Beginner
+
+**_Time:_** Half time
+
+**_Skills required:_** Familiarity with registration algorithms, Python, Cython or C/C++.
+
+**_Mentors:_** Serge Koudoro, Jong Sung Park (contact via github discussion)
 
 
-## Add mutual information for non-rigid registration 
+## Project 2. Generalized along tract analysis of fiber orientation dispersion
 
-**Description:** Currently mutual information (MI) similarity metric is available only for affine registration and not nonrigid registration. The student will need to implement, compare and test MI for nonrigid registration. The existing implementation provides examples for SSD and Expectation Maximization metrics. The MI method is expected to work slightly better than our existing EM method for multimodal images. This project will focus on multimodal images. If time is permitted the student can also investigate a tensor based metric for registration.
-
-**Difficulty:** Beginner
-
-**Time:** Half time
-
-**Skills required:** Familiarity with registration algorithms, Python, Cython or C/C++.
-
-**Mentors:** Serge Koudoro, Jong Sung Park (contact via github discussion)
-
-
-## Generalized along tract analysis of fiber orientation dispersion
-
-**Description:** 
+**_Description:_** 
 
 Modeling the fiber orientation dispersion (OD) in the brain’s white matter (WM) has been one of the long-standing goals of diffusion MRI (dMRI). The must common way to estimate OD is to apply biophysical models to diffusion MRI data acquired with multiple b-values (multi-shell acquisitions). Nevertheless, a vast amount of clinical dMRI data currently available worldwide is acquired using a single b-value (single-shell acquisitions). In this project, the student will need to implement OD estimation algorithms compatible to both single-shell and multi-shell acquisitions. These implementations should be integrated with the current reconstruction procedures in the Diffusion in Python (DIPY) library and they should be compatible with DIPY's unique along tract analysis.
  
-**Difficulty:** Intermediate
+**_Difficulty:_** Intermediate
 
-**Time:** Full time
+**_Time:_** Full time
 
 **Skills required:** Familiarity with Python, experience with diffusion MRI with be a plus.
 
 **Mentors:** Rafael Neto Henriques, Julio Villalón  (contact via github discussion)
 
-## Correlation Tensor Magnetic Resonance Imaging
+## Project 3. Correlation Tensor Magnetic Resonance Imaging
 
-**Description:** 
+**_Description:_** 
 
 Typical diffusion MRI techniques uses different phenomenological and mechanistic models to infer microscopic tissue properties from conventional diffusion MRI acquisitions. Recent studies show, however, that advanced diffusion encoding sequences can provide unique information not accessible from more conventional acquisition approaches. In this project, the student will implement a recently proposed diffusion MRI technique for advanced diffusion MRI acquisitions, termed the Correlation Tensor Magnetic Resonance Imaging. This technique allows the estimation of specific sources of tissue non-Gaussian diffusion free from tissue model assumptions. 
  
-**Difficulty:** Intermediate
+**_Difficulty:_** Intermediate
 
-**Time:** Full time
+**_Time:_** Full-time (350 hours)
 
-**Skills required:** Familiarity with Python, experience with diffusion MRI with be a plus.
+**_Skills required:_** Familiarity with Python, experience with diffusion MRI with be a plus.
 
-**Mentors:** Rafael Neto Henriques  (contact via github discussion)
+**_Mentors:_** Rafael Neto Henriques  (contact via github discussion)
 
-## GPU parallelization of DIPY algorithms
+## Project 4. Creating Synthetic MRI data
 
-**Description:** We have multiple versions of GPU parallelized algorithms. The project will be bringing those together in a common framework and adding new methods as well. For example, we currently have cudipy and GPU streamlines. A unified framework is required. In addition, we will need to parallelize some algorithms such as those used for probabilistic tractography and nonrigid registration.
+**_Description:_**
 
-**Difficulty:** Intermediate
+Diffusion models have been a state-of-the-art technique in the image generation area. While a lot of work has been done in the Computer Vision field, there has been limited work on conditional image generation of MRI data. Since it is relatively hard to acquire conditioned brain image data, various research can benefit from the synthetic dataset. The student will work on creating a conditioned diffusion model to generate brain MRI. The conditions can be, but not limited to, different modalities, existence/location of tumor/lesions, pediatric/adult, etc.
 
-**Time:** Full time
+**_Difficulty:_** Hard
 
-**Skills required:** CUDA, C/C++, Python
+**_Time:_** Full-time (350 hours)
 
-**Mentors:** Jongsung Park, Serge Koudoro (contact via github discussion)
+**_Skills Required:_** Python, Tensorflow or Pytorch (Tensorflow preferred), some familiarity on MRI.
+
+**_Mentors:_** Jong Sung Park
+
+
+## Project 5. An optimal pythonic implementation of Susceptibility Distortion Correction using AP PA data
+
+**_Description:_**
+
+A popular request is to bring topup [1] in a simple pythonic implementation that can be easily extended. We will provide an unoptimized version for reference. The student will work on optimizing topup (or similar function) using Python, Cython and Numpy.
+
+**_Difficulty:_** Hard
+
+**_Time:_** Full-time (350 hours)
+
+**_Skills Required_** : Strong familiarity with diffusion MRI, Python, Numpy, Cython or C/C++
+
+**_Mentors_**: Sreekar Chigurupati, Jong Sung Park
+
+**_Related References and Links_**:
+
+[1] J.L.R. Andersson, S. Skare, J. Ashburner. How to correct susceptibility distortions in spin-echo echo-planar images: application to diffusion tensor imaging. NeuroImage, 20(2):870-888, 2003.
+
+## Project 6. DIPY algorithms Optimizations
+
+**_Description:_**
+
+We have multiple versions of GPU parallelized algorithms. The project will be bringing those together in a common framework and adding new methods as well. For example, we currently have cudipy and GPU streamlines. A unified framework is required. In addition, we will need to parallelize some algorithms such as those used for probabilistic tractography and nonrigid registration.
+
+**_Difficulty:_** Intermediate
+
+**_Time:_** Full-time (350 hours)
+
+**_Skills Required:_** CUDA, C/C++, Python
+
+**_Mentors:_** Jongsung Park, Serge Koudoro (contact via github discussion)
+
+## Project 7. Add bias field correction in DIPY
+
+**_Description:_**
+
+While DIPY provides many useful functions for analyzing brain images, there is a popular demand for preprocessing methods to reduce the number of softwares researchers have to utilize for their research. This project requires the to add a bias field correction method in DIPY. The algorithm proposed in [2] is preferred, but other comparable methods are acceptable as well. 
+
+**_Difficulty:_**  Hard
+
+**_Time:_** Full-time (350 hours)
+
+**_Skills Required:_**  Python, MRI
+
+**_Mentors:_** TBD
+
+**_Related References and Links_**:
+
+[2] Tustison, Nicholas J., et al. "N4ITK: improved N3 bias correction." IEEE transactions on medical imaging 29.6 (2010): 1310-1320.
