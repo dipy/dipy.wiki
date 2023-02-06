@@ -37,7 +37,7 @@ Currently mutual information (MI) similarity metric is available only for affine
 
 **_Difficulty:_** Beginner
 
-**_Time:_** Half time
+**_Time:_** Part-time (175 hours) or Full-Time (350 hours)
 
 **_Skills required:_** Familiarity with registration algorithms, Python, Cython or C/C++.
 
@@ -52,7 +52,7 @@ Modeling the fiber orientation dispersion (OD) in the brain’s white matter (WM
  
 **_Difficulty:_** Intermediate
 
-**_Time:_** Full time
+**_Time:_** Full-time (350 hours)
 
 **Skills required:** Familiarity with Python, experience with diffusion MRI with be a plus.
 
@@ -84,7 +84,7 @@ Diffusion models have been a state-of-the-art technique in the image generation 
 
 **_Skills Required:_** Python, Tensorflow or Pytorch (Tensorflow preferred), some familiarity on MRI.
 
-**_Mentors:_** Jong Sung Park
+**_Mentors:_** Jong Sung Park, Serge Koudoro (contact via github discussion)
 
 
 ## Project 5. An optimal pythonic implementation of Susceptibility Distortion Correction using AP PA data
@@ -99,7 +99,7 @@ A popular request is to bring topup [1] in a simple pythonic implementation that
 
 **_Skills Required_** : Strong familiarity with diffusion MRI, Python, Numpy, Cython or C/C++
 
-**_Mentors_**: Sreekar Chigurupati, Jong Sung Park
+**_Mentors_**: Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
 
 **_Related References and Links_**:
 
@@ -109,15 +109,23 @@ A popular request is to bring topup [1] in a simple pythonic implementation that
 
 **_Description:_**
 
-We have multiple versions of GPU parallelized algorithms. The project will be bringing those together in a common framework and adding new methods as well. For example, we currently have cudipy and GPU streamlines. A unified framework is required. In addition, we will need to parallelize some algorithms such as those used for probabilistic tractography and nonrigid registration.
+Our algorithms performance can be easily be improved via somealgorithms trick and auto-vectorization. To realize this, the project will make sure that our current code is "auto-vectorization" friendly for any C compiler.  An extra step would be to parallelize via thread and CPU. In addition, an extra GPU component can be added for a full-time project if the student feel comfortable and confident with this technology. For example, we currently have cudipy and GPU streamlines. A unified framework is required. In addition, we will need to parallelize some algorithms such as those used for probabilistic tractography and nonrigid registration.
 
+**_Project Steps_**:
+
+ - Step 1: Look at pitfalls of our Registration framework and tractography framework.
+ - Step 2: Unroll many loop and simplify several Cython function.
+ - Step 3: Benchmark performance improvement.
+ - Step 4: Research for new algorithm tricks, implement them. Also, implementation of multithreading/multiprocessing via openmp or MPI 
+ - Step 5 (optional): GPU study and improvement.
+ 
 **_Difficulty:_** Intermediate
 
-**_Time:_** Full-time (350 hours)
+**_Time:_** Full-time (350 hours) or Part-time (175 hours)
 
-**_Skills Required:_** CUDA, C/C++, Python
+**_Skills Required:_** Python, cython, math, algorithms, optimization, CUDA, openmp, MPI
 
-**_Mentors:_** Jongsung Park, Serge Koudoro (contact via github discussion)
+**_Mentors:_** Serge Koudoro, Jongsung Park (contact via github discussion)
 
 ## Project 7. Add bias field correction in DIPY
 
