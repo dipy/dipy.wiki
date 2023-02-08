@@ -31,81 +31,87 @@ If you have any questions or if you want to contact a mentor:
 
 ## Project 1. Add mutual information for non-rigid registration 
 
+**_Difficulty:_** Beginner / Intermediate
+
+**_Mentors:_** Serge Koudoro, Jong Sung Park (contact via github discussion)
+
 **_Description:_**
 
 Currently mutual information (MI) similarity metric is available only for affine registration and not nonrigid registration. The student will need to implement, compare and test MI for nonrigid registration. The existing implementation provides examples for SSD and Expectation Maximization metrics. The MI method is expected to work slightly better than our existing EM method for multimodal images. This project will focus on multimodal images. If time is permitted the student can also investigate a tensor based metric for registration.
-
-**_Difficulty:_** Beginner / Intermediate
 
 **_Time:_** Part-time (175 hours) or Full-Time (350 hours)
 
 **_Skills required:_** Familiarity with registration algorithms, Python, Cython or C/C++.
 
-**_Mentors:_** Serge Koudoro, Jong Sung Park (contact via github discussion)
-
 
 ## Project 2. Generalized along tract analysis of fiber orientation dispersion
+
+**_Difficulty:_** Intermediate
+
+**_Mentors:_** Rafael Neto Henriques, Julio Villalón  (contact via github discussion)
 
 **_Description:_** 
 
 Modeling the fiber orientation dispersion (OD) in the brain’s white matter (WM) has been one of the long-standing goals of diffusion MRI (dMRI). The must common way to estimate OD is to apply biophysical models to diffusion MRI data acquired with multiple b-values (multi-shell acquisitions). Nevertheless, a vast amount of clinical dMRI data currently available worldwide is acquired using a single b-value (single-shell acquisitions). In this project, the student will need to implement OD estimation algorithms compatible to both single-shell and multi-shell acquisitions. These implementations should be integrated with the current reconstruction procedures in the Diffusion in Python (DIPY) library and they should be compatible with DIPY's unique along tract analysis.
- 
-**_Difficulty:_** Intermediate
 
 **_Time:_** Full-time (350 hours)
 
 **Skills required:** Familiarity with Python, experience with diffusion MRI with be a plus.
 
-**Mentors:** Rafael Neto Henriques, Julio Villalón  (contact via github discussion)
 
 ## Project 3. Correlation Tensor Magnetic Resonance Imaging
+
+**_Difficulty:_** Intermediate
+
+**_Mentors:_** Rafael Neto Henriques, Shreyas Fadnavis (contact via github discussion)
 
 **_Description:_** 
 
 Typical diffusion MRI techniques uses different phenomenological and mechanistic models to infer microscopic tissue properties from conventional diffusion MRI acquisitions. Recent studies show, however, that advanced diffusion encoding sequences can provide unique information not accessible from more conventional acquisition approaches. In this project, the student will implement a recently proposed diffusion MRI technique for advanced diffusion MRI acquisitions, termed the Correlation Tensor Magnetic Resonance Imaging. This technique allows the estimation of specific sources of tissue non-Gaussian diffusion free from tissue model assumptions. 
- 
-**_Difficulty:_** Intermediate
 
 **_Time:_** Full-time (350 hours)
 
 **_Skills required:_** Familiarity with Python, experience with diffusion MRI with be a plus.
 
-**_Mentors:_** Rafael Neto Henriques  (contact via github discussion)
 
 ## Project 4. Creating Synthetic MRI data
+
+**_Difficulty:_** Hard
+
+**_Mentors:_** Jong Sung Park, Serge Koudoro (contact via github discussion)
 
 **_Description:_**
 
 Diffusion models have been a state-of-the-art technique in the image generation area. While a lot of work has been done in the Computer Vision field, there has been limited work on conditional image generation of MRI data. Since it is relatively hard to acquire conditioned brain image data, various research can benefit from the synthetic dataset. The student will work on creating a conditioned diffusion model to generate brain MRI. The conditions can be, but not limited to, different modalities, existence/location of tumor/lesions, pediatric/adult, etc.
 
-**_Difficulty:_** Hard
-
 **_Time:_** Full-time (350 hours)
 
 **_Skills Required:_** Python, Tensorflow or Pytorch (Tensorflow preferred), some familiarity on MRI.
 
-**_Mentors:_** Jong Sung Park, Serge Koudoro (contact via github discussion)
-
 
 ## Project 5. An optimal pythonic implementation of Susceptibility Distortion Correction using AP PA data
+
+**_Difficulty:_** Hard
+
+**_Mentors_**: Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
 
 **_Description:_**
 
 A popular request is to bring topup [1] in a simple pythonic implementation that can be easily extended. We will provide an unoptimized version for reference. The student will work on optimizing topup (or similar function) using Python, Cython and Numpy.
 
-**_Difficulty:_** Hard
-
 **_Time:_** Full-time (350 hours)
 
 **_Skills Required_** : Strong familiarity with diffusion MRI, Python, Numpy, Cython or C/C++
-
-**_Mentors_**: Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
 
 **_Related References and Links_**:
 
 [1] J.L.R. Andersson, S. Skare, J. Ashburner. How to correct susceptibility distortions in spin-echo echo-planar images: application to diffusion tensor imaging. NeuroImage, 20(2):870-888, 2003.
 
 ## Project 6. DIPY algorithms Optimizations
+
+**_Difficulty:_** Intermediate
+
+**_Mentors:_** Serge Koudoro, Jongsung Park (contact via github discussion)
 
 **_Description:_**
 
@@ -118,28 +124,24 @@ Our algorithms performance can be easily be improved via somealgorithms trick an
  - Step 3: Benchmark performance improvement.
  - Step 4: Research for new algorithm tricks, implement them. Also, implementation of multithreading/multiprocessing via openmp or MPI 
  - Step 5 (optional): GPU study and improvement.
- 
-**_Difficulty:_** Intermediate
 
 **_Time:_** Full-time (350 hours) or Part-time (175 hours)
 
 **_Skills Required:_** Python, cython, math, algorithms, optimization, CUDA, openmp, MPI, SIMD, SIMT
 
-**_Mentors:_** Serge Koudoro, Jongsung Park (contact via github discussion)
-
 ## Project 7. Add bias field correction in DIPY
+
+**_Difficulty:_**  Hard
+
+**_Mentors:_** TBD
 
 **_Description:_**
 
 While DIPY provides many useful functions for analyzing brain images, there is a popular demand for preprocessing methods to reduce the number of softwares researchers have to utilize for their research. This project requires the to add a bias field correction method in DIPY. The algorithm proposed in [2] is preferred, but other comparable methods are acceptable as well. 
 
-**_Difficulty:_**  Hard
-
 **_Time:_** Full-time (350 hours)
 
 **_Skills Required:_**  Python, MRI
-
-**_Mentors:_** TBD
 
 **_Related References and Links_**:
 
@@ -148,17 +150,17 @@ While DIPY provides many useful functions for analyzing brain images, there is a
 
 ## Project 8. Accelerated MRI viewer – Horizon
  
+**_Difficulty:_** Intermediate/Advanced
+
+**_Mentors_**: Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
+
 **_Description:_**
 
 DIPY comes with a modern viewer for dMRI-related data - Horizon [3]. It can be used both via Python and CLI. The purpose of this project is to load multiple MR images as textures to use them for comparison in slicer viewers. The candidate is expected to use the FURY shader API to create a layer-by-layer visibility option to switch images as well as add functionality that changes the relative contrast. In addition, we will create functionality to reset the 3D view to coronal, sagittal, and horizontal views.
 
-**_Difficulty:_** Intermediate/Advanced
-
 **_Time:_** Part-time (175 hours) or Full-Time (350 hours)
 
 **_Skills Required_** : MRI, Python, DIPY Workflows, FURY, VTK, GLSL
-
-**_Mentors_**: Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
 
 **_Related References and Links_**:
 
