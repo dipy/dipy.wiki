@@ -19,7 +19,7 @@ Be happy to ask questions directly in our:
 
 Potential candidates should take a look at the guidelines on how to [contribute to DIPY](https://github.com/dipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc to DIPY already before applying for the GSoC can help you get some idea how things would work during the GSoC. The fix does not need to be related to your proposal. We have and will continue adding some beginner-friendly issues in Github. You can see some of them [here](https://github.com/dipy/dipy/issues?q=is%3Aissue+is%3Aopen+label%3ABeginner-friendly)  or all the issues [here](https://github.com/dipy/dipy/issues).
 
-<h1 align="center"><u>Project Ideas (7) </u></h1> 
+<h1 align="center"><u>Project Ideas (8) </u></h1> 
 
 **Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
 
@@ -144,3 +144,22 @@ While DIPY provides many useful functions for analyzing brain images, there is a
 **_Related References and Links_**:
 
 [2] Tustison, Nicholas J., et al. "N4ITK: improved N3 bias correction." IEEE transactions on medical imaging 29.6 (2010): 1310-1320.
+
+
+## Project 8. Accelerated MRI viewer – Horizon
+ 
+**_Description:_**
+
+DIPY comes with a modern viewer for dMRI-related data - Horizon [3]. It can be used both via Python and CLI. The purpose of this project is to load multiple MR images as textures to use them for comparison in slicer viewers. The candidate is expected to use the FURY shader API to create a layer-by-layer visibility option to switch images as well as add functionality that changes the relative contrast. In addition, we will create functionality to reset the 3D view to coronal, sagittal, and horizontal views.
+
+**_Difficulty:_** Intermediate/Advanced
+
+**_Time:_** Part-time (175 hours) or Full-Time (350 hours)
+
+**_Skills Required_** : MRI, Python, DIPY Workflows, FURY, VTK, GLSL
+
+**_Mentors_**: Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
+
+**_Related References and Links_**:
+
+[3] Garyfallidis E., M-A. Cote, B.Q. Chandio, S. Fadnavis, J. Guaje, R. Aggarwal, E. St-Onge, K.S. Juneja, S. Koudoro, D. Reagan, DIPY Horizon: fast, modular, unified and adaptive visualization, Proceedings of: International Society of Magnetic Resonance in Medicine (ISMRM), Montreal, Canada, 2019.
