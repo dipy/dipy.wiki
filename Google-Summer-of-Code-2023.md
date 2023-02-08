@@ -149,7 +149,7 @@ While DIPY provides many useful functions for analyzing brain images, there is a
 
 
 ## Project 8. Accelerated MRI viewer – Horizon
- 
+
 **_Difficulty:_** Intermediate/Advanced
 
 **_Mentors:_** Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
