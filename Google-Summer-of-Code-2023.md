@@ -123,7 +123,7 @@ Our algorithms performance can be easily be improved via somealgorithms trick an
 
 **_Time:_** Full-time (350 hours) or Part-time (175 hours)
 
-**_Skills Required:_** Python, cython, math, algorithms, optimization, CUDA, openmp, MPI
+**_Skills Required:_** Python, cython, math, algorithms, optimization, CUDA, openmp, MPI, SIMD, SIMT
 
 **_Mentors:_** Serge Koudoro, Jongsung Park (contact via github discussion)
 
