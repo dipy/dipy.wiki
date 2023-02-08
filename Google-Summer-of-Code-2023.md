@@ -67,11 +67,19 @@ Modeling the fiber orientation dispersion (OD) in the brain’s white matter (WM
 
 **_Description:_** 
 
-Typical diffusion MRI techniques uses different phenomenological and mechanistic models to infer microscopic tissue properties from conventional diffusion MRI acquisitions. Recent studies show, however, that advanced diffusion encoding sequences can provide unique information not accessible from more conventional acquisition approaches. In this project, the student will implement a recently proposed diffusion MRI technique for advanced diffusion MRI acquisitions, termed the Correlation Tensor Magnetic Resonance Imaging. This technique allows the estimation of specific sources of tissue non-Gaussian diffusion free from tissue model assumptions. 
+Typical diffusion MRI techniques uses different phenomenological and mechanistic models to infer microscopic tissue properties from conventional diffusion MRI acquisitions. Recent studies show, however, that advanced diffusion encoding sequences can provide unique information not accessible from more conventional acquisition approaches [1]. In this project, the student will implement a recently proposed diffusion MRI technique for advanced diffusion MRI acquisitions, termed the Correlation Tensor Magnetic Resonance Imaging [2, 3]. This technique allows the estimation of specific sources of tissue non-Gaussian diffusion free from tissue model assumptions. 
 
 **_Time:_** Full-time (350 hours)
 
 **_Skills required:_** Familiarity with Python, experience with diffusion MRI with be a plus.
+
+**_Related References and Link:s_**
+
+[1] Henriques, R.N., Palombo, M., Jespersen, S.N., Shemesh, N., Lundell, H., Ianuş , A., 2021. Double diffusion encoding and applications for biomedical imaging. J. Neurosci. Methods, 108989 doi: 10.1016/j.jneumeth.2020.108989
+
+[2] Henriques, R.N., Jespersen, S.N., Shemesh, N., 2020. Correlation tensor magnetic resonance imaging. Neuroimage 211. doi: 10.1016/j.neuroimage.2020.116605
+
+[3] Henriques, R.N., Jespersen, S.N., Shemesh, N., 2021. Evidence for microscopic kurtosis in neural tissue revealed by correlation tensor MRI. Magn. Reson. Med. 1–20. doi: 10.1002/mrm.28938 .
 
 
 ## Project 4. Creating Synthetic MRI data
@@ -97,7 +105,7 @@ Diffusion models have been a state-of-the-art technique in the image generation 
 
 **_Description:_**
 
-A popular request is to bring topup [1] in a simple pythonic implementation that can be easily extended. We will provide an unoptimized version for reference. The student will work on optimizing topup (or similar function) using Python, Cython and Numpy.
+A popular request is to bring topup [4] in a simple pythonic implementation that can be easily extended. We will provide an unoptimized version for reference. The student will work on optimizing topup (or similar function) using Python, Cython and Numpy.
 
 **_Time:_** Full-time (350 hours)
 
@@ -105,7 +113,7 @@ A popular request is to bring topup [1] in a simple pythonic implementation that
 
 **_Related References and Links:_**
 
-[1] J.L.R. Andersson, S. Skare, J. Ashburner. How to correct susceptibility distortions in spin-echo echo-planar images: application to diffusion tensor imaging. NeuroImage, 20(2):870-888, 2003.
+[4] J.L.R. Andersson, S. Skare, J. Ashburner. How to correct susceptibility distortions in spin-echo echo-planar images: application to diffusion tensor imaging. NeuroImage, 20(2):870-888, 2003.
 
 ## Project 6. DIPY algorithms Optimizations
 
@@ -137,7 +145,7 @@ Our algorithms performance can be easily be improved via somealgorithms trick an
 
 **_Description:_**
 
-While DIPY provides many useful functions for analyzing brain images, there is a popular demand for preprocessing methods to reduce the number of softwares researchers have to utilize for their research. This project requires the to add a bias field correction method in DIPY. The algorithm proposed in [2] is preferred, but other comparable methods are acceptable as well. 
+While DIPY provides many useful functions for analyzing brain images, there is a popular demand for preprocessing methods to reduce the number of softwares researchers have to utilize for their research. This project requires the to add a bias field correction method in DIPY. The algorithm proposed in [5] is preferred, but other comparable methods are acceptable as well. 
 
 **_Time:_** Full-time (350 hours)
 
@@ -145,7 +153,7 @@ While DIPY provides many useful functions for analyzing brain images, there is a
 
 **_Related References and Link:s_**
 
-[2] Tustison, Nicholas J., et al. "N4ITK: improved N3 bias correction." IEEE transactions on medical imaging 29.6 (2010): 1310-1320.
+[5] Tustison, Nicholas J., et al. "N4ITK: improved N3 bias correction." IEEE transactions on medical imaging 29.6 (2010): 1310-1320.
 
 
 ## Project 8. Accelerated MRI viewer – Horizon
@@ -156,7 +164,7 @@ While DIPY provides many useful functions for analyzing brain images, there is a
 
 **_Description:_**
 
-DIPY comes with a modern viewer for dMRI-related data - Horizon [3]. It can be used both via Python and CLI. The purpose of this project is to load multiple MR images as textures to use them for comparison in slicer viewers. The candidate is expected to use the FURY shader API to create a layer-by-layer visibility option to switch images as well as add functionality that changes the relative contrast. In addition, we will create functionality to reset the 3D view to coronal, sagittal, and horizontal views.
+DIPY comes with a modern viewer for dMRI-related data - Horizon [6]. It can be used both via Python and CLI. The purpose of this project is to load multiple MR images as textures to use them for comparison in slicer viewers. The candidate is expected to use the FURY shader API to create a layer-by-layer visibility option to switch images as well as add functionality that changes the relative contrast. In addition, we will create functionality to reset the 3D view to coronal, sagittal, and horizontal views.
 
 **_Time:_** Part-time (175 hours) or Full-Time (350 hours)
 
@@ -164,4 +172,4 @@ DIPY comes with a modern viewer for dMRI-related data - Horizon [3]. It can be u
 
 **_Related References and Links:_**
 
-[3] Garyfallidis E., M-A. Cote, B.Q. Chandio, S. Fadnavis, J. Guaje, R. Aggarwal, E. St-Onge, K.S. Juneja, S. Koudoro, D. Reagan, DIPY Horizon: fast, modular, unified and adaptive visualization, Proceedings of: International Society of Magnetic Resonance in Medicine (ISMRM), Montreal, Canada, 2019.
+[6] Garyfallidis E., M-A. Cote, B.Q. Chandio, S. Fadnavis, J. Guaje, R. Aggarwal, E. St-Onge, K.S. Juneja, S. Koudoro, D. Reagan, DIPY Horizon: fast, modular, unified and adaptive visualization, Proceedings of: International Society of Magnetic Resonance in Medicine (ISMRM), Montreal, Canada, 2019.
