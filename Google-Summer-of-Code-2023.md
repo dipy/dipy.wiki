@@ -56,7 +56,7 @@ Modeling the fiber orientation dispersion (OD) in the brain’s white matter (WM
 
 **_Time:_** Full-time (350 hours)
 
-**Skills required:** Familiarity with Python, experience with diffusion MRI with be a plus.
+**_Skills required:_** Familiarity with Python, experience with diffusion MRI with be a plus.
 
 
 ## Project 3. Correlation Tensor Magnetic Resonance Imaging
@@ -93,7 +93,7 @@ Diffusion models have been a state-of-the-art technique in the image generation 
 
 **_Difficulty:_** Hard
 
-**_Mentors_**: Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
+**_Mentors:_** Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
 
 **_Description:_**
 
@@ -101,9 +101,9 @@ A popular request is to bring topup [1] in a simple pythonic implementation that
 
 **_Time:_** Full-time (350 hours)
 
-**_Skills Required_** : Strong familiarity with diffusion MRI, Python, Numpy, Cython or C/C++
+**_Skills Required:_** Strong familiarity with diffusion MRI, Python, Numpy, Cython or C/C++
 
-**_Related References and Links_**:
+**_Related References and Links:_**
 
 [1] J.L.R. Andersson, S. Skare, J. Ashburner. How to correct susceptibility distortions in spin-echo echo-planar images: application to diffusion tensor imaging. NeuroImage, 20(2):870-888, 2003.
 
@@ -143,7 +143,7 @@ While DIPY provides many useful functions for analyzing brain images, there is a
 
 **_Skills Required:_**  Python, MRI
 
-**_Related References and Links_**:
+**_Related References and Link:s_**
 
 [2] Tustison, Nicholas J., et al. "N4ITK: improved N3 bias correction." IEEE transactions on medical imaging 29.6 (2010): 1310-1320.
 
@@ -152,7 +152,7 @@ While DIPY provides many useful functions for analyzing brain images, there is a
  
 **_Difficulty:_** Intermediate/Advanced
 
-**_Mentors_**: Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
+**_Mentors:_** Sreekar Chigurupati, Jong Sung Park (contact via github discussion)
 
 **_Description:_**
 
@@ -160,8 +160,8 @@ DIPY comes with a modern viewer for dMRI-related data - Horizon [3]. It can be u
 
 **_Time:_** Part-time (175 hours) or Full-Time (350 hours)
 
-**_Skills Required_** : MRI, Python, DIPY Workflows, FURY, VTK, GLSL
+**_Skills Required:_** MRI, Python, DIPY Workflows, FURY, VTK, GLSL
 
-**_Related References and Links_**:
+**_Related References and Links:_**
 
 [3] Garyfallidis E., M-A. Cote, B.Q. Chandio, S. Fadnavis, J. Guaje, R. Aggarwal, E. St-Onge, K.S. Juneja, S. Koudoro, D. Reagan, DIPY Horizon: fast, modular, unified and adaptive visualization, Proceedings of: International Society of Magnetic Resonance in Medicine (ISMRM), Montreal, Canada, 2019.
