@@ -19,7 +19,7 @@ Be happy to ask questions directly in our:
 
 Potential candidates should take a look at the guidelines on how to [contribute to DIPY](https://github.com/dipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc to DIPY already before applying for the GSoC can help you get some idea how things would work during the GSoC. The fix does not need to be related to your proposal. We have and will continue adding some beginner-friendly issues in Github. You can see some of them [here](https://github.com/dipy/dipy/issues?q=is%3Aissue+is%3Aopen+label%3ABeginner-friendly)  or all the issues [here](https://github.com/dipy/dipy/issues).
 
-<h1 align="center"><u>Project Ideas (8) </u></h1> 
+<h1 align="center"><u>Project Ideas (7) </u></h1> 
 
 **Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
 
@@ -137,26 +137,8 @@ Our algorithms performance can be easily be improved via somealgorithms trick an
 
 **_Skills Required:_** Python, cython, math, algorithms, optimization, CUDA, openmp, MPI, SIMD, SIMT
 
-## Project 7. Add bias field correction in DIPY
 
-**_Difficulty:_**  Hard
-
-**_Mentors:_** TBD
-
-**_Description:_**
-
-While DIPY provides many useful functions for analyzing brain images, there is a popular demand for preprocessing methods to reduce the number of softwares researchers have to utilize for their research. This project requires the to add a bias field correction method in DIPY. The algorithm proposed in [5] is preferred, but other comparable methods are acceptable as well. 
-
-**_Time:_** Full-time (350 hours)
-
-**_Skills Required:_**  Python, MRI
-
-**_Related References and Link:s_**
-
-[5] Tustison, Nicholas J., et al. "N4ITK: improved N3 bias correction." IEEE transactions on medical imaging 29.6 (2010): 1310-1320.
-
-
-## Project 8. Accelerated MRI viewer – Horizon
+## Project 7. Accelerated MRI viewer – Horizon
 
 **_Difficulty:_** Intermediate/Advanced
 
