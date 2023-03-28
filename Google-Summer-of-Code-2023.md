@@ -12,7 +12,7 @@ All participants should have basic knowledge of scientific computing and develop
 
 Be happy to ask questions directly in our:
 
-- Gitter channel https://gitter.im/nipy/dipy
+- Gitter channel https://gitter.im/dipy/dipy
 - Forum https://github.com/dipy/dipy/discussions
 
 # Advice
