@@ -56,7 +56,7 @@ Modeling the fiber orientation dispersion (OD) in the brain’s white matter (WM
 
 **_Time:_** Full-time (350 hours)
 
-**_Skills required:_** Familiarity with Python, experience with diffusion MRI with be a plus.
+**_Skills required:_** Familiarity with Python, experience with diffusion MRI would be a plus.
 
 
 ## Project 3. Correlation Tensor Magnetic Resonance Imaging
