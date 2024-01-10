@@ -3,7 +3,8 @@ Welcome to the DIPY wiki!
 This wiki is only used for internal development purposes. For the documentation, please see http://dipy.org
 
 # Google Summer of Code
-
+- DIPY is participating in GSoC2024 under the umbrella of the Python Software Foundation (PSF).
+  [More information on this page](https://github.com/dipy/dipy/wiki/Google-Summer-of-Code-2024)
 - DIPY is participating in GSoC2023 under the umbrella of the Python Software Foundation (PSF).
   [More information on this page](https://github.com/dipy/dipy/wiki/Google-Summer-of-Code-2023)
 - DIPY is participating in GSoC2022 under the umbrella of [INCF](https://www.incf.org/activities/gsoc). For more information, go to [this page](https://github.com/dipy/dipy/wiki/Google-Summer-of-Code-2022)
