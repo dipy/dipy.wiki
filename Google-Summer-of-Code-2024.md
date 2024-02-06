@@ -19,7 +19,7 @@ Be happy to ask questions directly in our:
 
 Potential candidates should take a look at the guidelines on how to [contribute to DIPY](https://github.com/dipy/dipy/blob/master/CONTRIBUTING.md). Making a small enhancement/bugfix/documentation fix/etc to DIPY already before applying for the GSoC can help you get some idea how things would work during the GSoC. The fix does not need to be related to your proposal. We have and will continue adding some beginner-friendly issues in Github. You can see some of them [here](https://github.com/dipy/dipy/issues?q=is%3Aissue+is%3Aopen+label%3ABeginner-friendly)  or all the issues [here](https://github.com/dipy/dipy/issues).
 
-<h1 align="center"><u>Project Ideas (2) </u></h1> 
+<h1 align="center"><u>Project Ideas</u></h1> 
 
 **Notice 1:** More project ideas might appears **Stay tuned and check regularly this page!**
 
@@ -29,22 +29,37 @@ If you have any questions or if you want to contact a mentor:
 
 - [open a new discussion](https://github.com/dipy/dipy/discussions/new) with GSOC as a category.
 
-## Project 1. Add mutual information for non-rigid registration 
+## Project 1. Add mutual information for non-rigid registration
 
-**_Difficulty:_** Beginner / Intermediate
+**_Difficulty:_** Beginner
 
-**_Mentors:_** Serge Koudoro, Jong Sung Park (contact via github discussion)
+**_Mentors:_** Sreekar Chigurupati, Serge Koudoro, Jong Sung Park (contact via github discussion
 
 **_Description:_**
 
-Currently mutual information (MI) similarity metric is available only for affine registration and not nonrigid registration. The student will need to implement, compare and test MI for nonrigid registration. The existing implementation provides examples for SSD and Expectation Maximization metrics. The MI method is expected to work slightly better than our existing EM method for multimodal images. This project will focus on multimodal images. If time is permitted the student can also investigate a tensor based metric for registration.
+Mutual information (MI) similarity metric is a metric for registering images that have different modalities or styles. Currently, the metric is available only for affine registration and not nonrigid registration. The student will need to implement, compare and test MI for nonrigid registration. An existing implementation in DIPY of different metrics will provide a guideline. An initial implementation separate from DIPY will be provided as well. This metric is expected to boost registration accuracy. This project will focus on multimodal images. If time is permitted the student can also investigate a tensor based metric for registration.
 
-**_Time:_** Part-time (175 hours) or Full-Time (350 hours)
+**_Time:_** small (~90 hour projects) or medium (~175 hr projects)
 
-**_Skills required:_** Familiarity with registration algorithms, Python, Cython or C/C++.
+**_Skills required:_** Familiarity with registration algorithms, Python and some knowledge in Cython or C/C++.
 
 
-## Project 2. DIPY algorithms Optimizations
+## Project 2. CUDA non-rigid registration
+
+**_Difficulty:_** Intermediate
+
+**_Mentors:_** Sreekar Chigurupati, Serge Koudoro, Jong Sung Park (contact via github discussion)
+
+**_Description:_**
+
+Non-rigid registration has a larger degree of freedom than affine registration, hence a more accurate registration output. However, this also means an increase in time complexity. In neuroimaging, it is always beneficial to have a faster preprocessing pipeline. The student will work implementing the current non-rigid registration algorithm in DIPY using CUDA, as part of the gpu acceleration projects of various DIPY algorithms. If time permits, the student can also investigate accelerating different algorithms such as tracking or segmentation.
+
+**_Time:_** medium (~175 hr projects) or large (~350 hour)
+
+**_Skills required:_** Familiarity with registration algorithms, Python and CUDA
+
+
+## Project 3. DIPY algorithms Optimizations
 
 **_Difficulty:_** Intermediate
 
@@ -65,3 +80,33 @@ Our algorithms performance can be easily be improved via some algorithms trick a
 **_Time:_** Full-time (350 hours) or Part-time (175 hours)
 
 **_Skills Required:_** Python, cython, math, algorithms, optimization, CUDA, openmp, MPI, SIMD, SIMT
+
+
+## Project 4. Solving Issues in DIPY_HORIZON
+
+**_Difficulty:_** Beginner
+
+**_Mentors:_** Maharshi Gor, Serge Koudoro, Jong Sung Park (contact via github discussion)
+
+**_Description:_**
+
+Horizon is a highly efficient scientific visualization tool. While DIPY contributors have been upgrading the function to accommodate user feedback and fix bugs, there are still several issues that need to be solved. This project requires the student to modify the python code and work on the issue. It will be a great opportunity for them to get involved in an open-source project and possibly continue to work on such projects.
+
+**_Time:_** small (~90 hour projects)
+
+**_Skills required:_** Python
+
+
+## Project 5. Project ideas using AI/ML in Diffusion MRI processing
+
+**_Difficulty:_** Intermediate
+
+**_Mentors:_** Jong Sung Park,  Sreekar Chigurupati, Serge Koudoro (contact via github discussion)
+
+**_Description:_**
+
+While there are many techniques that provide good results in Diffusion MRI processing, in many cases the algorithm can be a time bottleneck in the pipeline due to the complex equations and following time complexity. This project is to support the research of students who are interested in a AI/ML project that uses diffusion MRI data. Once the project is concluded and if the model is ready, further support will be done for publishing and providing open source code.
+
+Time: medium (~175 hr projects) or large (~350 hour)
+
+**_Skills Required:_** Python, Some knowledge with diffusion MRI, experience with AI/ML and corresponding tools (e.g. Tensorflow, Pytorch, etc)
