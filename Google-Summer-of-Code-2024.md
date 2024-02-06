@@ -52,15 +52,15 @@ Currently mutual information (MI) similarity metric is available only for affine
 
 **_Description:_**
 
-Our algorithms performance can be easily be improved via somealgorithms trick and auto-vectorization. To realize this, the project will make sure that our current code is "auto-vectorization" friendly for any C compiler.  An extra step would be to parallelize via thread and CPU. In addition, an extra GPU component can be added for a full-time project if the student feel comfortable and confident with this technology. For example, we currently have cudipy and GPU streamlines. A unified framework is required. In addition, we will need to parallelize some algorithms such as those used for probabilistic tractography and nonrigid registration.
+Our algorithms performance can be easily be improved via some algorithms trick and auto-vectorization. To realize this, the project will make sure that our current code is "auto-vectorization" friendly for any C compiler.  An extra step would be to parallelize via thread and CPU. In addition, an extra GPU component can be added for a full-time project if the student feel comfortable and confident with this technology. For example, we currently have cudipy and GPU streamlines. A unified framework is required. In addition, we will need to parallelize some algorithms such as those used for probabilistic tractography and nonrigid registration.
 
 **_Project Steps_**:
 
- - Step 1: Look at pitfalls of our Registration framework and tractography framework.
+ - Step 1: Look at pitfalls of our Registration framework and Denoising framework.
  - Step 2: Unroll many loop and simplify several Cython function.
  - Step 3: Benchmark performance improvement.
- - Step 4: Research for new algorithm tricks, implement them. Also, implementation of multithreading/multiprocessing via openmp or MPI 
- - Step 5 (optional): GPU study and improvement.
+ - Step 4: Implementation of multithreading/multiprocessing via openmp or MPI 
+ - Step 5 (optional): GPU study and improvement. Research for new algorithm tricks and implement them
 
 **_Time:_** Full-time (350 hours) or Part-time (175 hours)
 
