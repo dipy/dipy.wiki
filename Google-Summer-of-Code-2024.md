@@ -110,3 +110,28 @@ While there are many techniques that provide good results in Diffusion MRI proce
 Time: medium (~175 hr projects) or large (~350 hour)
 
 **_Skills Required:_** Python, Some knowledge with diffusion MRI, experience with AI/ML and corresponding tools (e.g. Tensorflow, Pytorch, etc)
+
+Project 6. **Modernize DIPY Codebase**
+------------------------------------------------------------------------
+
+**_Description_**:
+
+The primary objective is to implement key improvements, including transitioning to keyword-only arguments for a more robust and readable codebase. Additionally, the initiative aims to integrate lazy loading, enhancing the tool's efficiency by loading resources only when needed. This modernization effort reflects a commitment to maintainability, code clarity, and optimizing performance in DIPY, ensuring it remains at the forefront of scientific visualization tools in the Python ecosystem. Other potential tasks may include code refactoring, adopting best practices, and incorporating new features to further elevate DIPY's capabilities and user experience.
+
+**_Project Steps_**:
+
+ - Step 1: keyword-only arguments integration.
+ - Step 2: lazy loading implementation.
+ - Step 3: Improve and simplify the management of the current website.
+ - Step 4: Improve Issues and Pull Requests Triage + Triage automation.
+ - Step 4: Integrates multiple Github Actions to simplify the workflows.
+ - Step 5: Refactor some DIPY packages + Improves Docstring
+ - Step 6: Add Tutorials
+
+**_Difficulty_**: Beginner
+
+**_Dedication_**: Part-time (175 hours) or full-time (350 hours) project
+
+**_Skills Required_**: Python, Sphinx.
+
+**_Mentors_**: Serge Koudoro, Maharshi Gor
