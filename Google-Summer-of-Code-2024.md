@@ -111,14 +111,16 @@ Time: medium (~175 hr projects) or large (~350 hour)
 
 **_Skills Required:_** Python, Some knowledge with diffusion MRI, experience with AI/ML and corresponding tools (e.g. Tensorflow, Pytorch, etc)
 
-Project 6. **Modernize DIPY Codebase**
-------------------------------------------------------------------------
+## Project 6. **Modernize DIPY Codebase**
+
+**_Difficulty_**: Beginner
+
+**_Mentors_**: Serge Koudoro, Maharshi Gor, Jong Sung Park
 
 **_Description_**:
 
 The primary objective is to implement key improvements, including transitioning to keyword-only arguments for a more robust and readable codebase. Additionally, the initiative aims to integrate lazy loading, enhancing the tool's efficiency by loading resources only when needed. This modernization effort reflects a commitment to maintainability, code clarity, and optimizing performance in DIPY, ensuring it remains at the forefront of scientific visualization tools in the Python ecosystem. Other potential tasks may include code refactoring, adopting best practices, and incorporating new features to further elevate DIPY's capabilities and user experience.
-
-**_Project Steps_**:
+Project Steps:
 
  - Step 1: keyword-only arguments integration.
  - Step 2: lazy loading implementation.
@@ -128,10 +130,8 @@ The primary objective is to implement key improvements, including transitioning 
  - Step 5: Refactor some DIPY packages + Improves Docstring
  - Step 6: Add Tutorials
 
-**_Difficulty_**: Beginner
-
-**_Dedication_**: Part-time (175 hours) or full-time (350 hours) project
+**_Time_**: Part-time (175 hours) or full-time (350 hours) project
 
 **_Skills Required_**: Python, Sphinx.
 
-**_Mentors_**: Serge Koudoro, Maharshi Gor
+
