@@ -1,4 +1,4 @@
-# Proposal Title: Level up DIPY User Guide and CLI Guide
+# Proposal Title: Level up DIPY User & CLI Guides.
 
 ## About our Organization
 
@@ -29,23 +29,40 @@ DIPY project was grateful to be part of the Google Season of Docs program in 202
 
 ## The Problem
 
-DIPY serves many kinds of users: students that have a first time contact with the neuroimaging field, educators, researchers, medical doctors, software developers. We clearly observe a huge difference in satisfaction between developers and non-developers users. When developers are satisfied the current content, non-developers users ask for more help and detailed content.  The docs currently contain most of what users need, the information might be just a bit hard to find. 
+DIPY serves many kinds of users: students that have a first time contact with the neuroimaging field, educators, researchers, medical doctors, software developers. We can distinctly see a significant disparity in satisfaction levels between developers and non-developer users. While developers express contentment with the current material, non-developer users often seek additional assistance and more detailed content. Although the documentation currently covers most user requirements, the information may be somewhat challenging to locate or lacking in user-friendliness. 
 
 Addressing this issue will make it easier for our non-developers users to navigate the platform, leading to a smoother experience and increased confidence in their abilities. As a community, we'll likely see a reduction in the number of support requests we need to handle.
 
 ## Project Scope
 
-- Improving the structure and content of https://dipy.org/
-- Reviewing and improving the structure of the documentation
-- Producing a roadmap or list of work items for engaging the community in further documentation work 
-- Rewriting the User and Developer Guides.
-- Adding non-textual images (illustrations, animations, graphics) to enhance the textual explanations
-- Improving consistency across the documentation.
-- Create documentation for the new command-line interface.
 
+This project will:
+
+- Bring together in dipy.org multiple blog post spreads up in different contributor website.
+- Audit Forums/Discord/chat and improve our current [Recipes Page](https://docs.dipy.org/stable/recipes) with the most frequent questions
+- Add non-textual images (illustrations, animations, graphics) to enhance the textual explanations
+- Improve consistency across the documentation.
+- Reorganize, update and make more user-friendly the [existing CLI documentation](https://docs.dipy.org/stable/interfaces/index.html).
+- Add new tutorials/documentation to the CLI documentation with all the non-documented CLI's
+- Create friction log, make recommendations.
+- Level up our current User Guide documentation by adding/updating content and making it more user-friendly. 
+
+Work that is out-of-scope for this project:
+
+- Creating events
+- Any website infrastructure work
+- Adding guides and tutorials in other forms (e.g. video)
+- Code fixes
+
+We have one strong technical writing candidate for this project.
 
 ## Measuring the Success
 
+- Increase in page visit (via Google Analytics) of the Recipe page, the CLI, and USER Guide documentation
+- Decrease in number of issues raised for topics covered in the documentation
+- All CLI individually documented (currently less than 50%)
+- Increase in number of blog post
+- Increase in infographic illustrations to enhance the textual explanations (Currently close to 0)
 
 ## Timeline
 
