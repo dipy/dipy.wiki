@@ -90,6 +90,8 @@ TOTAL |   | $7740 |
 
 ## Additional information
 
+[Serge Koudoro](https://github.com/skoudoro) is one of the core maintainer of DIPY and will serve as a mentor and community liaison. 
+
 There is a potential candidate who could fulfill this project. This candidate is Amarachi Crystal Omereife ([@marameref](https://github.com/marameref)).
 
 She is active in the Open Source community.
