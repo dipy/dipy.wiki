@@ -62,7 +62,7 @@ We have one strong technical writing candidate for this project.
 - Decrease in number of issues raised for topics covered in the documentation
 - All CLI individually documented (currently less than 50%)
 - Increase in number of blog post
-- Increase in infographic illustrations to enhance the textual explanations (Currently close to 0)
+- Increase in infographic illustrations to enhance the textual explanations (Currently close to 0%)
 
 ## Timeline
 
