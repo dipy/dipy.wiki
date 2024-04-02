@@ -1,4 +1,4 @@
-# DIPY + FURY project ideas for GSoD'24
+# Proposal Title: Level up DIPY User Guide and CLI Guide
 
 Welcome, and thank you for showing your interest in [DIPY](https://dipy.org) and [FURY](https://fury.gl) projects! On this page, we will first provide more information about DIPY and FURY, then the current state of both projects' documentation, and we will finish by describing two project ideas in detail. We want to point out that you are more than welcome to bring your ideas; we'd love to discuss with you any ideas that improve our online presence or documentation.
 
