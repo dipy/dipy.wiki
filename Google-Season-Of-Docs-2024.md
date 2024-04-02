@@ -90,7 +90,7 @@ TOTAL |   | $7740 |
 
 ## Additional information
 
-There is a potential candidate who could fulfill this project. This candidate is Amarachi Crystal Omereife (@marameref).
+There is a potential candidate who could fulfill this project. This candidate is Amarachi Crystal Omereife ([@marameref](https://github.com/marameref)).
 
 She is active in the Open Source community.
 She has a strong history of technical writing: https://medium.com/@marameref.
