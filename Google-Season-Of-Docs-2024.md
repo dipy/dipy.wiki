@@ -90,16 +90,15 @@ TOTAL |   | $7740 |
 
 ## Additional information
 
+There is a potential candidate who could fulfill this project. This candidate is Amarachi Crystal Omereife (@marameref).
 
+She is active in the Open Source community.
+She has a strong history of technical writing: https://medium.com/@marameref.
 
+DIPY has participated in Google Season of Docs in 2020. It was a great experience and permit the creation of the initial [CLI page](https://docs.dipy.org/stable/interfaces/index.html)
 
+DIPY regularly participate in Google Summer of Code also (2015-2024)
 
-Contact
--------
-
-As a community-driven project we try to have all conversations about DIPY and FURY in public:
-- All discussions related to the *development* of DIPY (which includes GSoD) can occur on the [DIPY mailing list](https://mail.python.org/mailman3/lists/dipy.python.org/). Please register and post to that list for discussing a GSoD proposal or idea. Also, you can use [our chat on gitter](https://gitter.im/nipy/dipy). 
-- All discussions related to the *development* of FURY (which includes GSoD) can occur on the [FURY mailing list](https://mail.python.org/mailman3/lists/fury.python.org/). Please register and post to that list for discussing a GSoD proposal or idea. Also, you can use [our chat on Discord](https://discord.gg/6btFPPj).
 
 
 
