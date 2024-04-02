@@ -12,37 +12,26 @@ Contributors to the DIPY project come from academia, research institutions, and 
 
 The DIPY project has been in existence for several years, with its origins dating back to the early 2010s. Over the years, it has evolved into a mature and widely used tool in the field of medical imaging.
 
-DIPY project was grateful to be part of the Google Season of Docs program in 2020, which introduced the CLI documentation for our non-developer user.
+DIPY project was grateful to be part of the Google Season of Docs program in 2020, which introduced the [CLI documentation](https://docs.dipy.org/stable/interfaces/index.html) for our non-developer user.
 
+
+## About our Documentation
+
+|   | DIPY 
+|---|------
+| Latest version  | https://dipy.org 
+| tutorials | https://dipy.org/tutorials/ 
+| CLI | https://docs.dipy.org/stable/interfaces/index.html
+| reference guide | https://docs.dipy.org/stable/reference/index.html
+| developer docs | https://docs.dipy.org/stable/devel/index.html#development
+| GitHub repository | https://github.com/dipy/dipy 
+| Youtube | https://www.youtube.com/@DiffusionImaginginPython
 
 ## The Problem
 
-DIPY users come with different amounts of background knowledge to the project. Some are medical doctors, neuroscientist, etc. All this imply a different level coding . Understanding the core concepts is critical to your success as a user installing Flux.
+DIPY serves many kinds of users: students that have a first time contact with the neuroimaging field, educators, researchers, medical doctors, software developers. We clearly observe a huge difference in satisfaction between developers and non-developers users. When developers are satisfied the current content, non-developers users ask for more help and detailed content.  The docs currently contain most of what users need, the information might be just a bit hard to find. 
 
-Other users are past the hurdles of the initial setup, but are looking at ways to simplify operations or to further automate processes. The docs currently contain most of what users need, the information might be just a bit hard to find. Reflecting the different stages of preparation, knowledge and state of implementation clearly in the navigation and information architecture will be beneficial.
-
-Solving the problem will help our users find their way around more easily, they will have a more seamless experience and feel more self-effective. For us as a community, it will likely result in having to respond to less support requests.
-
-DIPY serves many kinds of users: students that have a first time contact with the neuroimaging field, educators, researchers, medical doctors, software developers. In summary, DIPY's 10 year documentation needs to be reshaped and improved. We want to provide ways to guide those users to the parts of the documentation most relevant to them. We would love to work with a technical writer that can help us address this challenge.
-
-About our Documentation
------------------------
-
-|   | DIPY | FURY |
-|---|------|------|
-| Latest version  | https://dipy.org | https://fury.gl |
-| tutorials | https://dipy.org/tutorials/ | http://fury.gl/latest/auto_tutorials/index.html |
-| reference guide | https://dipy.org/documentation/latest/reference/ | http://fury.gl/latest/reference/index.html |
-| developer docs | https://dipy.org/documentation/latest/devel/ | http://fury.gl/latest/symlink/contributing.html |
-| GitHub repository | https://github.com/dipy/dipy | https://github.com/fury-gl/fury |
-
-**The state of DIPY documentation**: We have complete reference documentation for most of the functions and classes exposed to users, although most of the functions are missing a usage example. Our User and Developer Guide needs to be updated and be made more consistent. Also, we need to create the documentation of our new CLI feature. Overall, offering a better experience will be valuable for our users!
-
-**DIPY + FURY documentation generation**: All our documentation and websites are built with [Sphinx](http://www.sphinx-doc.org). Sphinx generates static websites (making them easy to deploy) and provides extensive functionality to
-transform plain-text *reStructuredText* documents to HTML, as well as extract and cross-link documentation automatically from docstrings in Python source code.  Reference documentation follows the [NumPy docstring standard](https://numpydoc.readthedocs.io/en/latest/format.html). A detailed guide on how to document functions, classes, and other objects can be found [here](https://www.numpy.org/devdocs/docs/howto_document.html).
-
-**DIPY + FURY approach to documentation work**: Documentation tasks and issues are maintained on our GitHub issue tracker for [DIPY](https://github.com/dipy/dipy/issues) and [FURY](https://github.com/fury-gl/fury/issues). Changes to the documentation are made via pull requests on GitHub, and reviewed with our standard review process which is the same for documentation and code (see [DIPY contributing guide](https://github.com/dipy/dipy/blob/master/CONTRIBUTING.md) or [FURY contributing guide](http://fury.gl/latest/symlink/contributing.html)). Any new feature should be documented and followed by a tutorial. There is no dedicated "documentation manager" so every developer can review, improve, or comment on the improvement.
-
+Addressing this issue will make it easier for our non-developers users to navigate the platform, leading to a smoother experience and increased confidence in their abilities. As a community, we'll likely see a reduction in the number of support requests we need to handle.
 
 ## Project Scope
 
