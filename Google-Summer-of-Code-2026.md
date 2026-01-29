@@ -47,16 +47,19 @@ If you have any questions or if you want to contact a mentor:
 **_Skills Required:_** Python, Git, Benchmarking, GitHub Actions, ASV.
 
 
-## Project 2. TBD
+## Project 2. Add new similarity metrics to our image registration frameworks
 
-**_Difficulty:_** Intermediate
+**_Difficulty:_** Beginner
 
-**_Mentors:_** 
+**_Mentors:_** Sreekar Chigurupati, Serge Koudoro, Jong Sung Park (contact via github discussion)
 
 **_Description:_**
 
-**_Time:_** 
-**_Skills required:_** 
+Mutual information (MI) similarity metric is a metric for registering images that have different modalities or styles. Currently, the metric is available only for affine registration and not nonrigid registration. The student will need to implement this metric, compare and test MI for nonrigid registration. An existing implementation in DIPY of different metrics will provide a guideline. An initial implementation separate from DIPY will be provided as well. This metric is expected to boost registration accuracy. This project will focus on multimodal images. If time is permitted the student can also investigate a tensor based metric for registration.
+
+**_Time:_** small (~90 hour projects) or medium (~175 hr projects)
+
+**_Skills required:_** Familiarity with registration algorithms, Python and some knowledge in Cython or C/C++.
 
 
 ## Project 3. DIPY algorithms Parallelization using GPU
