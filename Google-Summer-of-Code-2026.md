@@ -26,17 +26,25 @@ If you have any questions or if you want to contact a mentor:
 
 - [open a new discussion](https://github.com/dipy/dipy/discussions/new) with GSOC as a category.
 
-## Project 1. TDB
+## Project 1. Performance Monitoring with ASV Integration
 
-**_Difficulty:_** Beginner
+**_Difficulty:_** Intermediate
 
-**_Mentors:_** 
+**_Mentors_:** Serge Koudoro, Eleftherios Garyfallidis
 
-**_Description:_**
+**_Description_:** As DIPY introduces more optimized and parallelized algorithms (including GPU-based ones), it is critical to ensure that new changes do not introduce performance regressions. This project involves setting up and integrating Airspeed Velocity (ASV), a tool designed to benchmark Python packages over their commit history. The candidate will create a dedicated benchmarking suite that tracks execution time and memory usage for DIPY’s core modules, providing a visual dashboard to monitor the library's efficiency over time.
 
-**_Time:_** 
+**_Project Steps_:**
 
-**_Skills required:_** 
+- Step 1: Set up the ASV configuration (asv.conf.json) and environment for the DIPY repository.
+- Step 2: Identify "critical path" algorithms (e.g., reconstruction, tracking, and registration) and write representative benchmarks for them.
+- Step 3: Implement automated performance tracking using GitHub Actions to run benchmarks on Pull Requests.
+- Step 4: Build and deploy a public-facing performance dashboard (hosted via GitHub Pages) to visualize DIPY's speed trends across versions.
+- Step 5: Create a "benchmarking guide" for contributors to help them write and run local benchmarks before submitting code.
+
+**_Time:_** Full-time (350 hours) or Part-time (175 hours)
+
+**_Skills Required:_** Python, Git, Benchmarking, GitHub Actions, ASV.
 
 
 ## Project 2. TBD
@@ -82,9 +90,23 @@ Many of our algorithms are compute bound so performance can be easily be improve
 
 **_Description_**:
 
+As DIPY grows in complexity and feature set, the entry barrier for new users often depends on the quality of its documentation. This project aims to overhaul the existing documentation structure to meet modern standards. The candidate will focus on improving the visual theme, streamlining the navigation, and ensuring that the documentation is not just a reference manual, but a comprehensive learning resource. This includes moving toward a "Four Pillars" documentation structure: tutorials, how-to guides, reference material, and topical explanations.
 
-**_Time_**: Part-time (175 hours) or full-time (350 hours) project
+**_Project Steps:_** 
 
-**_Skills Required_**: Python, Sphinx.
+- Step 1: Audit existing documentation to identify broken links, outdated examples, and areas with poor navigation.
+- Step 2: Integrate numpydoc as a Github Action. Make sure that not 
+- Step 3: Improve documentation version managment.
+- Step 4: Standardize the Docstring format across major modules to ensure consistency in the API reference section.
+- Step 5: Improve the "Getting Started" flow, making it easier for researchers with varying levels of coding expertise to install and run their first DIPY pipeline.
+- Step 6 (optional): Study auto-generation of videos from our Tutorials.
+
+Time: Part-time (175 hours) or Full-time (350 hours)
+
+**_Skills Required:_** Python, Sphinx, ReStructuredText (reST) or MyST-Parser, Basic CSS/HTML, Git.
+
+**_Time:_** Part-time (175 hours) or full-time (350 hours) project
+
+**_Skills Required:_** Python, Sphinx.
 
 
