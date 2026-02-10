@@ -72,7 +72,7 @@ Mutual information (MI) similarity metric is a metric for registering images tha
 
 **_Difficulty:_** Intermediate
 
-**_Mentors:_** Serge Koudoro (contact via github discussion)
+**_Mentors:_** Ariel Rokem, Serge Koudoro (contact via github discussion)
 
 **_Description:_**
 
