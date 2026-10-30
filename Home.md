@@ -2,7 +2,8 @@ Welcome to the DIPY wiki!
 
 This wiki is only used for internal development purposes. For the documentation, please see http://dipy.org
 
-# Google Summer of Code
+# Google Summer of CodeT
+- DIPY is **NOT** planning to participate in GSoC2027. A definitive decision should appear in end of January 2027.
 - DIPY plan to participate to GSoC2026 under the umbrella of the Python Software Foundation (PSF).
   [More information on this page](https://github.com/dipy/dipy/wiki/Google-Summer-of-Code-2026)
 - DIPY is **NOT** participating in GSoC2025 this year.
